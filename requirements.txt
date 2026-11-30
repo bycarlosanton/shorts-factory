@@ -1,0 +1,7 @@
+# Núcleo (siempre)
+requests>=2.32
+PyYAML>=6.0
+numpy>=1.26
+Pillow>=10.4
+# Voz principal (los respaldos locales se instalan según config: python -m factory extras)
+edge-tts>=7.2

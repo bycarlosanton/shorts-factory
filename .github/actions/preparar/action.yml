@@ -1,0 +1,29 @@
+name: Preparar entorno
+description: Python, ffmpeg, caché de modelos y dependencias según config.yaml
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+        cache: pip
+        cache-dependency-path: requirements*.txt
+    - name: ffmpeg
+      shell: bash
+      run: |
+        if ! command -v ffmpeg >/dev/null; then
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+        fi
+        ffmpeg -version | head -1
+    - name: Caché de modelos de voz
+      uses: actions/cache@v4
+      with:
+        path: ~/.cache/shorts-factory
+        key: modelos-${{ runner.os }}-v1
+    - name: Dependencias
+      shell: bash
+      run: |
+        python -m pip install -q --upgrade pip
+        pip install -q -r requirements.txt
+        EXTRAS="$(PYTHONPATH=src python -m factory extras)"
+        if [ -n "$EXTRAS" ]; then pip install -q $EXTRAS; fi

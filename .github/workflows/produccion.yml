@@ -1,0 +1,73 @@
+name: Producción de Shorts
+# Hora de México (UTC-6 todo el año). Cada corrida produce el video del SIGUIENTE horario
+# de publish.publish_times_local (por defecto 14:30 y 19:30).
+on:
+  schedule:
+    - cron: "7 18 * * *"    # 12:07 CDMX → video de las 14:30
+    - cron: "37 23 * * *"   # 17:37 CDMX → video de las 19:30
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Solo renderizar, sin publicar"
+        type: boolean
+        default: false
+      force:
+        description: "Rehacer aunque el horario ya esté hecho"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write      # guardar estado y crear Releases (bandeja)
+  issues: write        # alertas, aprobaciones y reportes
+  models: read         # GitHub Models como LLM de respaldo sin clave
+
+concurrency:
+  group: shorts-factory
+  cancel-in-progress: false
+
+jobs:
+  producir:
+    if: ${{ vars.FACTORY_DISABLED != '1' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      GITHUB_MODELS_TOKEN: ${{ secrets.GITHUB_MODELS_TOKEN }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      FACTORY_DISABLED: ${{ vars.FACTORY_DISABLED }}
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/preparar
+      - name: Producir
+        run: |
+          ARGS=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
+          python -m factory run $ARGS
+      - name: Guardar estado
+        if: always()
+        run: bash tools/commit_state.sh "estado - producción ${{ github.run_id }}"
+      - name: Artefactos (hoja de contacto y registro)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: corrida-${{ github.run_id }}
+          path: |
+            work/**/hoja_de_contacto.jpg
+            data/runs/**/run.json
+          retention-days: 14
+          if-no-files-found: ignore
+      - name: Alerta de fallo
+        if: failure()
+        run: python -m factory alert --title "🚨 Falló la producción de Shorts"

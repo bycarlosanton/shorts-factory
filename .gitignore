@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+work/
+bandeja_local/
+*.mp4
+*.wav
+*.mp3
+!assets/music/*.mp3
+!assets/clips/*.mp4
+data/*.tmp
+data/*.corrupt.json
+.env
+client_secret*.json
+token*.json
+.venv/

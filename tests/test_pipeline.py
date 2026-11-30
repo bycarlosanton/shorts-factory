@@ -1,0 +1,131 @@
+"""Pipeline de punta a punta en modo simulado (sin red): render real con ffmpeg a baja
+resolución, bandeja local, idempotencia, tope diario, aprobación, apagado y reporte."""
+import json
+import subprocess
+
+import pytest
+
+from factory import analytics, config as C, pipeline, report, state
+
+
+def probe(path):
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json",
+                          str(path)], capture_output=True, text=True, check=True).stdout
+    return json.loads(out)
+
+
+def test_corrida_completa_e_idempotente(aislado):
+    cfg = C.load()
+    res = pipeline.run(cfg, slot="2026-12-01_1430")
+    assert res["status"] == "en_bandeja"
+    info = probe(res["video"])
+    v = next(s for s in info["streams"] if s["codec_type"] == "video")
+    a = next(s for s in info["streams"] if s["codec_type"] == "audio")
+    assert (int(v["width"]), int(v["height"])) == (360, 640)
+    assert v["codec_name"] == "h264" and a["codec_name"] == "aac"
+    assert 25 < float(info["format"]["duration"]) < 60
+    box = aislado / "bandeja" / "video-2026-12-01_1430"
+    assert (box / "short.mp4").exists() and "factory:" in (box / "LEEME.md").read_text(encoding="utf-8")
+    hist = state.history()
+    assert hist[-1]["status"] == "en_bandeja" and hist[-1]["format"]
+    run = json.loads((aislado / "data" / "runs" / "2026-12-01_1430" / "run.json").read_text())
+    assert run["status"] == "ok" and all(s["status"] == "ok" for s in run["steps"])
+    again = pipeline.run(cfg, slot="2026-12-01_1430")
+    assert again["status"] == "skipped"
+
+
+def test_reintento_reutiliza_guion(aislado, monkeypatch):
+    cfg = C.load()
+    from factory import planner, render
+
+    original = render.render
+
+    def falla(*a, **k):
+        raise RuntimeError("ffmpeg murió")
+
+    monkeypatch.setattr(render, "render", falla)
+    with pytest.raises(RuntimeError):
+        pipeline.run(cfg, slot="r1")
+    assert state.find_run("r1")["status"] == "error"
+    monkeypatch.setattr(render, "render", original)
+    monkeypatch.setattr(planner, "plan", lambda *a, **k: (_ for _ in ()).throw(AssertionError("no debe replanear")))
+    assert pipeline.run(cfg, slot="r1")["status"] == "en_bandeja"
+
+
+def test_dry_run_y_apagado(aislado, monkeypatch):
+    cfg = C.load()
+    assert pipeline.run(cfg, slot="d1", dry_run=True)["status"] == "dry_run"
+    monkeypatch.setenv("FACTORY_DISABLED", "1")
+    assert pipeline.run(C.load(), slot="d2")["status"] == "disabled"
+
+
+def test_tope_diario(aislado, monkeypatch):
+    monkeypatch.setattr(pipeline, "uploads_today", lambda cfg: 2)
+    res = pipeline.run(C.load())
+    assert res == {"status": "skipped", "run_id": res["run_id"], "reason": "tope diario"}
+
+
+def test_modo_aprobacion(aislado, monkeypatch):
+    monkeypatch.setenv("FACTORY_SET", "visual.width=360;visual.height=640;render.fps=15;publish.mode=approval")
+    res = pipeline.run(C.load(), slot="ap1")
+    assert res["status"] == "esperando_aprobacion"
+    issues = (aislado / "bandeja" / "issues.md").read_text(encoding="utf-8")
+    assert "Aprobar" in issues and '"run_id": "ap1"' in issues
+
+
+def test_puntaje_y_rendimiento():
+    m = {"views": 10000, "likes": 500, "shares": 50, "comments": 40, "averageViewPercentage": 90}
+    s = analytics.score(m)
+    assert 0.5 < s < 1
+    hist = [{"format": "top", "metrics": {"score": 0.6, "views": 100}},
+            {"format": "top", "metrics": {"score": 0.4, "views": 300}},
+            {"format": "mito", "metrics": {"score": 0.9, "views": 50}}]
+    perf = analytics.aggregate(hist)
+    assert perf["top"]["n"] == 2 and perf["top"]["score"] == 0.5 and perf["mito"]["score"] == 0.9
+
+
+def test_reporte_semanal(aislado):
+    pipeline.run(C.load(), slot="rep1")
+    md = report.build(C.load())
+    assert "Reporte semanal" in md and "Pendientes de publicar" in md and "video-rep1" in md
+
+
+def test_clip_hibrido_como_gancho(aislado, monkeypatch):
+    clips = aislado / "clips"
+    clips.mkdir()
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
+                    "testsrc=size=640x360:rate=24:duration=2", "-pix_fmt", "yuv420p",
+                    str(clips / "gancho.mp4")], check=True)
+    monkeypatch.setenv("FACTORY_SET", "visual.width=360;visual.height=640;render.fps=15;"
+                       f"visual.hybrid_clips.dir={clips}")
+    res = pipeline.run(C.load(), slot="clip1")
+    assert res["status"] == "en_bandeja"
+    run = json.loads((aislado / "data" / "runs" / "clip1" / "run.json").read_text())
+    assert run["visual_providers"][0] == {"clip": "gancho.mp4"}
+
+
+@pytest.mark.parametrize("privacy,got,audited,expected", [
+    ("public", "private", False, "subido_privado_bloqueado"),
+    ("public", "public", True, "publicado"),
+    ("private", "private", False, "subido_privado"),
+])
+def test_estado_tras_subir(monkeypatch, tmp_path, privacy, got, audited, expected):
+    from factory import youtube, script as S, mock
+    from factory.log import RunLog
+    cfg = C.load()
+    cfg["youtube"]["audited"] = audited
+    s = S.normalize(cfg, mock._script_for("top"), "top")
+    sent = {}
+
+    def fake_upload(path, meta):
+        sent.update(meta)
+        return {"id": "VID", "status": {"privacyStatus": got}}
+
+    monkeypatch.setattr(youtube, "upload", fake_upload)
+    monkeypatch.setattr(youtube, "video_status", lambda ids: {"VID": {"status": {"privacyStatus": got}}})
+    v = tmp_path / "v.mp4"
+    v.write_bytes(b"x")
+    entry = pipeline._do_upload(cfg, s, v, privacy, RunLog("t", tmp_path / "r"), state.Quota())
+    assert entry["status"] == expected and entry["video_url"].endswith("/VID")
+    assert sent["status"]["privacyStatus"] == privacy
+    assert state.Quota().used("youtube_insert") == 1

@@ -1,0 +1,182 @@
+"""Guion: JSON con escenas (narración es-MX + prompt visual en inglés), validado y saneado."""
+from __future__ import annotations
+
+import json
+import logging
+import re
+
+from . import config as C
+from . import llm
+from .safety import find_banned, find_sensitive, sanitize_prompt, tokens_overlap
+
+LOG = logging.getLogger("factory.script")
+
+OVERLAYS = {"none", "number", "verdict", "choice", "tier"}
+MOTIONS = {"push_in", "pull_out", "pan_left", "pan_right", "shake", "drift"}
+EMOTIONS = {"happy", "shocked", "angry", "sad", "cool", "scared", "thinking"}
+
+SYSTEM = ("Eres guionista de YouTube Shorts en español de México con voz propia. "
+          "Escribes para ser narrado en voz alta: frases cortas, ritmo rápido, cero relleno. "
+          "Respondes SOLO con JSON válido.")
+
+
+def word_count(text: str) -> int:
+    return len(re.findall(r"\w+", text or ""))
+
+
+def _prompt(cfg: dict, idea: dict, errors: list[str] | None) -> str:
+    fmt = idea["format"]
+    spec = C.get(cfg, f"formats.{fmt}", {})
+    lo, hi = spec.get("scenes", [5, 8])
+    mascot = C.get(cfg, "channel.mascot", {})
+    mascot_txt = (f"Puedes usar a la mascota del canal, {mascot.get('name')}, como protagonista "
+                  f"(pon use_mascot=true)." if mascot.get("enabled") else "")
+    fix = ""
+    if errors:
+        fix = "\nTU INTENTO ANTERIOR FALLÓ ESTAS VALIDACIONES, CORRÍGELAS:\n- " + "\n- ".join(errors)
+    return f"""FORMATO: {fmt}
+ESTRUCTURA: {spec.get('instructions', '').strip()}
+IDEA: {json.dumps({k: v for k, v in idea.items() if not k.startswith('_')}, ensure_ascii=False)}
+PERSONALIDAD: {C.get(cfg, 'channel.persona', '').strip()}
+{mascot_txt}
+
+Escribe el guion de un Short vertical de 35 a 55 segundos.
+- Entre {lo} y {hi} escenas. Total de {C.get(cfg, 'script.min_words')} a {C.get(cfg, 'script.max_words')} palabras
+  de narración; máximo {C.get(cfg, 'script.max_words_per_scene')} palabras por escena.
+- La primera frase es el gancho: debe crear curiosidad en menos de 2 segundos.
+- Incluye la OPINIÓN propia del narrador de forma explícita en alguna escena.
+- Termina con una frase que conecte con el inicio para que el video se vea en bucle.
+- Español de México natural, sin groserías, apto para todo público adolescente.
+- No afirmes datos que no sean seguros; si es rumor, dilo como rumor.
+- "background": prompt EN INGLÉS de un escenario de bloques SIN personajes ni texto.
+- "character_action": acción del personaje en inglés (o "none" si la escena no lo lleva).
+- "overlay": tipo uno de {sorted(OVERLAYS)}; para este formato usa "{spec.get('overlay', 'none')}"
+  donde aplique (number → "#3"; verdict → "MITO" o "VERDAD"; tier → "S","A","B","C";
+  choice → "A: texto corto" o "B: texto corto").
+- "motion": uno de {sorted(MOTIONS)}. "emotion": uno de {sorted(EMOTIONS)}.
+- "emphasis": 1 a 3 palabras EXACTAS de la narración de esa escena para remarcar.
+{fix}
+JSON exacto:
+{{"title": "máx 80 caracteres, puede nombrar el juego", "description": "2 frases + 3 hashtags",
+  "tags": ["..."], "hook_text": "2 a 5 palabras en mayúsculas", "opinion": "...",
+  "character": {{"name": "...", "use_mascot": true, "visual": "descripción visual en inglés"}},
+  "scenes": [{{"narration": "...", "background": "...", "character_action": "...",
+     "emotion": "...", "emphasis": ["..."], "overlay": {{"type": "...", "value": "..."}},
+     "motion": "..."}}],
+  "loop_line": "..."}}"""
+
+
+def validate(cfg: dict, s: dict, fmt: str) -> list[str]:
+    errs: list[str] = []
+    spec = C.get(cfg, f"formats.{fmt}", {})
+    lo, hi = spec.get("scenes", [5, 8])
+    scenes = s.get("scenes") or []
+    if not (lo <= len(scenes) <= hi):
+        errs.append(f"debe tener entre {lo} y {hi} escenas (tiene {len(scenes)})")
+    total = sum(word_count(sc.get("narration", "")) for sc in scenes)
+    if not (C.get(cfg, "script.min_words", 85) <= total <= C.get(cfg, "script.max_words", 150)):
+        errs.append(f"la narración total debe tener {C.get(cfg, 'script.min_words')}-"
+                    f"{C.get(cfg, 'script.max_words')} palabras (tiene {total})")
+    mx = C.get(cfg, "script.max_words_per_scene", 32)
+    for i, sc in enumerate(scenes):
+        n = word_count(sc.get("narration", ""))
+        if n == 0:
+            errs.append(f"escena {i + 1} sin narración")
+        elif n > mx:
+            errs.append(f"escena {i + 1} tiene {n} palabras (máximo {mx})")
+        if not sc.get("background"):
+            errs.append(f"escena {i + 1} sin background")
+    if not s.get("title"):
+        errs.append("falta title")
+    if len(s.get("title", "")) > 95:
+        errs.append("title demasiado largo")
+    text = " ".join([s.get("title", ""), s.get("description", "")] +
+                    [sc.get("narration", "") for sc in scenes])
+    banned = find_banned(text, C.get(cfg, "script.banned_words", []))
+    if banned:
+        errs.append(f"contiene palabras prohibidas: {banned}")
+    sens = find_sensitive(text, C.get(cfg, "script.sensitive_topics", []))
+    if sens:
+        errs.append(f"toca temas sensibles: {sens}")
+    opinion = s.get("opinion", "")
+    if word_count(opinion) < 5:
+        errs.append("falta una opinión propia concreta (campo opinion)")
+    elif not any(tokens_overlap(opinion, sc.get("narration", "")) >= 0.35 for sc in scenes):
+        errs.append("la opinión no aparece en la narración")
+    want = spec.get("overlay", "none")
+    if want != "none" and not any((sc.get("overlay") or {}).get("type") == want for sc in scenes):
+        errs.append(f"el formato {fmt} requiere overlays de tipo {want}")
+    return errs
+
+
+def normalize(cfg: dict, s: dict, fmt: str) -> dict:
+    banned_visual = C.get(cfg, "visual.banned_prompt_words", [])
+    style = C.get(cfg, "visual.style", "").strip()
+    suffix = C.get(cfg, "visual.suffix", "")
+    scenes = s["scenes"]
+    loop = (s.get("loop_line") or "").strip()
+    last = scenes[-1]
+    if loop and loop.lower()[:20] not in last["narration"].lower():
+        candidate = last["narration"].rstrip() + " " + loop
+        if word_count(candidate) <= C.get(cfg, "script.max_words_per_scene", 32) + 8:
+            last["narration"] = candidate
+    for i, sc in enumerate(scenes):
+        sc["narration"] = re.sub(r"\s+", " ", sc["narration"]).strip()
+        sc["background_prompt"] = sanitize_prompt(
+            sc.get("background", "") + ", empty scene, no characters, no people", banned_visual,
+            style, suffix)
+        act = (sc.get("character_action") or "none").strip()
+        sc["character_action"] = "none" if act.lower() in ("", "none", "no", "ninguno") else act
+        ov = sc.get("overlay") or {}
+        if not isinstance(ov, dict):
+            ov = {"type": "none", "value": str(ov)}
+        ov["type"] = ov.get("type", "none") if ov.get("type") in OVERLAYS else "none"
+        ov["value"] = str(ov.get("value", ""))[:28]
+        sc["overlay"] = ov
+        sc["motion"] = sc.get("motion") if sc.get("motion") in MOTIONS else "drift"
+        sc["emotion"] = sc.get("emotion") if sc.get("emotion") in EMOTIONS else "happy"
+        words = set(re.findall(r"\w+", sc["narration"].lower()))
+        sc["emphasis"] = [w for w in (sc.get("emphasis") or []) if str(w).lower() in words][:3]
+        sc["index"] = i
+    hook = re.sub(r"\s+", " ", s.get("hook_text", "")).strip().upper()
+    s["hook_text"] = " ".join(hook.split()[:6])
+    s["title"] = s["title"].strip()[:95]
+    desc = s.get("description", "").strip()
+    if "IA" not in desc:
+        desc += "\n\nVideo hecho con ayuda de herramientas de IA."
+    s["description"] = desc[:4500]
+    tags, total = [], 0
+    for t in s.get("tags", []):
+        t = str(t).strip().lstrip("#")[:60]
+        if t and total + len(t) < 450:
+            tags.append(t)
+            total += len(t) + 1
+    s["tags"] = tags
+    ch = s.get("character") or {}
+    ch["use_mascot"] = bool(ch.get("use_mascot")) and bool(C.get(cfg, "channel.mascot.enabled"))
+    ch["visual_prompt"] = sanitize_prompt(
+        (ch.get("visual") or "original cute blocky toy character") +
+        ", full body, standing, front view, centered, plain pure white background, "
+        "no shadow on background", banned_visual, style, suffix)
+    s["character"] = ch
+    s["format"] = fmt
+    return s
+
+
+def write(cfg: dict, idea: dict, runlog=None, quota=None) -> dict:
+    fmt = idea["format"]
+    errors: list[str] | None = None
+    last_errors: list[str] = []
+    for attempt in range(int(C.get(cfg, "script.max_retries", 3))):
+        data = llm.complete_json(cfg, SYSTEM, _prompt(cfg, idea, errors), "script",
+                                 runlog=runlog, quota=quota)
+        if not isinstance(data, dict) or not isinstance(data.get("scenes"), list):
+            errors = ["la respuesta no tiene la forma pedida (falta scenes)"]
+            continue
+        data["scenes"] = [sc for sc in data["scenes"] if isinstance(sc, dict)]
+        errors = validate(cfg, data, fmt)
+        if not errors:
+            return normalize(cfg, data, fmt)
+        last_errors = errors
+        LOG.warning("guion inválido (intento %d): %s", attempt + 1, errors)
+    raise RuntimeError(f"no se obtuvo un guion válido: {last_errors}")

@@ -1,0 +1,193 @@
+"""Pruebas de lógica pura: configuración, JSON, cadena de respaldo, saneamiento, planeación,
+validación de guion, tiempos de voz, subtítulos, recorte, cuotas y metadatos."""
+import random
+from datetime import datetime, timezone
+
+import numpy as np
+import pytest
+from PIL import Image
+
+from factory import captions, config as C, keying, llm, mock, planner, procedural, state, youtube
+from factory import script as S
+from factory.providers import (AllFailed, AuthError, QuotaExceeded, RateLimited, TransientError,
+                               raise_for, run_chain)
+from factory.safety import find_banned, find_sensitive, sanitize_prompt
+from factory.voice import _align_edge_words, estimate_words, SR
+
+
+def test_config_overrides(monkeypatch):
+    monkeypatch.setenv("FACTORY_SET", "publish.mode=outbox;render.fps=24")
+    cfg = C.load()
+    assert cfg["publish"]["mode"] == "outbox"
+    assert cfg["render"]["fps"] == 24
+    monkeypatch.setenv("FACTORY_DISABLED", "1")
+    assert C.load()["enabled"] is False
+
+
+@pytest.mark.parametrize("text", [
+    '{"a": 1}', '```json\n{"a": 1}\n```', 'Claro, aquí está: {"a": 1} ¡listo!',
+    'texto {"a": 1, "b": "llave } dentro"} más',
+])
+def test_extract_json(text):
+    assert llm.extract_json(text)["a"] == 1
+
+
+def test_run_chain_salta_proveedor_agotado():
+    q = state.Quota()
+    calls = []
+
+    def agotado():
+        calls.append("a")
+        raise QuotaExceeded("sin cupo")
+
+    def sin_clave():
+        raise AuthError("falta clave")
+
+    def ok():
+        return 42
+
+    name, res = run_chain("t", ["a", "b", "c"], {"a": agotado, "b": sin_clave, "c": ok}, quota=q)
+    assert (name, res) == ("c", 42)
+    assert q.exhausted("a") and not q.exhausted("c")
+    # En la siguiente llamada "a" ya no se intenta.
+    run_chain("t", ["a", "c"], {"a": agotado, "c": ok}, quota=q)
+    assert calls == ["a"]
+
+
+def test_run_chain_todos_fallan(monkeypatch):
+    monkeypatch.setattr("time.sleep", lambda s: None)
+
+    def roto():
+        raise TransientError("500")
+
+    with pytest.raises(AllFailed):
+        run_chain("t", ["x"], {"x": roto}, retries=1)
+
+
+def test_clasificacion_http(fake_response):
+    with pytest.raises(QuotaExceeded):
+        raise_for(fake_response(429, text="Rate limit: requests per day exceeded"), "p")
+    with pytest.raises(RateLimited):
+        raise_for(fake_response(429, text="too many requests per minute"), "p")
+    with pytest.raises(AuthError):
+        raise_for(fake_response(401, text="invalid api key"), "p")
+    with pytest.raises(TransientError):
+        raise_for(fake_response(503, text="unavailable"), "p")
+    raise_for(fake_response(200), "p")
+
+
+def test_saneamiento_de_prompts():
+    banned = C.load()["visual"]["banned_prompt_words"]
+    p = sanitize_prompt("Roblox noob with Robux and a logo on a Minecraft hill", banned, "STYLE", "SUFFIX")
+    low = p.lower()
+    for w in ("roblox", "minecraft", "robux", "noob", "logo"):
+        assert w not in low.split(", ")[0]
+    assert p.endswith("STYLE, SUFFIX")
+    assert find_banned("Consigue ROBUX GRATIS hoy", ["robux gratis"]) == ["robux gratis"]
+    assert find_sensitive("habla de inversión", ["inversión"]) == ["inversión"]
+
+
+def test_similitud_y_repetidos():
+    prev = ["3 obbys que casi nadie termina en Roblox"]
+    assert planner.too_similar("3 obbys que casi NADIE termina", prev, 0.55)
+    assert not planner.too_similar("Tier list de mascotas de simuladores", prev, 0.55)
+
+
+def test_bandido_no_repite_formato():
+    cfg = C.load()
+    hist = [{"format": "top"}]
+    for seed in range(30):
+        assert planner.choose_format(cfg, hist, {}, random.Random(seed)) != "top"
+    perf = {f: {"n": 5, "score": 0.1} for f in cfg["formats"]}
+    perf["mito"] = {"n": 5, "score": 0.9}
+    cfg["planner"]["explore_rate"] = 0.0
+    assert planner.choose_format(cfg, [{"format": "pov"}], perf, random.Random(1)) == "mito"
+
+
+def test_validacion_de_guion():
+    cfg = C.load()
+    good = mock._script_for("top")
+    assert S.validate(cfg, good, "top") == []
+    bad = mock._script_for("top")
+    bad["scenes"] = bad["scenes"][:2]
+    bad["opinion"] = ""
+    errs = " ".join(S.validate(cfg, bad, "top"))
+    assert "escenas" in errs and "opinión" in errs
+    spam = mock._script_for("top")
+    spam["title"] = "ROBUX GRATIS en 2026"
+    assert any("prohibidas" in e for e in S.validate(cfg, spam, "top"))
+    no_ov = mock._script_for("historia")
+    assert any("overlays" in e for e in S.validate(cfg, no_ov, "top"))
+
+
+def test_normalizacion_de_guion():
+    cfg = C.load()
+    s = S.normalize(cfg, mock._script_for("top"), "top")
+    assert "vuelve a ver" in s["scenes"][-1]["narration"]
+    assert all("roblox" not in sc["background_prompt"].split(",")[0].lower() for sc in s["scenes"])
+    assert all(sc["motion"] in S.MOTIONS for sc in s["scenes"])
+    assert "IA" in s["description"]
+    assert len(s["hook_text"].split()) <= 6
+
+
+def test_tiempos_estimados_de_palabras():
+    t = np.arange(int(SR * 2.0)) / SR
+    x = (0.3 * np.sin(2 * np.pi * 200 * t) * ((t > 0.2) & (t < 1.8))).astype(np.float32)
+    words = estimate_words("Hola, esto es una prueba larga.", x)
+    assert len(words) == 6
+    assert abs(words[0]["start"] - 0.2) < 0.05 and words[-1]["end"] <= 1.85
+    assert all(a["end"] <= b["start"] + 1e-6 for a, b in zip(words, words[1:]))
+
+
+def test_alineacion_de_edge_recupera_puntuacion():
+    edge = [{"text": "Hola", "start": 0.1, "end": 0.3}, {"text": "mundo", "start": 0.35, "end": 0.6}]
+    out = _align_edge_words("¡Hola, mundo!", edge)
+    assert [w["text"] for w in out] == ["¡Hola,", "mundo!"]
+
+
+def test_subtitulos(tmp_path):
+    words = [{"text": w, "start": i * 0.4, "end": i * 0.4 + 0.35, "scene": 0 if i < 4 else 1,
+              "emphasis": w == "{raro}"} for i, w in enumerate("uno dos tres cuatro cinco {raro}".split())]
+    out = captions.build(words, {"words_per_line": 3}, (1080, 1920), tmp_path / "s.ass", hook_text="GANCHO")
+    txt = out.read_text(encoding="utf-8")
+    assert "Style: Cap" in txt and "GANCHO" in txt
+    assert txt.count("Dialogue: 0") == 6
+    assert "{raro}" not in txt and "(RARO)" in txt
+    chunks = captions.chunk_words(words, 3)
+    assert [len(c) for c in chunks] == [3, 1, 2]  # corta en cambio de escena
+
+
+def test_recorte_de_personaje():
+    c = procedural.character(5, "happy")
+    canvas = Image.new("RGB", (c.width + 200, c.height + 200), (252, 252, 250))
+    canvas.paste(c, (100, 100), c)
+    cut = keying.remove_background(canvas)
+    assert cut is not None
+    assert abs(cut.width - c.width) < 30 and abs(cut.height - c.height) < 30
+    assert cut.getpixel((2, 2))[3] < 30
+    noisy = Image.fromarray(np.random.default_rng(0).integers(0, 255, (300, 300, 3), dtype=np.uint8))
+    assert keying.remove_background(noisy) is None
+
+
+def test_cuota_se_reinicia_por_dia(monkeypatch):
+    q = state.Quota()
+    monkeypatch.setattr(state, "_day_key", lambda p, now=None: "2026-01-01")
+    q.add("cloudflare", 100)
+    q.mark_exhausted("cloudflare")
+    assert q.used("cloudflare") == 100 and q.exhausted("cloudflare")
+    monkeypatch.setattr(state, "_day_key", lambda p, now=None: "2026-01-02")
+    assert q.used("cloudflare") == 0 and not q.exhausted("cloudflare")
+
+
+def test_horario_y_metadatos():
+    cfg = C.load()
+    now = datetime(2026, 11, 29, 18, 0, tzinfo=timezone.utc)  # 12:00 CDMX
+    t = youtube.next_publish_time(cfg, now)
+    assert (t.hour, t.minute) == (14, 30)
+    t2 = youtube.next_publish_time(cfg, datetime(2026, 11, 30, 2, 0, tzinfo=timezone.utc))  # 20:00
+    assert (t2.day, t2.hour) == (30, 14)
+    s = S.normalize(cfg, mock._script_for("top"), "top")
+    meta = youtube.build_metadata(cfg, s, "public", t)
+    assert meta["status"]["privacyStatus"] == "private" and meta["status"]["publishAt"].endswith("Z")
+    assert meta["status"]["containsSyntheticMedia"] is True
+    assert meta["snippet"]["categoryId"] == "20"

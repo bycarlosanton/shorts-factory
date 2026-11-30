@@ -1,0 +1,240 @@
+# ============================================================
+#  Shorts Factory — configuración central
+#  Todo lo que cambie de nicho, voz, estilo o proveedores vive aquí.
+#  Las claves NUNCA van aquí: van en los "secrets" de GitHub.
+# ============================================================
+
+# Interruptor general. false = el pipeline no hace nada (corre y sale en 0).
+# También se puede apagar sin tocar el repo con la variable de repo FACTORY_DISABLED=1.
+enabled: true
+
+niche:
+  name: "Roblox"
+  language: "es-MX"
+  audience: "jugadores hispanohablantes de 13 a 25 años que ven Shorts de gaming"
+  # Temas semilla: el planeador los mezcla con las tendencias del día.
+  seed_topics:
+    - "obbys imposibles"
+    - "secretos y easter eggs de juegos populares"
+    - "tipos de jugadores"
+    - "trucos para principiantes"
+    - "juegos de terror de bloques"
+    - "simuladores y tycoons"
+    - "actualizaciones y eventos recientes"
+  # Palabras para filtrar tendencias generales y quedarse con las del nicho.
+  trend_keywords: ["roblox", "obby", "brainrot", "tycoon", "simulator", "simulador",
+                   "gaming", "juego", "videojuego", "minecraft", "fortnite", "gamer", "steal a"]
+
+channel:
+  # Personalidad del narrador. La "opinión propia" de cada guion sale de aquí.
+  persona: >
+    Narrador mexicano joven, rápido y con humor seco. Siempre da una opinión
+    propia y honesta (aunque sea polémica), nunca finge ser experto en temas
+    serios y habla como gamer, no como anuncio.
+  # Mascota recurrente: un personaje de bloques ORIGINAL (no oficial de ningún juego).
+  mascot:
+    enabled: true
+    name: "Bloky"
+    prompt: >
+      original cute blocky toy character mascot, cube head with big expressive eyes,
+      orange hoodie, small backpack, chunky low-poly body, full body, standing,
+      front view, centered, plain pure white background
+    seed: 4242
+
+# ------------------------------------------------------------
+# Formatos rotativos: cada uno tiene una ESTRUCTURA distinta, no solo otro prompt.
+# El planeador elige con un bandido (explota lo que retiene y explora lo poco usado).
+# ------------------------------------------------------------
+formats:
+  top:
+    label: "Top N"
+    enabled: true
+    scenes: [5, 7]
+    overlay: "number"        # número grande por elemento (#3, #2, #1)
+    instructions: >
+      Cuenta regresiva de 3 elementos (del menos al más sorprendente). Escena 1 = gancho.
+      Cada elemento en su propia escena con overlay "#N". Termina con tu opinión de cuál es
+      el mejor y una frase que conecte con el inicio (bucle).
+  historia:
+    label: "Mini historia con giro"
+    enabled: true
+    scenes: [5, 8]
+    overlay: "none"
+    instructions: >
+      Historia corta en tercera persona sobre la mascota o un jugador. Problema, escalada,
+      giro inesperado al final. Prohibido repetir el mismo desenlace de historias previas.
+  mito:
+    label: "¿Mito o verdad?"
+    enabled: true
+    scenes: [5, 7]
+    overlay: "verdict"       # sello MITO / VERDAD en la escena de revelación
+    instructions: >
+      Plantea un mito popular del juego, pide al espectador que adivine, da pistas y
+      revela con overlay verdict (MITO o VERDAD). Solo afirma cosas de las que estés
+      seguro; si no hay certeza, presenta la pregunta como debate y no como hecho.
+  que_harias:
+    label: "¿Qué harías?"
+    enabled: true
+    scenes: [5, 7]
+    overlay: "choice"        # opciones A / B en pantalla
+    instructions: >
+      Dilema de dos opciones (A o B) dentro del juego. Explica cada opción con humor,
+      da tu elección y pide al espectador comentar la suya.
+  tier:
+    label: "Tier list"
+    enabled: true
+    scenes: [6, 8]
+    overlay: "tier"          # insignia S/A/B/C/D
+    instructions: >
+      Clasifica 4 cosas (juegos, objetos, tipos de jugador) en S, A, B o C con una razón
+      graciosa cada una. Una escena por elemento con overlay tier.
+  pov:
+    label: "POV"
+    enabled: true
+    scenes: [5, 7]
+    overlay: "none"
+    instructions: >
+      POV en segunda persona ("eres el jugador nuevo que..."). Situaciones absurdas que
+      escalan, remate final que conecta con el principio.
+
+script:
+  min_words: 85
+  max_words: 150
+  max_words_per_scene: 32
+  max_retries: 3
+  # Palabras que jamás deben aparecer en narración ni títulos.
+  banned_words: ["gratis robux", "robux gratis", "hack", "exploit", "estafa", "free robux"]
+  # Temas sensibles: un guion que los toque se rechaza (política de YouTube sobre
+  # personas de IA en temas sensibles + seguridad de audiencia joven).
+  sensitive_topics: ["salud", "medicina", "diagnóstico", "inversión", "criptomoneda",
+                     "préstamo", "abogado", "legal", "elecciones", "político", "suicidio",
+                     "autolesión", "droga", "apuesta", "casino"]
+
+voice:
+  # Orden de respaldo. edge = Microsoft Edge TTS (no oficial, tiempos por palabra exactos),
+  # kokoro = local en CPU (pesos desde GitHub), piper = local en CPU (voces desde Hugging Face).
+  providers: ["edge", "kokoro", "piper"]
+  edge:
+    voice: "es-MX-JorgeNeural"     # alternativa: es-MX-DaliaNeural
+    rate: "+8%"
+    pitch: "+0Hz"
+  kokoro:
+    voice: "em_alex"               # em_alex, em_santa, ef_dora
+    speed: 1.08
+    lang: "es-419"                 # fonemas de español latinoamericano (seseo)
+  piper:
+    voice: "es_MX-ald-medium"
+  # Alinear palabras con Whisper local para voces sin tiempos (kokoro/piper).
+  # auto = solo si faster-whisper está instalado.
+  whisper_align: "auto"
+  gap_between_scenes: 0.12
+
+visual:
+  width: 1080
+  height: 1920
+  # Estilo genérico de bloques. NADA de logos, marcas ni personajes oficiales.
+  style: >
+    3D render, blocky low-poly toy-like game world, bright saturated colors,
+    soft global illumination, playful, cinematic composition
+  suffix: "no text, no letters, no logos, no watermark, no brand names"
+  # Se eliminan de los prompts de imagen (los títulos sí pueden mencionar el juego).
+  banned_prompt_words: ["roblox", "minecraft", "fortnite", "among us", "pokemon", "mario",
+                        "sonic", "disney", "marvel", "logo", "trademark", "brand", "noob",
+                        "bacon hair", "robux", "brainrot"]
+  providers:
+    character: ["cf_flux2", "cf_flux1", "pollinations", "procedural"]
+    background: ["cf_flux2", "pollinations", "cf_flux1", "procedural"]
+  # Escenas que se generan CON el personaje dentro (referencia de imagen, solo FLUX.2).
+  reference_scenes: 1
+  # Modo híbrido: clips propios (p. ej. generados con OpenArt en una sesión de Claude)
+  # que se usan como escena gancho. Se marcan como usados para no repetirlos.
+  hybrid_clips:
+    enabled: true
+    dir: "assets/clips"
+    max_per_video: 1
+
+render:
+  fps: 30
+  preset: "veryfast"
+  crf: 20
+  max_duration: 58
+  progress_bar: true
+  particles: true
+  captions:
+    font: "Lilita One"
+    font_file: "assets/fonts/LilitaOne-Regular.ttf"
+    size: 104
+    words_per_line: 3
+    color: "#FFFFFF"
+    highlight: "#FFE14D"
+    outline: 7
+    y_ratio: 0.64            # altura del subtítulo (fuera de la zona de botones de Shorts)
+    uppercase: true
+  music:
+    source: "auto"           # auto = assets/music si hay pistas, si no chiptune procedural
+    volume_db: -17
+  sfx: true
+
+publish:
+  # auto      = sube por la API con la privacidad de abajo (tu elección: 100 % automático)
+  # approval  = deja el video en la bandeja y abre un issue; se sube al ponerle la etiqueta "aprobado"
+  # private   = sube por la API como privado (para probar la integración)
+  # outbox    = no sube nada; solo deja el video y sus textos en la bandeja (Releases borrador)
+  mode: "auto"
+  privacy: "public"
+  # IMPORTANTE (COPPA): si tu contenido está dirigido principalmente a niños, debes marcarlo.
+  made_for_kids: false
+  contains_synthetic_media: true
+  category_id: "20"          # Gaming
+  max_uploads_per_day: 2
+  timezone: "America/Mexico_City"
+  # Horas objetivo de publicación (hora local). Cada corrida produce para el siguiente horario.
+  publish_times_local: ["14:30", "19:30"]
+  # Programar con publishAt (el video sube privado y YouTube lo publica a la hora).
+  schedule_publish_at: false
+  # Bandeja de salida (Releases en borrador del repo): siempre | si_no_auditado | nunca
+  outbox: "si_no_auditado"
+
+youtube:
+  # Cambia a true cuando Google apruebe la auditoría de tu proyecto de API.
+  # Mientras sea false, todo lo subido por API queda privado (bloqueado) y el video
+  # también se guarda en la bandeja para que lo subas a mano.
+  audited: false
+  max_insert_per_day: 100     # cupo propio de videos.insert según la tabla del 12-nov-2026
+  daily_units_budget: 9000    # resto de llamadas (10,000 por defecto; dejamos margen)
+
+llm:
+  providers: ["gemini", "groq", "github", "mistral", "openrouter", "cloudflare"]
+  temperature: 0.9
+  models:
+    gemini: ["gemini-flash-latest", "gemini-flash-lite-latest", "gemma-4-31b-it"]
+    groq: ["openai/gpt-oss-120b", "llama-3.3-70b-versatile"]
+    github: ["openai/gpt-4.1-mini", "openai/gpt-4o-mini"]
+    mistral: ["mistral-small-latest"]
+    openrouter: ["openrouter/free", "google/gemma-4-31b-it:free"]
+    cloudflare: ["@cf/meta/llama-3.3-70b-instruct-fp8-fast"]
+
+trends:
+  sources: ["youtube_popular", "google_trends_rss", "roblox_explore", "steam_top"]
+  regions: ["MX", "US"]
+  max_items: 40
+
+market:
+  # Mide saturación con búsquedas de Shorts recientes (cupo propio de search.list).
+  enabled: true
+  max_searches_per_run: 4
+  lookback_days: 7
+
+planner:
+  ideas_per_run: 6
+  similarity_threshold: 0.55
+  explore_rate: 0.3
+
+quotas:
+  cloudflare_neurons_per_day: 9500   # de 10,000 gratis (reinicio 00:00 UTC)
+  pollinations_per_day: 150
+  llm_calls_per_run: 30
+
+analytics:
+  min_age_hours: 48
+  lookback_days: 60
