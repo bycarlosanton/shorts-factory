@@ -191,3 +191,23 @@ def test_horario_y_metadatos():
     assert meta["status"]["privacyStatus"] == "private" and meta["status"]["publishAt"].endswith("Z")
     assert meta["status"]["containsSyntheticMedia"] is True
     assert meta["snippet"]["categoryId"] == "20"
+
+
+def test_disyuntor_salta_llm_caido_en_la_misma_corrida(monkeypatch):
+    from factory import providers
+    from factory.providers import TransientError, run_chain
+    monkeypatch.setattr(providers.time, "sleep", lambda s: None)
+    llamadas = {"a": 0}
+
+    def lento(*a, **k):
+        llamadas["a"] += 1
+        raise TransientError("503 alta demanda")
+
+    name, _ = run_chain("llm:ideas", ["a", "b"], {"a": lento, "b": lambda *a, **k: "ok"})
+    assert name == "b" and llamadas["a"] == 3          # 1 intento + 2 reintentos
+    name, _ = run_chain("llm:script", ["a", "b"], {"a": lento, "b": lambda *a, **k: "ok"})
+    assert name == "b" and llamadas["a"] == 3          # no volvió a intentar con "a"
+    # un proveedor de otra etapa (imágenes) no se ve afectado
+    with __import__("pytest").raises(Exception):
+        run_chain("imagen:scene", ["a"], {"a": lento})
+    assert llamadas["a"] == 6

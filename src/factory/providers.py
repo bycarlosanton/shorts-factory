@@ -87,14 +87,34 @@ def env(name: str) -> str:
     return v
 
 
+# Disyuntor: un proveedor de LLM que agotó sus reintentos por timeout/503/429 se salta el resto
+# de la corrida (30 min), para no gastar minutos de Actions repitiendo la espera en cada etapa.
+_DOWN: dict[tuple[str, str], float] = {}
+_DOWN_TTL = 1800.0
+
+
+def _breaker_key(stage: str, name: str) -> tuple[str, str] | None:
+    return (stage.split(":")[0], name) if stage.split(":")[0] == "llm" else None
+
+
+def reset_breaker() -> None:
+    _DOWN.clear()
+
+
 def run_chain(stage: str, names: Iterable[str], impls: dict[str, Callable[..., Any]],
               *args, quota=None, runlog=None, retries: int = 2, **kwargs) -> tuple[str, Any]:
     """Prueba cada proveedor en orden. Devuelve (nombre, resultado)."""
     errors = []
+    names = list(names)
     for name in names:
         fn = impls.get(name)
         if fn is None:
             errors.append(f"{name}: desconocido")
+            continue
+        bkey = _breaker_key(stage, name)
+        if bkey and time.time() - _DOWN.get(bkey, 0.0) < _DOWN_TTL and any(
+                n != name and n in impls for n in names):
+            errors.append(f"{name}: caído en esta corrida")
             continue
         if quota is not None and quota.exhausted(name):
             errors.append(f"{name}: agotado hoy")
@@ -122,6 +142,8 @@ def run_chain(stage: str, names: Iterable[str], impls: dict[str, Callable[..., A
                 LOG.warning("%s/%s intento %d falló (%s); espero %.0fs", stage, name, attempt + 1,
                             str(exc)[:160], wait)
                 if attempt == retries:
+                    if bkey:
+                        _DOWN[bkey] = time.time()
                     errors.append(f"{name}: {str(exc)[:120]}")
                     if runlog:
                         runlog.provider(stage, name, False, str(exc))

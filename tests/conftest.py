@@ -18,7 +18,10 @@ def aislado(tmp_path, monkeypatch):
     for var in ("GITHUB_TOKEN", "GITHUB_REPOSITORY", "GITHUB_STEP_SUMMARY", "YT_CLIENT_ID",
                 "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN", "YOUTUBE_API_KEY", "FACTORY_DISABLED"):
         monkeypatch.delenv(var, raising=False)
+    from factory import providers
+    providers.reset_breaker()
     yield tmp_path
+    providers.reset_breaker()
 
 
 class FakeResponse:
