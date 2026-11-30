@@ -15,6 +15,15 @@ on:
         description: "Rehacer aunque el horario ya esté hecho"
         type: boolean
         default: false
+      tema:
+        description: "OPCIONAL: de qué quieres el video (ej. «los 3 peores trucos de obbys»). Vacío = automático"
+        type: string
+        default: ""
+      formato:
+        description: "Formato (solo si escribes un tema)"
+        type: choice
+        default: auto
+        options: [auto, top, historia, mito, que_harias, tier, pov]
 
 permissions:
   contents: write      # guardar estado y crear Releases (bandeja)
@@ -50,11 +59,17 @@ jobs:
       - uses: actions/checkout@v4
       - uses: ./.github/actions/preparar
       - name: Producir
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+          FORCE: ${{ inputs.force }}
+          TEMA: ${{ inputs.tema }}
+          FORMATO: ${{ inputs.formato }}
         run: |
-          ARGS=""
-          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
-          if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
-          python -m factory run $ARGS
+          ARGS=()
+          if [ "$DRY_RUN" = "true" ]; then ARGS+=(--dry-run); fi
+          if [ "$FORCE" = "true" ]; then ARGS+=(--force); fi
+          if [ -n "$TEMA" ]; then ARGS+=(--tema "$TEMA" --formato "${FORMATO:-auto}"); fi
+          python -m factory run "${ARGS[@]}"
       - name: Guardar estado
         if: always()
         run: bash tools/commit_state.sh "estado - producción ${{ github.run_id }}"
