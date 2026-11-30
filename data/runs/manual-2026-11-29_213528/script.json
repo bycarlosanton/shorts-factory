@@ -1,0 +1,107 @@
+{
+  "title": "Los 3 tipos de jugador que arruinan Murder Mystery 2",
+  "description": "Descubre los jugadores más molestos de MM2 y cómo sobrevivirles. Ríe y aprende con Bloky. #MurderMystery2 #TipsGamer #JugadoresRaros\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Murder Mystery 2",
+    "tipos de jugador",
+    "MM2",
+    "gaming",
+    "humor"
+  ],
+  "hook_text": "¡NO LO VAS A CREER!",
+  "opinion": "En mi opinión, el corredor en círculos es el peor, porque solo te hace perder tiempo.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A small blue block with big eyes, wearing a detective cap",
+    "visual_prompt": "A small blue block with big eyes, wearing a detective cap, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¡No lo vas a creer! El primer tipo de jugador es el que se queda mirando la pared como si esperara pistas invisibles.",
+      "background": "A simple white room built from gray blocks, empty and silent.",
+      "character_action": "Bloky shakes head",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "number",
+        "value": "#3"
+      },
+      "motion": "shake",
+      "background_prompt": "A simple white room built from gray blocks, empty and silent., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "El segundo es el que habla con todos, incluso con el asesino, y se vuelve un objetivo fácil.",
+      "background": "A hallway of block tiles with a dim light at the end.",
+      "character_action": "Bloky rolls eyes",
+      "emotion": "angry",
+      "emphasis": [],
+      "overlay": {
+        "type": "number",
+        "value": "#2"
+      },
+      "motion": "pan_left",
+      "background_prompt": "A hallway of block tiles with a dim light at the end., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "En mi opinión, el que corre en círculos es el peor, porque solo te hace perder tiempo.",
+      "background": "An open arena of blocks, with scattered clues on the floor.",
+      "character_action": "Bloky runs in circles",
+      "emotion": "cool",
+      "emphasis": [],
+      "overlay": {
+        "type": "number",
+        "value": "#1"
+      },
+      "motion": "push_in",
+      "background_prompt": "An open arena of blocks, with scattered clues on the floor., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Consejo: ignora al que mira la pared y concéntrate en buscar pistas reales.",
+      "background": "A dark corner of blocks, shadows flickering.",
+      "character_action": "none",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "A dark corner of blocks, shadows flickering., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Consejo: silencia al que habla sin parar, así no te delata.",
+      "background": "A cramped block room with a single lamp.",
+      "character_action": "none",
+      "emotion": "cool",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "A cramped block room with a single lamp., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Y si ves a Bloky corriendo, únete, porque al menos él no te hará perder la partida. ¡No lo vas a creer, pero ahora sabes quién arruina MM2!",
+      "background": "A bright block arena with floating question marks.",
+      "character_action": "Bloky runs forward",
+      "emotion": "happy",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "A bright block arena with floating question marks., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "¡No lo vas a creer, pero ahora sabes quién arruina MM2!",
+  "format": "top"
+}
