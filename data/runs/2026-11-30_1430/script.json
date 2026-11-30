@@ -1,0 +1,107 @@
+{
+  "title": "Top 3 armas ridículas en One Block Horrors But Gun",
+  "description": "Descubre las armas más inútiles y ruidosas del juego. ¿Cuál te sorprende más? #OneBlockHorrors #Roblox #ArmasRidículas\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "One Block Horrors",
+    "Roblox",
+    "Armas ridículas",
+    "Gaming",
+    "Shorts"
+  ],
+  "hook_text": "ARMAS ABSURDAS",
+  "opinion": "El lanzagalletas es la más patética, solo sirve para asustar a tus amigos.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A cute blocky dog with a gamer headset, orange fur, standing on a pixelated platform",
+    "visual_prompt": "A cute blocky dog with a gamer headset, orange fur, standing on a pixelated platform, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¿Armas absurdas en One Block Horrors?",
+      "background": "A colorful voxel world with floating islands and a distant horizon, no characters, no text.",
+      "character_action": "Bloky raises a question mark sign",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "A colorful voxel world with floating islands and a distant horizon, no characters, no ., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "En el puesto tienes el Lanzador de Galletas, solo lanza galletas y hace más ruido que daño.",
+      "background": "A colorful voxel world with floating islands and a distant horizon, no characters, no text.",
+      "character_action": "Bloky holds a cookie launcher",
+      "emotion": "cool",
+      "emphasis": [],
+      "overlay": {
+        "type": "number",
+        "value": "#3"
+      },
+      "motion": "pan_right",
+      "background_prompt": "A colorful voxel world with floating islands and a distant horizon, no characters, no ., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "El Pistón de Plomo dispara bloques pesados, pero su recarga tarda tanto que el enemigo ya se fue.",
+      "background": "A colorful voxel world with floating islands and a distant horizon, no characters, no text.",
+      "character_action": "Bloky examines a lead piston",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "number",
+        "value": "#2"
+      },
+      "motion": "drift",
+      "background_prompt": "A colorful voxel world with floating islands and a distant horizon, no characters, no ., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "La Rueda de Huesos gira y lanza huesos explosivos; parece un carnaval de muerte, pero solo mata a los mobs.",
+      "background": "A colorful voxel world with floating islands and a distant horizon, no characters, no text.",
+      "character_action": "Bloky spins a bone wheel",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "number",
+        "value": "#1"
+      },
+      "motion": "push_in",
+      "background_prompt": "A colorful voxel world with floating islands and a distant horizon, no characters, no ., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "En mi opinion, el lanzagalletas es la más patética, solo sirve para asustar a tus amigos.",
+      "background": "A colorful voxel world with floating islands and a distant horizon, no characters, no text.",
+      "character_action": "Bloky sighs",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_left",
+      "background_prompt": "A colorful voxel world with floating islands and a distant horizon, no characters, no ., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Así que la próxima vez que busques una arma, recuerda: ¿Armas absurdas?",
+      "background": "A colorful voxel world with floating islands and a distant horizon, no characters, no text.",
+      "character_action": "Bloky winks",
+      "emotion": "cool",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "A colorful voxel world with floating islands and a distant horizon, no characters, no ., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "¿Armas absurdas?",
+  "format": "top"
+}
