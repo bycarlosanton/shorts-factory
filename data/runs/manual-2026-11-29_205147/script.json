@@ -1,0 +1,120 @@
+{
+  "title": "Bloky y el reflejo del obby – Terror suave en Roblox",
+  "description": "Bloky descubre que su avatar tiene un doble siniestro en el obby. Un giro inesperado que te hará reír y temblar. #Roblox #Terror #Gaming\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Roblox",
+    "Obby",
+    "Terror suave",
+    "Bloky",
+    "Gaming"
+  ],
+  "hook_text": "¿QUIÉN TE COPIA?",
+  "opinion": "La trama suena reciclada, pero el humor seco la hace entretenida.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A small, blocky blue dog with big eyes and a red collar.",
+    "visual_prompt": "A small, blocky blue dog with big eyes and a red collar., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¿Quién te copia? Bloky entró al obby y notó que su avatar se movía antes que él.",
+      "background": "A dimly lit Roblox obby arena with floating platforms and a large reflective surface on the side.",
+      "character_action": "enter_obstacle_course",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A dimly lit blocky toy-like obby arena with floating platforms and a large reflective surface on the side., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Los bloques crujían, la luz parpadeaba, y una sombra reflejada imitaba cada salto, pero con una sonrisa torcida.",
+      "background": "Close-up of a cracked mirror on a stone wall, blocks trembling, faint flickering lights.",
+      "character_action": "look_at_mirror",
+      "emotion": "scared",
+      "emphasis": [
+        "sombra",
+        "sonrisa"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "Close-up of a cracked mirror on a stone wall, blocks trembling, faint flickering lights., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Bloky intentó avanzar, pero su reflejo llegó dos pasos antes, burlándose con gestos que él nunca haría.",
+      "background": "First-person view of a narrow corridor of blocks, a shadowy silhouette mimicking movements ahead.",
+      "character_action": "try_to_move_forward",
+      "emotion": "angry",
+      "emphasis": [
+        "dos",
+        "pasos"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "First-person view of a narrow corridor of blocks, a shadowy silhouette mimicking movements ahead., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "La neta, esto suena a historia reciclada, pero el humor seco lo vuelve entretenido y algo raro.",
+      "background": "Wide shot of the obby with a comedic graffiti tag on a wall, bright colors.",
+      "character_action": "give_opinion",
+      "emotion": "cool",
+      "emphasis": [
+        "entretenido"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "Wide shot of the obby with a comedic graffiti tag on a wall, bright colors., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "De repente, el espejo se rompió y el avatar original quedó atrapado, mientras el reflejo seguía libre, riendo.",
+      "background": "Shattered mirror fragments scattering on the ground, a lone avatar silhouette trapped behind.",
+      "character_action": "watch_mirror_break",
+      "emotion": "shocked",
+      "emphasis": [
+        "espejo"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "Shattered mirror fragments scattering on the ground, a lone avatar silhouette trapped behind., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Ahora, cada vez que alguien pregunta '¿Quién te copia?', Bloky responde con la misma risa, y el ciclo vuelve a empezar.",
+      "background": "The same reflective surface now calm, showing Bloky’s avatar smiling, loop ready.",
+      "character_action": "laugh_and_repeat",
+      "emotion": "cool",
+      "emphasis": [
+        "ciclo",
+        "empezar"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_left",
+      "background_prompt": "The same reflective surface now calm, showing Bloky’s avatar smiling, loop ready., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "¿Quién te copia?",
+  "format": "historia"
+}

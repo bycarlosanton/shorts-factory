@@ -1,0 +1,150 @@
+{
+  "run_id": "manual-2026-11-29_205147",
+  "started": "2026-11-30T02:51:47+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 66.35
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 6.01
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 10.56
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 72.88
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 84.34
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 4.02
+    }
+  ],
+  "providers": {
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": false,
+        "detail": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+        "at": "2026-11-30T02:52:52+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T02:52:53+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T02:52:59+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T02:53:10+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T02:53:15+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T02:53:48+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T02:53:54+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": false,
+        "detail": "ProviderError: cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (99045918-f585-4af8-9c17-eb2ddc45a19d)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}",
+        "at": "2026-11-30T02:54:03+00:00"
+      },
+      {
+        "provider": "pollinations",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T02:54:09+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T02:54:15+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T02:54:22+00:00"
+      }
+    ]
+  },
+  "warnings": [],
+  "errors": [],
+  "title": "Bloky y el reflejo del obby – Terror suave en Roblox",
+  "duration": 42.533008,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "pollinations",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    }
+  ],
+  "finished": "2026-11-30T02:55:51+00:00",
+  "video_url": "https://youtube.com/shorts/gh28CCmOlpo",
+  "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-8e6b39354cd21dfd33f1",
+  "final_status": "publicado"
+}
