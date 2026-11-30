@@ -90,9 +90,12 @@ def _gemini(messages: list[dict], model: str, temperature: float) -> str:
         else:
             body["systemInstruction"] = {"parts": [{"text": system}]}
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-    r = session().post(url, json=body, headers={"x-goog-api-key": key}, timeout=120)
+    r = session().post(url, json=body, headers={"x-goog-api-key": key}, timeout=60)
     raise_for(r, "gemini")
-    data = r.json()
+    try:
+        data = r.json()
+    except ValueError as exc:
+        raise BadOutput(f"gemini HTTP {r.status_code} sin JSON: {r.text[:200]!r}") from exc
     try:
         parts = data["candidates"][0]["content"]["parts"]
     except (KeyError, IndexError) as exc:
@@ -114,12 +117,15 @@ def _openai_compat(provider: str, messages: list[dict], model: str, temperature:
     body = {"model": model, "messages": messages, "temperature": temperature,
             "response_format": {"type": "json_object"}}
     s = session()
-    r = s.post(f"{base}/chat/completions", json=body, headers=headers, timeout=120)
+    r = s.post(f"{base}/chat/completions", json=body, headers=headers, timeout=60)
     if r.status_code == 400 and "response_format" in r.text:
         body = {k: v for k, v in body.items() if k != "response_format"}
-        r = s.post(f"{base}/chat/completions", json=body, headers=headers, timeout=120)
+        r = s.post(f"{base}/chat/completions", json=body, headers=headers, timeout=60)
     raise_for(r, provider)
-    data = r.json()
+    try:
+        data = r.json()
+    except ValueError as exc:
+        raise BadOutput(f"{provider} HTTP {r.status_code} sin JSON: {r.text[:200]!r}") from exc
     try:
         return data["choices"][0]["message"]["content"] or ""
     except (KeyError, IndexError) as exc:
