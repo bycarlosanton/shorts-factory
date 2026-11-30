@@ -116,6 +116,13 @@ script:
                      "préstamo", "abogado", "legal", "elecciones", "político", "suicidio",
                      "autolesión", "droga", "apuesta", "casino"]
 
+# Revisor: segunda lectura del guion que corrige erratas y jerga SIN reescribirlo.
+# Si falla o propone algo inválido, se usa el guion original (nunca detiene la producción).
+review:
+  enabled: true
+  avoid_terms: ["lag", "bug", "glitch", "input", "ping", "fps", "hitbox", "latencia",
+                "framerate", "servidor", "código"]
+
 voice:
   # Orden de respaldo. edge = Microsoft Edge TTS (no oficial, tiempos por palabra exactos),
   # kokoro = local en CPU (pesos desde GitHub), piper = local en CPU (voces desde Hugging Face).

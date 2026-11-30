@@ -12,7 +12,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from . import config as C
-from . import github, planner, render, state, trends, visuals, voice, youtube
+from . import github, planner, render, review, state, trends, visuals, voice, youtube
 from . import script as scriptmod
 from .log import RunLog, now_iso
 
@@ -155,6 +155,7 @@ def run(cfg: dict, slot: str | None = None, dry_run: bool = False, force: bool =
                 idea_file.write_text(json.dumps(idea, ensure_ascii=False, indent=2), encoding="utf-8")
             with runlog.step("guion"):
                 script = scriptmod.write(cfg, idea, runlog, quota)
+                script = review.review(cfg, script, idea, runlog, quota)
                 script_file.write_text(json.dumps(script, ensure_ascii=False, indent=2), encoding="utf-8")
         runlog.data["title"] = script["title"]
         state.upsert_run({"run_id": run_id, "title": script["title"], "topic": idea.get("topic", ""),

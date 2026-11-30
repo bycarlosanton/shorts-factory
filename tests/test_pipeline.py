@@ -163,3 +163,43 @@ def test_pedido_manual_rechaza_temas_prohibidos_y_formatos_malos(aislado):
         planner.plan_manual(cfg, "consejos para apuestas y casinos en línea", None, [], {}, 1)
     with pytest.raises(ValueError):
         planner.plan_manual(cfg, "los mejores obbys", "formato_inventado", [], {}, 1)
+
+
+def _guion_base(cfg):
+    from factory import mock, script as scriptmod
+    return scriptmod.normalize(cfg, mock._script_for("top", 5, "number"), "top")
+
+
+def test_revisor_corrige_erratas_sin_reescribir(aislado):
+    from factory import review
+    cfg = C.load()
+    s = _guion_base(cfg)
+    orig = s["scenes"][1]["narration"]
+    reply = {"scenes": [{"index": 1, "narration": orig + " Así de fácil."}], "changes": ["x"]}
+    new, changes = review.apply(cfg, s, reply)
+    assert changes and new["scenes"][1]["narration"].endswith("Así de fácil.")
+    assert new["scenes"][0]["narration"] == s["scenes"][0]["narration"]
+    assert s["scenes"][1]["narration"] == orig  # el original no se toca
+
+
+def test_revisor_descarta_reescrituras_y_respuestas_malas(aislado):
+    from factory import review
+    cfg = C.load()
+    s = _guion_base(cfg)
+    reescrita = {"scenes": [{"index": 2, "narration": "algo completamente distinto sin relación alguna aquí"}]}
+    assert review.apply(cfg, s, reescrita)[0] is s
+    for basura in (None, {"ok": True}, {"scenes": "no"}, {"scenes": [{"index": 9, "narration": "x"}]}):
+        assert review.apply(cfg, s, basura)[0] is s
+    con_jerga = {"scenes": [{"index": 1, "narration": s["scenes"][1]["narration"] + " hubo mucho lag"}]}
+    assert review.apply(cfg, s, con_jerga)[0] is s
+
+
+def test_revisor_nunca_detiene_la_produccion(aislado, monkeypatch):
+    from factory import llm, review
+    cfg = C.load()
+    s = _guion_base(cfg)
+    monkeypatch.setattr(C, "is_mock", lambda: False)
+    monkeypatch.setattr(llm, "complete_json", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("caído")))
+    assert review.review(cfg, s, {"topic": "t"}) is s
+    cfg["review"]["enabled"] = False
+    assert review.review(cfg, s, {"topic": "t"}) is s
