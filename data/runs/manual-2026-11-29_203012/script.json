@@ -1,0 +1,121 @@
+{
+  "title": "Los 3 errores de novato en Roblox con Bloky",
+  "description": "Bloky muestra los tropiezos típicos de los nuevos jugadores en Roblox. Descubre cómo un giro inesperado los salva al final. #Roblox #Novatos #GamingShort\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Roblox",
+    "Novato",
+    "Errores",
+    "Gaming",
+    "Shorts",
+    "Bloky"
+  ],
+  "hook_text": "¡ERROR FATAL!",
+  "opinion": "En mi experiencia, la prisa mata; mejor planear antes de actuar.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A small, friendly robot mascot with a blue square body, big eyes, and a glowing antenna, in a voxel style.",
+    "visual_prompt": "A small, friendly robot mascot with a blue square body, big eyes, and a glowing antenna, in a voxel style., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¡Error fatal! Bloky se lanza al juego sin leer el tutorial.",
+      "background": "A colorful voxel cityscape with towering block buildings, neon signs, and floating platforms, empty of characters, bright sky.",
+      "character_action": "Bloky jumps into the game world.",
+      "emotion": "shocked",
+      "emphasis": [
+        "Error"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "A colorful voxel cityscape with towering block buildings, neon signs, and floating platforms, empty of characters, bright sky., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Primer tropiezo: compra todas las skins de golpe y agota su Robux y se queda sin monedas para comprar lo esencial.",
+      "background": "A neon-lit block market with stalls of virtual items, no characters, bright blocky textures.",
+      "character_action": "Bloky clicks frantically on skins.",
+      "emotion": "sad",
+      "emphasis": [
+        "Robux"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "A neon-lit block market with stalls of virtual items, no characters, bright blocky textures., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Segundo error: corre al PvP sin armadura, y recibe un golpe de muerte instantánea.",
+      "background": "A block arena with floating platforms and a central arena, no characters, stark lighting.",
+      "character_action": "Bloky dashes into PvP arena.",
+      "emotion": "shocked",
+      "emphasis": [
+        "golpe"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_left",
+      "background_prompt": "A block arena with floating platforms and a central arena, no characters, stark lighting., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Tercer fallo: ignora el chat del equipo y se pierde la misión clave.",
+      "background": "A block headquarters interior with empty desks and holographic screens, no characters.",
+      "character_action": "Bloky ignores chat bubbles.",
+      "emotion": "thinking",
+      "emphasis": [
+        "misión"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "A block headquarters interior with empty desks and holographic screens, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Yo pienso que la prisa mata; mejor leer, equipar y comunicar, como digo siempre.",
+      "background": "A quiet block library with floating books and glowing code panels, empty of characters.",
+      "character_action": "Bloky reflects with a thoughtful pose.",
+      "emotion": "cool",
+      "emphasis": [
+        "prisa"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A quiet block library with floating books and glowing code panels, empty of characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "De repente, un NPC le regala un mapa secreto y Bloky gana sin esfuerzo, ¡cierre épico! ¡Error fatal! y vuelve a intentarlo.",
+      "background": "A hidden block cave with glowing runes and a treasure chest, no characters.",
+      "character_action": "Bloky receives a glowing map.",
+      "emotion": "happy",
+      "emphasis": [
+        "cierre",
+        "épico"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "A hidden block cave with glowing runes and a treasure chest, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "¡Error fatal! y vuelve a intentarlo.",
+  "format": "historia"
+}
