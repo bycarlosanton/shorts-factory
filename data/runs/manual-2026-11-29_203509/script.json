@@ -1,0 +1,118 @@
+{
+  "title": "Top 3 errores de triples que arruinan tu tiro | Gamer MX",
+  "description": "Descubre los bugs que te hacen fallar los triples y cómo evitarlos. Humor gamer y consejos rápidos. #Baloncesto #Gaming #Errores\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "baloncesto",
+    "triples",
+    "errores comunes",
+    "gamer mexicano",
+    "tips basketball"
+  ],
+  "hook_text": "FALLAS TUS TRIPLES",
+  "opinion": "El error más mortal es la falta de ritmo; sin él, cualquier tiro se vuelve un lag visual que arruina la partida",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A cute blocky mascot with a gaming headset, bright colors, standing upright",
+    "visual_prompt": "A cute blocky mascot with a gaming headset, bright colors, standing upright, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¿Fallas tus triples? Te revelo los bugs que arruinan tu tiro y te hacen perder puntos.",
+      "background": "low-poly block basketball court, neon accents, empty, perspective view",
+      "character_action": "Bloky points at the camera",
+      "emotion": "cool",
+      "emphasis": [
+        "Fallas",
+        "bugs"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "low-poly block basketball court, neon accents, empty, perspective view, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Error #3: No alineas los pies, como un avatar sin colisión, y pierdes estabilidad.",
+      "background": "low-poly block basketball court, neon accents, empty, perspective view",
+      "character_action": "Bloky raises eyebrows",
+      "emotion": "thinking",
+      "emphasis": [
+        "pies"
+      ],
+      "overlay": {
+        "type": "number",
+        "value": "#3"
+      },
+      "motion": "pan_right",
+      "background_prompt": "low-poly block basketball court, neon accents, empty, perspective view, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Error #2: Sueltas la pelota antes del salto, como un lag de input, y el arco se desactiva.",
+      "background": "low-poly block basketball court, neon accents, empty, perspective view",
+      "character_action": "Bloky mimics a lag",
+      "emotion": "shocked",
+      "emphasis": [
+        "lag"
+      ],
+      "overlay": {
+        "type": "number",
+        "value": "#2"
+      },
+      "motion": "drift",
+      "background_prompt": "low-poly block basketball court, neon accents, empty, perspective view, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Error #1: Falta de ritmo, el tiro se vuelve un lag visual que destruye la partida y te deja fuera de juego.",
+      "background": "low-poly block basketball court, neon accents, empty, perspective view",
+      "character_action": "Bloky slams the controller",
+      "emotion": "angry",
+      "emphasis": [
+        "ritmo"
+      ],
+      "overlay": {
+        "type": "number",
+        "value": "#1"
+      },
+      "motion": "shake",
+      "background_prompt": "low-poly block basketball court, neon accents, empty, perspective view, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Mi opinión: sin ritmo, cualquier triple se vuelve un bug fatal, pierdes la partida antes de empezar.",
+      "background": "low-poly block basketball court, neon accents, empty, perspective view",
+      "character_action": "Bloky nods confidently",
+      "emotion": "cool",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "low-poly block basketball court, neon accents, empty, perspective view, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "¿Fallas tus triples? Entonces corrige esos bugs, recupera el ritmo y vuelve a intentarlo sin lag.",
+      "background": "low-poly block basketball court, neon accents, empty, perspective view",
+      "character_action": "Bloky gives a thumbs up",
+      "emotion": "cool",
+      "emphasis": [
+        "Fallas"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_left",
+      "background_prompt": "low-poly block basketball court, neon accents, empty, perspective view, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "¿Fallas tus triples? Entonces corrige esos bugs, recupera el ritmo y vuelve a intentarlo sin lag.",
+  "format": "top"
+}

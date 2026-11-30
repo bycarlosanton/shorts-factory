@@ -1,0 +1,144 @@
+{
+  "run_id": "manual-2026-11-29_203509",
+  "started": "2026-11-30T02:35:09+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 67.87
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 5.76
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 9.38
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 78.75
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 72.19
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 3.8
+    }
+  ],
+  "providers": {
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": false,
+        "detail": "gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+        "at": "2026-11-30T02:36:16+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T02:36:17+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T02:36:22+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T02:36:32+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T02:36:55+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T02:37:08+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T02:37:17+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T02:37:35+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T02:37:43+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T02:37:50+00:00"
+      }
+    ]
+  },
+  "warnings": [],
+  "errors": [],
+  "title": "Top 3 errores de triples que arruinan tu tiro | Gamer MX",
+  "duration": 41.866016,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    }
+  ],
+  "finished": "2026-11-30T02:39:07+00:00",
+  "video_url": "https://youtube.com/shorts/AIp3yP4rTqU",
+  "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-347e3bfe7673bf07524a",
+  "final_status": "publicado"
+}
