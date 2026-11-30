@@ -129,3 +129,37 @@ def test_estado_tras_subir(monkeypatch, tmp_path, privacy, got, audited, expecte
     assert entry["status"] == expected and entry["video_url"].endswith("/VID")
     assert sent["status"]["privacyStatus"] == privacy
     assert state.Quota().used("youtube_insert") == 1
+
+
+def test_pedido_manual_usa_el_tema_sin_tendencias_ni_tope(aislado, monkeypatch):
+    cfg = C.load()
+    from factory import llm, trends
+    vistos = {}
+    orig = llm.complete_json
+
+    def espia(cfg_, system, prompt, purpose, **kw):
+        if purpose == "ideas":
+            vistos["prompt"] = prompt
+        return orig(cfg_, system, prompt, purpose, **kw)
+
+    monkeypatch.setattr(llm, "complete_json", espia)
+    monkeypatch.setattr(trends, "collect", lambda *a, **k: (_ for _ in ()).throw(
+        AssertionError("un pedido manual no debe consultar tendencias")))
+    # el tope diario no aplica a pedidos manuales
+    monkeypatch.setattr(pipeline, "uploads_today", lambda cfg_: 99)
+    res = pipeline.run(cfg, tema="los 3 peores trucos para cocinar arroz", formato="top")
+    assert res["status"] == "en_bandeja" and res["run_id"].startswith("manual-")
+    assert "los 3 peores trucos para cocinar arroz" in vistos["prompt"]
+    idea = json.loads((aislado / "data" / "runs" / res["run_id"] / "idea.json").read_text("utf-8"))
+    assert idea["format"] == "top" and idea["_manual"] is True
+
+
+def test_pedido_manual_rechaza_temas_prohibidos_y_formatos_malos(aislado):
+    cfg = C.load()
+    from factory import planner
+    with pytest.raises(ValueError):
+        planner.plan_manual(cfg, "", None, [], {}, 1)
+    with pytest.raises(ValueError):
+        planner.plan_manual(cfg, "consejos para apuestas y casinos en línea", None, [], {}, 1)
+    with pytest.raises(ValueError):
+        planner.plan_manual(cfg, "los mejores obbys", "formato_inventado", [], {}, 1)

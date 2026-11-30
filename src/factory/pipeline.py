@@ -106,16 +106,23 @@ def _do_upload(cfg: dict, script: dict, video: Path, privacy: str, runlog, quota
             "publish_at": publish_at.isoformat() if publish_at else None}
 
 
-def run(cfg: dict, slot: str | None = None, dry_run: bool = False, force: bool = False) -> dict:
+def run(cfg: dict, slot: str | None = None, dry_run: bool = False, force: bool = False,
+        tema: str | None = None, formato: str | None = None) -> dict:
     if not cfg.get("enabled", True):
         LOG.info("pipeline apagado (enabled: false o FACTORY_DISABLED=1)")
         return {"status": "disabled"}
-    run_id, publish_time = (slot, None) if slot else slot_for(cfg)
+    tema = (tema or "").strip() or None
+    if tema:
+        # Pedido manual: corrida propia (no consume ni repite el horario programado) y sin tope diario.
+        tz = ZoneInfo(C.get(cfg, "publish.timezone", "America/Mexico_City"))
+        run_id, publish_time = slot or "manual-" + datetime.now(tz).strftime("%Y-%m-%d_%H%M%S"), None
+    else:
+        run_id, publish_time = (slot, None) if slot else slot_for(cfg)
     prev = state.find_run(run_id)
     if prev and prev.get("status") in DONE and not force:
         LOG.info("la corrida %s ya terminó (%s); nada que hacer", run_id, prev["status"])
         return {"status": "skipped", "run_id": run_id, "reason": "ya hecho"}
-    if not force and not dry_run and uploads_today(cfg) >= int(C.get(cfg, "publish.max_uploads_per_day", 2)):
+    if not tema and not force and not dry_run and uploads_today(cfg) >= int(C.get(cfg, "publish.max_uploads_per_day", 2)):
         LOG.info("tope diario de videos alcanzado")
         return {"status": "skipped", "run_id": run_id, "reason": "tope diario"}
 
@@ -133,11 +140,18 @@ def run(cfg: dict, slot: str | None = None, dry_run: bool = False, force: bool =
             idea = json.loads(idea_file.read_text(encoding="utf-8"))
             runlog.warn("reintento: reutilizo el guion guardado de este horario")
         else:
-            with runlog.step("tendencias"):
-                tr = trends.collect(cfg, runlog)
-                runlog.data["trends_count"] = len(tr)
+            tr = []
+            if not tema:
+                with runlog.step("tendencias"):
+                    tr = trends.collect(cfg, runlog)
+                    runlog.data["trends_count"] = len(tr)
             with runlog.step("planeación"):
-                idea = planner.plan(cfg, tr, state.history(), state.performance(), seed, runlog, quota)
+                if tema:
+                    idea = planner.plan_manual(cfg, tema, formato, state.history(),
+                                               state.performance(), seed, runlog, quota)
+                else:
+                    idea = planner.plan(cfg, tr, state.history(), state.performance(), seed,
+                                        runlog, quota)
                 idea_file.write_text(json.dumps(idea, ensure_ascii=False, indent=2), encoding="utf-8")
             with runlog.step("guion"):
                 script = scriptmod.write(cfg, idea, runlog, quota)

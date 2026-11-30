@@ -144,6 +144,23 @@ Para cambiar las horas edita ambos lugares (los cron están en UTC; CDMX = UTC�
 
 ---
 
+## 7b. Pedir un video de un tema concreto
+
+*Actions → Producción de Shorts → Run workflow* tiene dos campos extra:
+
+- **tema**: escribe lo que quieres, en lenguaje normal (p. ej. «los 3 peores trucos para obbys»).
+  Vacío = el pipeline elige solo, como siempre.
+- **formato**: `auto` (lo elige el planeador) o uno de `top`, `historia`, `mito`, `que_harias`,
+  `tier`, `pov`.
+
+Con un tema, la corrida es independiente de los horarios programados: no consulta tendencias,
+no cuenta para el tope diario de subidas y usa tu pedido tal cual. Los temas sensibles (salud,
+dinero real, apuestas, política, tragedias, personas reales) se rechazan con un mensaje claro.
+El estilo visual sigue siendo el del canal (bloques); para cambiarlo, ver la sección 8.
+Marca **dry_run** si primero quieres ver el resultado sin subirlo.
+
+---
+
 ## 8. Cambiar de nicho
 
 Edita en `config.yaml`: `niche` (nombre, audiencia, temas semilla, palabras de tendencia),
