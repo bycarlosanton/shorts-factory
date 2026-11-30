@@ -1,207 +1,133 @@
 {
   "run_id": "2026-11-30_1430",
-  "started": "2026-11-30T01:28:58+00:00",
+  "started": "2026-11-30T02:14:18+00:00",
   "status": "ok",
   "steps": [
     {
-      "step": "tendencias",
-      "status": "ok",
-      "seconds": 0.93
-    },
-    {
-      "step": "planeación",
-      "status": "ok",
-      "seconds": 70.03
-    },
-    {
-      "step": "guion",
-      "status": "ok",
-      "seconds": 69.81
-    },
-    {
       "step": "voz",
       "status": "ok",
-      "seconds": 8.66
+      "seconds": 6.28
     },
     {
       "step": "visuales",
       "status": "ok",
-      "seconds": 66.14
+      "seconds": 52.27
     },
     {
       "step": "render",
       "status": "ok",
-      "seconds": 50.7
+      "seconds": 41.51
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 3.73
     }
   ],
   "providers": {
-    "tendencias": [
-      {
-        "provider": "youtube_popular",
-        "ok": false,
-        "detail": "sin YOUTUBE_API_KEY",
-        "at": "2026-11-30T01:28:58+00:00"
-      },
-      {
-        "provider": "google_trends_rss",
-        "ok": true,
-        "detail": "20 elementos",
-        "at": "2026-11-30T01:28:59+00:00"
-      },
-      {
-        "provider": "roblox_explore",
-        "ok": true,
-        "detail": "50 elementos",
-        "at": "2026-11-30T01:28:59+00:00"
-      },
-      {
-        "provider": "steam_top",
-        "ok": true,
-        "detail": "20 elementos",
-        "at": "2026-11-30T01:28:59+00:00"
-      }
-    ],
-    "llm:ideas": [
-      {
-        "provider": "gemini",
-        "ok": false,
-        "detail": "gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-        "at": "2026-11-30T01:30:07+00:00"
-      },
-      {
-        "provider": "groq",
-        "ok": true,
-        "detail": "",
-        "at": "2026-11-30T01:30:09+00:00"
-      }
-    ],
-    "llm:script": [
-      {
-        "provider": "gemini",
-        "ok": false,
-        "detail": "gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-        "at": "2026-11-30T01:31:14+00:00"
-      },
-      {
-        "provider": "groq",
-        "ok": true,
-        "detail": "",
-        "at": "2026-11-30T01:31:19+00:00"
-      }
-    ],
     "voz": [
       {
         "provider": "edge",
         "ok": true,
         "detail": "",
-        "at": "2026-11-30T01:31:28+00:00"
-      }
-    ],
-    "imagen:character": [
-      {
-        "provider": "cf_flux2",
-        "ok": true,
-        "detail": "",
-        "at": "2026-11-30T01:31:34+00:00"
+        "at": "2026-11-30T02:14:24+00:00"
       }
     ],
     "imagen:scene": [
       {
         "provider": "cf_flux2",
         "ok": false,
-        "detail": "ProviderError: cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (f1c58b55-f3f5-4fe0-9938-df4714314761)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}",
-        "at": "2026-11-30T01:31:38+00:00"
+        "detail": "ProviderError: cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (609e9596-3a37-4c67-8632-26ffd62f1222)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}",
+        "at": "2026-11-30T02:14:30+00:00"
       },
       {
         "provider": "cf_flux2",
         "ok": false,
-        "detail": "ProviderError: cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (3c1925ce-e8a6-4069-8094-04703468772a)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}",
-        "at": "2026-11-30T01:31:54+00:00"
+        "detail": "ProviderError: cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (be5e2d14-89f8-4814-b62e-21361f5c05ff)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}",
+        "at": "2026-11-30T02:14:40+00:00"
       },
       {
         "provider": "cf_flux2",
         "ok": false,
-        "detail": "ProviderError: cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (602a745a-3314-4552-9090-a077ae6ce08b)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}",
-        "at": "2026-11-30T01:32:08+00:00"
+        "detail": "ProviderError: cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (5fce9a3c-39af-4933-a046-7f97ac8ffefa)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}",
+        "at": "2026-11-30T02:14:50+00:00"
       },
       {
         "provider": "cf_flux2",
         "ok": true,
         "detail": "",
-        "at": "2026-11-30T01:32:17+00:00"
+        "at": "2026-11-30T02:15:01+00:00"
       }
     ],
     "imagen:background": [
       {
         "provider": "cf_flux2",
-        "ok": false,
-        "detail": "ProviderError: cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (c9b30074-35f5-41d4-bedf-1211e24c5b9d)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}",
-        "at": "2026-11-30T01:31:45+00:00"
-      },
-      {
-        "provider": "pollinations",
         "ok": true,
         "detail": "",
-        "at": "2026-11-30T01:31:50+00:00"
+        "at": "2026-11-30T02:14:35+00:00"
       },
       {
         "provider": "cf_flux2",
         "ok": true,
         "detail": "",
-        "at": "2026-11-30T01:32:03+00:00"
+        "at": "2026-11-30T02:14:46+00:00"
       },
       {
         "provider": "cf_flux2",
         "ok": true,
         "detail": "",
-        "at": "2026-11-30T01:32:14+00:00"
+        "at": "2026-11-30T02:14:58+00:00"
       },
       {
         "provider": "cf_flux2",
         "ok": true,
         "detail": "",
-        "at": "2026-11-30T01:32:26+00:00"
+        "at": "2026-11-30T02:15:09+00:00"
       },
       {
         "provider": "cf_flux2",
         "ok": true,
         "detail": "",
-        "at": "2026-11-30T01:32:33+00:00"
+        "at": "2026-11-30T02:15:16+00:00"
       }
     ]
   },
-  "warnings": [],
+  "warnings": [
+    "reintento: reutilizo el guion guardado de este horario"
+  ],
   "errors": [],
-  "trends_count": 40,
+  "previous_attempts": 1,
   "title": "Top 3 armas ridículas en One Block Horrors But Gun",
   "duration": 33.872,
   "voice": "edge",
   "music": "chiptune",
   "visual_providers": [
     {
-      "background": "pollinations",
-      "character": "cf_flux2"
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
     },
     {
       "background": "cf_flux2",
-      "character": "cf_flux2"
+      "character": "mascota_guardada"
     },
     {
       "background": "cf_flux2",
-      "character": "cf_flux2"
+      "character": "mascota_guardada"
     },
     {
       "scene": "cf_flux2"
     },
     {
       "background": "cf_flux2",
-      "character": "cf_flux2"
+      "character": "mascota_guardada"
     },
     {
       "background": "cf_flux2",
-      "character": "cf_flux2"
+      "character": "mascota_guardada"
     }
   ],
-  "finished": "2026-11-30T01:33:24+00:00",
-  "dry_run": true
+  "finished": "2026-11-30T02:16:02+00:00",
+  "video_url": "https://youtube.com/shorts/fXn9cRnVTSQ",
+  "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-9a2ef915f90dfe5c5e44",
+  "final_status": "publicado"
 }
