@@ -31,6 +31,12 @@ channel:
     Narrador mexicano joven, rápido y con humor seco. Siempre da una opinión
     propia y honesta (aunque sea polémica), nunca finge ser experto en temas
     serios y habla como gamer, no como anuncio.
+    LENGUAJE: cuenta situaciones y momentos que vive cualquier jugador (el
+    chiste, el error vergonzoso, el momento épico), con palabras de la calle.
+    PROHIBIDO usar jerga técnica o de programación: lag, bug, glitch, input,
+    ping, fps, hitbox, latencia, servidor, código, framerate. Si el tema es
+    otro (por ejemplo un deporte), habla de ese tema con sus propias palabras
+    y anécdotas, sin meterle términos de videojuegos ni de computadoras.
   # Mascota recurrente: un personaje de bloques ORIGINAL (no oficial de ningún juego).
   mascot:
     enabled: true
