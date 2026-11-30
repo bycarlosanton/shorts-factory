@@ -1,0 +1,96 @@
+{
+  "title": "Tipos de jugador en Murder Mystery 2: del 5 al 1",
+  "description": "Descubre los jugadores que hacen de Murder Mystery 2 un caos total. Ríe con cada tipo y elige tu favorito. #MurderMystery2 #Gaming #Shorts\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Murder Mystery 2",
+    "tipos de jugador",
+    "gaming short",
+    "MurderMystery2",
+    "gaming",
+    "shorts"
+  ],
+  "hook_text": "¡NO LO VAS!",
+  "opinion": "El que se queda mirando la pared es el rey del despiste, pero sin él no habría risas.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "a cute blocky mascot with a blue cap and big eyes, holding a magnifying glass",
+    "visual_prompt": "a cute blocky mascot with a blue cap and big eyes, holding a magnifying glass, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¡No lo vas a creer! En Murder Mystery 2 hay jugadores que convierten la partida en show.",
+      "background": "pixelated city street made of colorful blocks, night lighting, no characters, no text",
+      "character_action": "none",
+      "emotion": "shocked",
+      "emphasis": [
+        "show"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "pixelated city street made of colorful blocks, night lighting, no characters, no , empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Número #3: el “Fantasma del Chat”. Aparece, escribe memes, no dice nada y cuando el asesino aparece, sigue ignorando.",
+      "background": "pixelated alley made of gray blocks, dim lights, no characters, no text",
+      "character_action": "none",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "number",
+        "value": "#3"
+      },
+      "motion": "pan_left",
+      "background_prompt": "pixelated alley made of gray blocks, dim lights, no characters, no , empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Número #2: el “Cazador de pistas”. Se vuelve detective, marca cada objeto, pero al final culpa al inocente y pierde.",
+      "background": "pixelated library made of wooden blocks, shelves full of books, no characters, no text",
+      "character_action": "none",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "number",
+        "value": "#2"
+      },
+      "motion": "drift",
+      "background_prompt": "pixelated library made of wooden blocks, shelves full of books, no characters, no , empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Número #1: el “Mira‑pared”. Se queda mirando la pared todo el round, ni una pista, pero su silencio genera risas épicas.",
+      "background": "pixelated hallway made of bright blocks, a blank wall, no characters, no text",
+      "character_action": "none",
+      "emotion": "happy",
+      "emphasis": [],
+      "overlay": {
+        "type": "number",
+        "value": "#1"
+      },
+      "motion": "push_in",
+      "background_prompt": "pixelated hallway made of bright blocks, a blank wall, no characters, no , empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Mi opinión: el Mira‑pared es el rey del despiste, sin él no habría risas, y ahora, ¿qué esperas para ver el próximo show? ¡No lo vas a creer!",
+      "background": "pixelated arena made of neon blocks, spotlights, no characters, no text",
+      "character_action": "none",
+      "emotion": "cool",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "pixelated arena made of neon blocks, spotlights, no characters, no , empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    }
+  ],
+  "loop_line": "¡No lo vas a creer!",
+  "format": "top"
+}

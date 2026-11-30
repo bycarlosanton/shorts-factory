@@ -1,0 +1,128 @@
+{
+  "run_id": "manual-2026-11-29_212149",
+  "started": "2026-11-30T03:21:49+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 71.16
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 4.28
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 9.08
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 85.15
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 53.74
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 4.16
+    }
+  ],
+  "providers": {
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": false,
+        "detail": "gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+        "at": "2026-11-30T03:22:58+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T03:23:00+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T03:23:04+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T03:23:13+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T03:23:42+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T03:23:49+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T03:23:58+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T03:24:06+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-11-30T03:24:38+00:00"
+      }
+    ]
+  },
+  "warnings": [],
+  "errors": [],
+  "title": "Tipos de jugador en Murder Mystery 2: del 5 al 1",
+  "duration": 44.032,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    }
+  ],
+  "finished": "2026-11-30T03:25:36+00:00",
+  "video_url": "https://youtube.com/shorts/KprYAw9Vtw4",
+  "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-0936860878dd044b823d",
+  "final_status": "publicado"
+}
