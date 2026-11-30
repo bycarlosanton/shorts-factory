@@ -70,7 +70,7 @@ se sube solo. Cerrar el issue lo descarta.
 
 | Etapa | Orden | Notas |
 |---|---|---|
-| LLM | Gemini → Groq → GitHub Models → Mistral → OpenRouter → Cloudflare | GitHub Models no necesita clave dentro de Actions |
+| LLM | Gemini → Groq → Mistral → OpenRouter → Cloudflare | GitHub Models se retiró el 30-jul-2026 y ya no se usa (verificado 2026-11-29 en docs.github.com) |
 | Imagen | FLUX.2 klein (Cloudflare) → Pollinations → FLUX.1 schnell → procedural | presupuesto diario de neuronas configurable |
 | Voz | edge-tts → Kokoro (CPU) → Piper (CPU) | la misma voz en todo el video |
 | Tendencias | YouTube mostPopular, Google Trends RSS, Roblox explore, Steam | cada fuente falla en silencio |

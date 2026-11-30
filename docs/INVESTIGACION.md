@@ -9,7 +9,7 @@ quedó configurable y el workflow de diagnóstico mide lo que tu cuenta tiene re
 | Área | Se mantiene | Se reemplaza / agrega | Por qué |
 |---|---|---|---|
 | Ejecución | GitHub Actions, repo público | commit de estado en cada corrida | runners estándar gratis en repos públicos; los cron se apagan tras 60 días sin actividad |
-| LLM | Gemini, Groq, Cloudflare | + GitHub Models, Mistral, OpenRouter; − Cerebras | Gemini 2.5 se retiró; GitHub Models no requiere clave en Actions; Cerebras ya no tiene capa gratis sin tarjeta |
+| LLM | Gemini, Groq, Cloudflare | + Mistral, OpenRouter; − Cerebras, − GitHub Models | Gemini 2.5 se retiró; GitHub Models se retiró el 30-jul-2026 (docs.github.com, 2026-11-29); Cerebras ya no tiene capa gratis sin tarjeta |
 | Imagen | Cloudflare FLUX.1 schnell, Pollinations, procedural | + FLUX.2 klein 4B (Cloudflare) con referencias de imagen | 9:16 nativo y consistencia de personaje por referencia, con costo conocido en neuronas |
 | Video IA | — | modo híbrido con clips propios (OpenArt en sesión) | no hay vía gratuita fiable por API; ZeroGPU limita a ~3 ejecuciones/día en cuentas free |
 | Movimiento | Ken Burns | animación por capas (fondo + personaje recortado) | YouTube cita los "slideshows de imágenes" como contenido genérico |
@@ -38,7 +38,7 @@ quedó configurable y el workflow de diagnóstico mide lo que tu cuenta tiene re
   (página de límites de Groq leída 14-sep-2026 según benchlm; consola = fuente autoritativa).
 - OpenRouter `:free`: 20 RPM y 50 peticiones/día (1,000 tras comprar 10 USD alguna vez);
   router `openrouter/free` (docs de OpenRouter; pinggy.io verificado 27-oct-2026).
-- GitHub Models: dentro de Actions basta `permissions: models: read` y el `GITHUB_TOKEN`
+- GitHub Models: RETIRADO el 30-jul-2026 (docs.github.com/en/rest/models/inference, consultado 2026-11-29); ya no está en la cadena
   (github.blog; docs.github.com/github-models).
 - Mistral: "Free mode" con límites visibles solo en la consola; puede usar datos para entrenar
   (docs/help de Mistral; developersdigest verificado 18-oct-2026).

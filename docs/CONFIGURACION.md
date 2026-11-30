@@ -29,7 +29,7 @@ solo visibles para quien tiene permiso de escritura).
 |---|---|---|
 | `GEMINI_API_KEY` | aistudio.google.com → *Get API key* | Sin tarjeta. Usa alias `gemini-flash-latest`, `gemini-flash-lite-latest` y Gemma 4. Revisa tus límites reales en AI Studio → *Rate limits*. |
 | `GROQ_API_KEY` | console.groq.com → *API Keys* | Sin tarjeta. `openai/gpt-oss-120b`. |
-| *(ninguno)* | GitHub Models | Funciona dentro de Actions con el `GITHUB_TOKEN` (permiso `models: read`, ya incluido en los workflows). |
+| *(ninguno)* | GitHub Models | Retirado por GitHub el 30-jul-2026: ya no se usa. Necesitas al menos una clave de LLM (Gemini o Groq). |
 | `MISTRAL_API_KEY` | console.mistral.ai → *API keys* | Opcional. El modo gratuito puede usar tus datos para entrenar. |
 | `OPENROUTER_API_KEY` | openrouter.ai → *Keys* | Opcional. Modelos `:free`: 50 peticiones/día sin compra previa. |
 
@@ -113,7 +113,7 @@ demás. Las versiones traducidas aún dicen 1,600 unidades por subida. Revisa tu
 
 | Secret | Obligatorio | Para qué |
 |---|---|---|
-| `GEMINI_API_KEY` o `GROQ_API_KEY` | recomendado (GitHub Models funciona sin nada) | guion e ideas |
+| `GEMINI_API_KEY` y `GROQ_API_KEY` | al menos una; mejor las dos (Gemini a veces responde 503 por alta demanda) | guion e ideas |
 | `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_API_TOKEN` | recomendado | imágenes IA |
 | `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` | para subir y para analítica | publicación |
 | `YOUTUBE_API_KEY` | recomendado | tendencias y mercado |
