@@ -1,0 +1,230 @@
+{
+  "run_id": "2026-12-01_1430",
+  "started": "2026-12-01T08:32:41+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 1.63
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 20.02
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 27.35
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 9.86
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 36.92
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 38.25
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 4.32
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "48 elementos",
+        "at": "2026-12-01T08:32:41+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-01T08:32:42+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2026-12-01T08:32:42+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-01T08:32:43+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": false,
+        "detail": "gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+        "at": "2026-12-01T08:32:59+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-01T08:33:01+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Collect All Pets Roblox: 44697 recientes, mediana 252",
+        "at": "2026-12-01T08:33:01+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Silent Killer Simulator Roblox: 1280 recientes, mediana 991",
+        "at": "2026-12-01T08:33:02+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Brookhaven Roblox: 185760 recientes, mediana 1412401",
+        "at": "2026-12-01T08:33:02+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Snipe For Animals Roblox: 251 recientes, mediana 2546",
+        "at": "2026-12-01T08:33:03+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-01T08:33:07+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-01T08:33:13+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "groq",
+        "ok": false,
+        "detail": "groq 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8mzgadeepfay2tyq58sx7js` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6258, Requested 2867. Please try again in 8.4375s. Need more tokens? Upgrade to Dev Tier today at h",
+        "at": "2026-12-01T08:33:16+00:00"
+      },
+      {
+        "provider": "mistral",
+        "ok": false,
+        "detail": "auth: falta la variable MISTRAL_API_KEY",
+        "at": "2026-12-01T08:33:16+00:00"
+      },
+      {
+        "provider": "openrouter",
+        "ok": false,
+        "detail": "auth: falta la variable OPENROUTER_API_KEY",
+        "at": "2026-12-01T08:33:16+00:00"
+      },
+      {
+        "provider": "cloudflare",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-01T08:33:30+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-01T08:33:40+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-01T08:33:47+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-01T08:33:53+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-01T08:34:03+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-01T08:34:12+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-01T08:34:17+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-01T08:33:57+00:00"
+      }
+    ]
+  },
+  "warnings": [],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [],
+  "title": "POV: Apuntas al animal y la bola se vuelve desastre en Snipe For Animals",
+  "duration": 34.251,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    }
+  ],
+  "finished": "2026-12-01T08:34:59+00:00",
+  "video_url": "https://youtube.com/shorts/cdhY-TTixUk",
+  "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-69a00fd7f22c9adca1c9",
+  "final_status": "publicado"
+}

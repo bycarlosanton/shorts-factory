@@ -1,0 +1,117 @@
+{
+  "title": "POV: Apuntas al animal y la bola se vuelve desastre en Snipe For Animals",
+  "description": "Intentas ser francotirador y acabas en un caos de bloques. La risa está garantizada. #SnipeForAnimals #Roblox #Gaming\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Snipe For Animals",
+    "Roblox",
+    "gaming",
+    "shorts",
+    "humor"
+  ],
+  "hook_text": "¡TIRO FALLADO!",
+  "opinion": "Intentar ser francotirador en bloques es una broma, pero la risa está asegurada.",
+  "character": {
+    "name": "Narrador",
+    "use_mascot": true,
+    "visual": "A cartoonish Mexican gamer avatar wearing a cap, holding a blocky gun, with the mascot Bloky floating nearby.",
+    "visual_prompt": "A cartoonish Mexican gamer avatar wearing a cap, holding a blocky gun, with the mascot Bloky floating nearby., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "Eres el nuevo francotirador en Snipe For Animals y apuntas al conejito.",
+      "background": "A bright blocky meadow with a distant hill, low-poly trees, and a single rabbit made of cubes.",
+      "character_action": "none",
+      "emotion": "shocked",
+      "emphasis": [
+        "francotirador"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "A bright blocky meadow with a distant hill, low-poly trees, and a single rabbit made of cubes., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Le das al botón, la bola sale disparada, pero... ¡se queda pegada en el aire!",
+      "background": "A clear sky above a flat block terrain, a floating sphere made of translucent blocks hovering.",
+      "character_action": "none",
+      "emotion": "shocked",
+      "emphasis": [
+        "pegada"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "A clear sky above a flat block terrain, a floating sphere made of translucent blocks hovering., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Bloky aparece, se sube a la bola y empieza a girar como trompo, ¡qué desmadre!",
+      "background": "Close-up of the floating sphere, surrounded by colorful block particles, no characters.",
+      "character_action": "Bloky jumps onto sphere",
+      "emotion": "happy",
+      "emphasis": [
+        "trompo"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "Close-up of the floating sphere, surrounded by colorful block particles, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Yo creo que intentar ser francotirador en bloques es una broma, pero la risa está asegurada.",
+      "background": "Wide view of the block arena, empty except for scattered blocks forming a simple arena.",
+      "character_action": "none",
+      "emotion": "cool",
+      "emphasis": [
+        "broma"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "Wide view of the block arena, empty except for scattered blocks forming a simple arena., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "La bola choca contra una montaña de cubos y explota en confeti de zanahorias.",
+      "background": "A massive stack of multicolored blocks forming a mountain, with the sphere crashing into it.",
+      "character_action": "none",
+      "emotion": "shocked",
+      "emphasis": [
+        "confeti"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A massive stack of multicolored blocks forming a mountain, with the sphere crashing into it., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Al final la cámara vuelve a tu cara, y escuchas: '¡Vuelve a intentarlo!' y se repite. ¡TIRO FALLADO!",
+      "background": "Camera zooms back to the player’s blocky viewpoint, showing the horizon of the block world.",
+      "character_action": "none",
+      "emotion": "cool",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_left",
+      "background_prompt": "Camera zooms back to the player’s blocky viewpoint, showing the horizon of the block world., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "¡TIRO FALLADO!",
+  "format": "pov"
+}
