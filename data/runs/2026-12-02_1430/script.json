@@ -1,0 +1,103 @@
+{
+  "title": "Dilema con Roxy en Roblox: ¿Duelo o robo?",
+  "description": "Me enfrento a Roxy y tengo que decidir entre duelo o robo. ¿Cuál elegirías? #Roblox #Roxy #DilemaGamer\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Roblox",
+    "Roxy",
+    "Dilema",
+    "Gaming",
+    "Shorts"
+  ],
+  "hook_text": "DILEMA MORTAL",
+  "opinion": "Perderle la cara a Roxy vale menos que cualquier loot, así que me escabullo y le saco lo que vale.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A cute blocky dog with a red bandana, cartoon style",
+    "visual_prompt": "A cute blocky dog with a red bandana, cartoon style, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¡Dilema mortal! Me topé con Roxy en su zona y el tiempo se detuvo.",
+      "background": "A colorful blocky arena with neon signs and loot crates, no characters.",
+      "character_action": "none",
+      "emotion": "shocked",
+      "emphasis": [
+        "Dilema"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "A colorful blocky arena with neon signs and loot crates, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Opción A: la reto a un duelo, su espada reluce, pero sé que perderle la cara me avergonzaría.",
+      "background": "A blocky throne room with glittering loot piles, no characters.",
+      "character_action": "raise_sword",
+      "emotion": "cool",
+      "emphasis": [
+        "Duelo"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A blocky throne room with glittering loot piles, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Opción B: me escabullo, me escondo tras cajas y le robo el botín sin que se dé cuenta.",
+      "background": "A blocky hallway filled with stacked crates and shadows, no characters.",
+      "character_action": "sneak",
+      "emotion": "thinking",
+      "emphasis": [
+        "Robo"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "A blocky hallway filled with stacked crates and shadows, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Yo pienso que perderle la cara a Roxy vale menos que cualquier botín, así que me meto a hurtadillas y le saco lo que vale.",
+      "background": "A blocky rooftop under a pixelated sunset, no characters.",
+      "character_action": "hide_and_steal",
+      "emotion": "cool",
+      "emphasis": [
+        "perderle",
+        "la",
+        "cara"
+      ],
+      "overlay": {
+        "type": "choice",
+        "value": "A: Duelo | B: Robo"
+      },
+      "motion": "drift",
+      "background_prompt": "A blocky rooftop under a pixelated sunset, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "¿Tú qué harías? Deja tu respuesta y vuelve a ver el inicio, porque el dilema sigue. ¡Dilema mortal!",
+      "background": "A blocky sky with floating clouds and a looping arrow, no characters.",
+      "character_action": "none",
+      "emotion": "happy",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "A blocky sky with floating clouds and a looping arrow, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    }
+  ],
+  "loop_line": "¡Dilema mortal!",
+  "format": "que_harias"
+}

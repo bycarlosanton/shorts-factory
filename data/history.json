@@ -123,5 +123,26 @@
       816497684,
       816497737
     ]
+  },
+  {
+    "run_id": "2026-12-02_1430",
+    "title": "Dilema con Roxy en Roblox: ¿Duelo o robo?",
+    "topic": "ENFRENTÉ A ROXY EN ROBLOX!",
+    "format": "que_harias",
+    "status": "publicado",
+    "created_at": "2026-12-02T15:04:17+00:00",
+    "duration": 33.038,
+    "voice": "edge",
+    "video_id": "oFlo8X46E1U",
+    "video_url": "https://youtube.com/shorts/oFlo8X46E1U",
+    "privacy": "public",
+    "uploaded_at": "2026-12-02T15:06:03+00:00",
+    "publish_at": null,
+    "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-1cedf159ff3a4168dd42",
+    "outbox_release_id": 466480790,
+    "outbox_assets": [
+      822764651,
+      822764713
+    ]
   }
 ]
