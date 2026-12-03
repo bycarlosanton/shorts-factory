@@ -1,0 +1,125 @@
+{
+  "title": "Steal An Egg: ¿Mito o verdad del huevo dorado?",
+  "description": "Muchos creen que al recolectar todos los huevos aparece uno dorado. Yo te cuento la verdad. #StealAnEgg #Mito #HuevoDorado\n\nVídeo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Steal An Egg",
+    "huevo dorado",
+    "mito",
+    "gaming",
+    "Bloky"
+  ],
+  "hook_text": "HUEVO DORADO?",
+  "opinion": "Es puro cuento, el juego solo reparte huevos normales.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A cute blocky blue mascot with big eyes, wearing a tiny cap.",
+    "visual_prompt": "A cute blocky blue mascot with big eyes, wearing a tiny cap., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¿Huevo dorado? ¡Descúbrelo ya!",
+      "background": "A colorful blocky environment with floating platforms and scattered eggs, no characters, no text.",
+      "character_action": "Bloky looks surprised",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A colorful blocky environment with floating platforms and scattered eggs, no characters, no ., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Dicen que al juntar los 30 huevos, aparece uno brillante que vale mil puntos.",
+      "background": "A colorful blocky environment with floating platforms and scattered eggs, no characters, no text.",
+      "character_action": "Bloky holds an egg",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "A colorful blocky environment with floating platforms and scattered eggs, no characters, no ., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "¿Suena a leyenda? Yo lo probé mil veces y nunca salió nada.",
+      "background": "A colorful blocky environment with floating platforms and scattered eggs, no characters, no text.",
+      "character_action": "Bloky shakes head",
+      "emotion": "cool",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "A colorful blocky environment with floating platforms and scattered eggs, no characters, no ., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "El rumor dice que solo en la versión móvil se desbloquea el huevo dorado.",
+      "background": "A colorful blocky environment with floating platforms and scattered eggs, no characters, no text.",
+      "character_action": "Bloky checks phone",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "A colorful blocky environment with floating platforms and scattered eggs, no characters, no ., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "En mi opinión, es puro cuento, el juego solo reparte huevos normales.",
+      "background": "A colorful blocky environment with floating platforms and scattered eggs, no characters, no text.",
+      "character_action": "Bloky rolls eyes",
+      "emotion": "angry",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "A colorful blocky environment with floating platforms and scattered eggs, no characters, no ., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Verdad o mito, la comunidad lo llama MITO. Así que sigue cazando huevos.",
+      "background": "A colorful blocky environment with floating platforms and scattered eggs, no characters, no text.",
+      "character_action": "Bloky smiles",
+      "emotion": "happy",
+      "emphasis": [
+        "MITO"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "A colorful blocky environment with floating platforms and scattered eggs, no characters, no ., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    },
+    {
+      "narration": "Si encuentras un huevo que brilla, probablemente sea coincidencia. La respuesta: MITO. No hay huevo dorado oculto, solo paciencia y suerte. ¿Huevo dorado? ¡Descúbrelo ya!",
+      "background": "A colorful blocky environment with floating platforms and scattered eggs, no characters, no text.",
+      "character_action": "Bloky points at a glowing egg",
+      "emotion": "shocked",
+      "emphasis": [
+        "MITO"
+      ],
+      "overlay": {
+        "type": "verdict",
+        "value": "MITO"
+      },
+      "motion": "pan_left",
+      "background_prompt": "A colorful blocky environment with floating platforms and scattered eggs, no characters, no ., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 6
+    }
+  ],
+  "loop_line": "¿Huevo dorado? ¡Descúbrelo ya!",
+  "format": "mito"
+}

@@ -1,0 +1,225 @@
+{
+  "run_id": "2026-12-03_1430",
+  "started": "2026-12-03T19:29:49+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 0.93
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 14.63
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 12.56
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 10.71
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 53.09
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 96.71
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 4.59
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "49 elementos",
+        "at": "2026-12-03T19:29:49+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-03T19:29:49+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2026-12-03T19:29:49+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-03T19:29:50+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": false,
+        "detail": "gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+        "at": "2026-12-03T19:30:00+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-03T19:30:03+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Steal An Egg Roblox: 177597 recientes, mediana 1589984",
+        "at": "2026-12-03T19:30:03+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Brookhaven Roblox: 169119 recientes, mediana 1344062",
+        "at": "2026-12-03T19:30:04+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Murder Mystery 2 Roblox: 139482 recientes, mediana 762695",
+        "at": "2026-12-03T19:30:04+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-03T19:30:09+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-03T19:30:14+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-03T19:30:17+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-03T19:30:28+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-03T19:30:33+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-03T19:30:40+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-03T19:30:49+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-03T19:30:57+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-03T19:31:04+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-03T19:31:12+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-03T19:31:20+00:00"
+      }
+    ]
+  },
+  "warnings": [
+    "revisor: 1 corrección(es)"
+  ],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [
+    "description: 'Muchos creen que al recolectar todos los huevos aparece uno dorado. Yo te cuento la verdad. #StealAnEgg #Mito #HuevoDorado\\n\\nVideo hecho con ayuda de herramientas de IA.' → 'Muchos creen que al recolectar todos los huevos aparece uno dorado. Yo te cuento la verdad. #StealAnEgg #Mito #HuevoDorado\\n\\nVídeo hecho con ayuda de herramientas de IA.'"
+  ],
+  "title": "Steal An Egg: ¿Mito o verdad del huevo dorado?",
+  "duration": 43.8,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    }
+  ],
+  "finished": "2026-12-03T19:33:02+00:00",
+  "video_url": "https://youtube.com/shorts/qJ-TPBy-ExQ",
+  "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-1dec9e3b01b3b906844d",
+  "final_status": "publicado"
+}

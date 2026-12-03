@@ -144,5 +144,26 @@
       822764651,
       822764713
     ]
+  },
+  {
+    "run_id": "2026-12-03_1430",
+    "title": "Steal An Egg: ¿Mito o verdad del huevo dorado?",
+    "topic": "Steal An Egg",
+    "format": "mito",
+    "status": "publicado",
+    "created_at": "2026-12-03T19:30:17+00:00",
+    "duration": 43.8,
+    "voice": "edge",
+    "video_id": "qJ-TPBy-ExQ",
+    "video_url": "https://youtube.com/shorts/qJ-TPBy-ExQ",
+    "privacy": "public",
+    "uploaded_at": "2026-12-03T19:32:59+00:00",
+    "publish_at": null,
+    "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-1dec9e3b01b3b906844d",
+    "outbox_release_id": 468244400,
+    "outbox_assets": [
+      828704480,
+      828704579
+    ]
   }
 ]
