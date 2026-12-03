@@ -1,0 +1,125 @@
+{
+  "title": "Tier List: Casas más locas de Brookhaven",
+  "description": "Descubro las casas más locas de Brookhaven y les doy su merecido ranking. ¿Cuál te voló la cabeza? #BrookhavenRP #Roblox #TierList\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Brookhaven RP",
+    "casas locas",
+    "Roblox",
+    "Tier List",
+    "gaming"
+  ],
+  "hook_text": "CASAS QUE MATAN",
+  "opinion": "La casa con piscina de lava es puro show para gritar, no sirve para nada",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A cute blocky dog with bright eyes and a red collar, cartoon style",
+    "visual_prompt": "A cute blocky dog with bright eyes and a red collar, cartoon style, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "Casas que matan, ¿te atreves a entrar?",
+      "background": "A bright Roblox neighborhood street with block houses, no characters, no text.",
+      "character_action": "Bloky waves excitedly",
+      "emotion": "shocked",
+      "emphasis": [
+        "Casas",
+        "matan"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "A bright blocky toy-like neighborhood street with block houses, no characters, no ., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "S: La mansión con piscina de lava, puro espectáculo que te hace gritar, pero no sirve de nada.",
+      "background": "A towering mansion with a glowing lava pool, surrounded by block trees, no characters.",
+      "character_action": "Bloky points at the lava",
+      "emotion": "cool",
+      "emphasis": [
+        "lava",
+        "gritar"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "S"
+      },
+      "motion": "pan_right",
+      "background_prompt": "A towering mansion with a glowing lava pool, surrounded by block trees, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "A: Villa de cristal gigante, refleja a tu avatar como espejo, ideal para selfies épicos y drama.",
+      "background": "A massive crystal villa on a hill, reflecting light, block style, empty.",
+      "character_action": "Bloky takes a selfie",
+      "emotion": "happy",
+      "emphasis": [
+        "cristal",
+        "selfies"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "A"
+      },
+      "motion": "pan_left",
+      "background_prompt": "A massive crystal villa on a hill, reflecting light, block style, empty., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "B: Casa flotante sobre las nubes, se ve cool pero el salto al suelo duele como un taco picante.",
+      "background": "A floating house above fluffy cloud platform, block aesthetic, empty.",
+      "character_action": "Bloky pretends to jump",
+      "emotion": "scared",
+      "emphasis": [
+        "flotante",
+        "taco"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "B"
+      },
+      "motion": "drift",
+      "background_prompt": "A floating house above fluffy cloud platform, block aesthetic, empty., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "C: Cabaña de madera chirriante, mi opinión: es el peor refugio, solo sirve para asustar a tus amigos.",
+      "background": "A rickety wooden cabin in a dark forest, block style, empty.",
+      "character_action": "Bloky shrugs",
+      "emotion": "angry",
+      "emphasis": [
+        "peor",
+        "refugio"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "C"
+      },
+      "motion": "push_in",
+      "background_prompt": "A rickety wooden cabin in a dark forest, block style, empty., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "¿Te atreves a volver a entrar? Casas que matan, la historia sigue.",
+      "background": "The same street from the intro, showing the houses in a loop, block style, empty.",
+      "character_action": "Bloky looks back",
+      "emotion": "thinking",
+      "emphasis": [
+        "volver",
+        "historia"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "The same street from the intro, showing the houses in a loop, block style, empty., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "¿Te atreves a volver a entrar? Casas que matan, la historia sigue.",
+  "format": "tier"
+}
