@@ -1,0 +1,139 @@
+{
+  "title": "POV: Crees que ABA es fácil y terminas atrapado",
+  "description": "Descubre cómo ABA te atrapa en tareas sin fin. Mi opinión sin filtros. #ABA #Roblox #Trampa\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "ABA",
+    "Roblox",
+    "jugadores",
+    "trampa",
+    "gaming"
+  ],
+  "hook_text": "¡TRAMPA ABA!",
+  "opinion": "ABA se vende como plata rápida, pero es una trampa para novatos.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A cute blue blocky mascot with big eyes and a mischievous smile.",
+    "visual_prompt": "A cute blue blocky mascot with big eyes and a mischievous smile., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¡Trampa ABA! Crees que es fácil y te lanzas sin pensarlo.",
+      "background": "A bright blocky landscape with floating platforms and a glowing portal, no characters.",
+      "character_action": "none",
+      "emotion": "shocked",
+      "emphasis": [
+        "Trampa",
+        "ABA"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A bright blocky landscape with floating platforms and a glowing portal, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Al entrar, el mapa parece un parque de bloques, pero ya aparecen mil tareas.",
+      "background": "A colorful block arena with endless rows of task icons hovering, no characters.",
+      "character_action": "none",
+      "emotion": "scared",
+      "emphasis": [
+        "mil",
+        "tareas"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "A colorful block arena with endless rows of task icons hovering, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "En mi opinión, ABA se vende como plata rápida, pero es una trampa para novatos.",
+      "background": "A simple blocky market stall displaying signs of quick cash, no characters.",
+      "character_action": "none",
+      "emotion": "cool",
+      "emphasis": [
+        "opinión",
+        "plata"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "A simple blocky market stall displaying signs of quick cash, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Aceptas la primera misión, pero se vuelve una cadena infinita de entregas.",
+      "background": "A narrow block corridor filled with repeating delivery boxes, no characters.",
+      "character_action": "none",
+      "emotion": "sad",
+      "emphasis": [
+        "cadena",
+        "infinita"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_left",
+      "background_prompt": "A narrow block corridor filled with repeating delivery boxes, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Mientras corres, Bloky aparece con una señal de '¡NO!'",
+      "background": "A blocky clearing with a floating sign that reads '¡NO!', no characters.",
+      "character_action": "Bloky waves hand",
+      "emotion": "angry",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "A blocky clearing with a floating sign that reads '¡NO!', no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Al final, te das cuenta de que el juego nunca termina y vuelves al inicio.",
+      "background": "A looping block path that circles back to the starting portal, no characters.",
+      "character_action": "none",
+      "emotion": "thinking",
+      "emphasis": [
+        "nunca",
+        "termina"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "A looping block path that circles back to the starting portal, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    },
+    {
+      "narration": "Te quedas pensando: ¿qué tal si la próxima vez evito la trampa y busco algo real? ¡Trampa ABA!",
+      "background": "A quiet block sunrise over the same portal, no characters.",
+      "character_action": "none",
+      "emotion": "cool",
+      "emphasis": [
+        "evito",
+        "trampa"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A quiet block sunrise over the same portal, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 6
+    }
+  ],
+  "loop_line": "¡Trampa ABA!",
+  "format": "pov"
+}

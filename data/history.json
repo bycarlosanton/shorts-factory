@@ -186,5 +186,26 @@
       829322834,
       829323105
     ]
+  },
+  {
+    "run_id": "2026-12-04_1430",
+    "title": "POV: Crees que ABA es fácil y terminas atrapado",
+    "topic": "ABA",
+    "format": "pov",
+    "status": "publicado",
+    "created_at": "2026-12-04T11:39:56+00:00",
+    "duration": 37.348,
+    "voice": "edge",
+    "video_id": "x9-T_N9jj-o",
+    "video_url": "https://youtube.com/shorts/x9-T_N9jj-o",
+    "privacy": "public",
+    "uploaded_at": "2026-12-04T11:42:24+00:00",
+    "publish_at": null,
+    "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-98c9632f07a7b55caed4",
+    "outbox_release_id": 469083818,
+    "outbox_assets": [
+      831914627,
+      831914688
+    ]
   }
 ]
