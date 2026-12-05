@@ -1,0 +1,108 @@
+{
+  "title": "3008: ¿Los empleados te ignoran bajo las mesas?",
+  "description": "Comprobamos si meterte debajo de los muebles te hace invisible en 3008 de Roblox. Descubre la verdad antes de que caiga la noche. #roblox #scp3008 #gaming\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "3008 roblox secretos",
+    "sobrevivir noche 3008",
+    "roblox mitos",
+    "scp 3008"
+  ],
+  "hook_text": "¿ERES INVISIBLE AGACHADO?",
+  "opinion": "Construir una torre hasta el techo es de cobardes; agacharse entre cojines esperando que el señor de traje pase de largo es la verdadera emoción.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "Yellow cubic block character wearing a red hoodie and dark sneakers, expressive face",
+    "visual_prompt": "Yellow cubic block character wearing a red hoodie and dark sneakers, expressive face, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¿Eres completamente invisible si te agachas debajo de una mesita en 3008? Suena a truco salvavidas.",
+      "background": "Endless massive furniture store interior made of plastic toy bricks, aisles with tall warehouse shelves, bright fluorescent lighting",
+      "character_action": "Bloky looks suspiciously at the viewer while pointing at a small blocky table",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "Endless massive furniture store interior made of plastic toy bricks, aisles with tall warehouse shelves, bright fluorescent lighting, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Muchos juran que los empleados pierden la vista hacia el suelo cuando se apagan las luces. ¿Tú qué dices?",
+      "background": "Dark giant furniture warehouse made of voxels, dim emergency lights casting long shadows across showroom beds",
+      "character_action": "Bloky shrugs with hands raised, inviting the viewer to vote",
+      "emotion": "thinking",
+      "emphasis": [
+        "luces"
+      ],
+      "overlay": {
+        "type": "choice",
+        "value": "A: Te salvas | B: Te atrapan"
+      },
+      "motion": "pan_left",
+      "background_prompt": "Dark giant furniture warehouse made of voxels, dim emergency lights casting long shadows across showroom beds, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Para mí, armar una torre gigante hasta el techo es de cobardes; esconderte entre cojines viendo pasar esos zapatotes sí emociona.",
+      "background": "A cozy living room showroom section made of plastic blocks with couches and coffee tables, ambient low lighting",
+      "character_action": "Bloky crosses his arms proudly with a confident smile next to a sofa",
+      "emotion": "cool",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "A cozy living room showroom section made of plastic blocks with couches and coffee tables, ambient low lighting, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Hice la prueba: noche cerrada, empleado enojado patrullando el pasillo y yo bien metidito abajo de una mesa de noche.",
+      "background": "Underneath a wooden block nightstand looking out into a dark vast furniture aisle, creepy shadows",
+      "character_action": "Bloky crouches flat on the ground trembling in fear under a tiny table",
+      "emotion": "scared",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "Underneath a wooden block nightstand looking out into a dark vast furniture aisle, creepy shadows, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "¡Totalmente un mito! En cuanto el señor de traje dio la vuelta, me vio las patas y me mandó al lobby.",
+      "background": "Chaotic view of knocked over voxel furniture in a dark warehouse store aisle",
+      "character_action": "Bloky running away frantically with hands in the air screaming",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "verdict",
+        "value": "MITO"
+      },
+      "motion": "shake",
+      "background_prompt": "Chaotic view of knocked over voxel furniture in a dark warehouse store aisle, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Así que tápate bien con muros sólidos, no te confíes y dime... ¿Eres completamente invisible si te agachas debajo de una mesita en 3008?",
+      "background": "Fortress made of stacked voxel pallets and sofas inside a giant furniture store",
+      "character_action": "Bloky places a block wall while looking back at the camera warningly",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "Fortress made of stacked voxel pallets and sofas inside a giant furniture store, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "¿Eres completamente invisible si te agachas debajo de una mesita en 3008?",
+  "format": "mito"
+}
