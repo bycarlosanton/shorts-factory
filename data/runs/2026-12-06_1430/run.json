@@ -1,0 +1,211 @@
+{
+  "run_id": "2026-12-06_1430",
+  "started": "2026-12-06T04:15:56+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 1.08
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 17.03
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 25.87
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 10.7
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 46.57
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 67.11
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 4.12
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "48 elementos",
+        "at": "2026-12-06T04:15:57+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-06T04:15:57+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2026-12-06T04:15:57+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-06T04:15:57+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-06T04:16:13+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Roblox Fisch trucos Roblox: 28 recientes, mediana 4319",
+        "at": "2026-12-06T04:16:13+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "mejores frutas Blox Fruits Roblox: 5846 recientes, mediana 19682",
+        "at": "2026-12-06T04:16:14+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "We Drive Roblox Roblox: 93983 recientes, mediana 59781",
+        "at": "2026-12-06T04:16:14+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "99 Nights in the Forest guia Roblox: 2458 recientes, mediana 23832",
+        "at": "2026-12-06T04:16:14+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-06T04:16:34+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-06T04:16:40+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-06T04:16:51+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-06T04:16:56+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-06T04:17:03+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-06T04:17:10+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": false,
+        "detail": "ProviderError: cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (e4d955a3-e3af-4271-9a23-ccd6c0c28091)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}",
+        "at": "2026-12-06T04:17:17+00:00"
+      },
+      {
+        "provider": "pollinations",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-06T04:17:22+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-06T04:17:28+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-06T04:17:37+00:00"
+      }
+    ]
+  },
+  "warnings": [],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [],
+  "title": "Tier list de pescadores en Fisch de Roblox",
+  "duration": 40.516,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "pollinations",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    }
+  ],
+  "finished": "2026-12-06T04:18:49+00:00",
+  "video_url": "https://youtube.com/shorts/MOefRx6pBEU",
+  "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-6f6097bf0ed99622d528",
+  "final_status": "publicado"
+}

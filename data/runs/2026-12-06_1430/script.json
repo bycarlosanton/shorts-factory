@@ -1,0 +1,107 @@
+{
+  "title": "Tier list de pescadores en Fisch de Roblox",
+  "description": "Clasificamos a los especímenes más raros que te encuentras en los muelles de Fisch. ¿En qué nivel estás tú? #Roblox #RobloxFisch #Fisch\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Roblox Fisch trucos",
+    "tipos de jugadores Fisch",
+    "Fisch tier list",
+    "Roblox español",
+    "Roblox pesca"
+  ],
+  "hook_text": "DIME QUÉ PESCAS HOY",
+  "opinion": "Tener la caña más brillante y cara del juego solo demuestra que no tocas pasto, no que seas bueno atrapando peces.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A small yellow blocky cube character with huge expressive eyes, wearing a tiny bucket hat and a vest",
+    "visual_prompt": "A small yellow blocky cube character with huge expressive eyes, wearing a tiny bucket hat and a vest, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "Dime qué pescas hoy y te diré qué tan mal me caes en los muelles de Fisch.",
+      "background": "A wooden fishing dock extending into a vast blocky voxel ocean at sunset with clear waters",
+      "character_action": "holding a small wooden fishing rod and squinting suspiciously at the camera",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A wooden fishing dock extending into a vast blocky voxel ocean at sunset with clear waters, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Tier C: el presumido de la caña neón. Esa caña carísima no te hace pro, solo demuestra que no tocas pasto.",
+      "background": "A blocky marina dock with luxury voxel boats and glowing neon water reflections",
+      "character_action": "crossing arms with a deadpan face and shaking head in disapproval",
+      "emotion": "angry",
+      "emphasis": [],
+      "overlay": {
+        "type": "tier",
+        "value": "C"
+      },
+      "motion": "shake",
+      "background_prompt": "A blocky marina dock with luxury voxel boats and glowing neon water reflections, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Tier B: el novato con caña de madera. Lleva horas sacando botas viejas y latas vacías, pero no pierde la fe.",
+      "background": "A quiet blocky riverbank with green reeds, grey stones, and a tiny weathered pier",
+      "character_action": "looking at an old blocky boot dangling from the fishing hook with pure curiosity",
+      "emotion": "sad",
+      "emphasis": [],
+      "overlay": {
+        "type": "tier",
+        "value": "B"
+      },
+      "motion": "pan_left",
+      "background_prompt": "A quiet blocky riverbank with green reeds, grey stones, and a tiny weathered pier, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Tier A: el vato que te empuja al agua con su lancha. No viene a pescar, viene a ver el mundo arder.",
+      "background": "A chaotic voxel ocean bay with speeding wooden speedboats making square foam waves",
+      "character_action": "stumbling backward waving arms wildly trying not to fall into the water",
+      "emotion": "scared",
+      "emphasis": [],
+      "overlay": {
+        "type": "tier",
+        "value": "A"
+      },
+      "motion": "shake",
+      "background_prompt": "A chaotic voxel ocean bay with speeding wooden speedboats making square foam waves, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Tier S: el tipo silencioso del rincón. No presume nada y con equipo básico te saca un megalodón legendario.",
+      "background": "A serene rocky cliff edge overlooking deep blue voxel ocean waters under moonlight",
+      "character_action": "giving a confident nod while pointing with pride at the deep ocean",
+      "emotion": "cool",
+      "emphasis": [],
+      "overlay": {
+        "type": "tier",
+        "value": "S"
+      },
+      "motion": "drift",
+      "background_prompt": "A serene rocky cliff edge overlooking deep blue voxel ocean waters under moonlight, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Tú sabrás a cuál perteneces. Pero antes de lanzar el anzuelo...",
+      "background": "A wide panoramic view of a colorful blocky tropical fishing island with wooden piers",
+      "character_action": "pointing directly toward the screen with an inquisitive smirk",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "A wide panoramic view of a colorful blocky tropical fishing island with wooden piers, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "Tú sabrás a cuál perteneces. Pero antes de lanzar el anzuelo...",
+  "format": "tier"
+}
