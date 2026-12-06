@@ -1,0 +1,210 @@
+{
+  "run_id": "2026-12-05_1930",
+  "started": "2026-12-05T23:59:07+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 1.02
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 128.4
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 6.9
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 10.42
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 42.69
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 76.75
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 4.46
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "48 elementos",
+        "at": "2026-12-05T23:59:07+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-05T23:59:08+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2026-12-05T23:59:08+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-05T23:59:08+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": false,
+        "detail": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+        "at": "2026-12-06T00:01:12+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-06T00:01:15+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Adopt Me colección de mascotas Roblox: 1 recientes, mediana 18759",
+        "at": "2026-12-06T00:01:16+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Silent Killer estrategias Roblox: 1 recientes, mediana 35750",
+        "at": "2026-12-06T00:01:16+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Blox Fruits fruta legendaria Roblox: 24 recientes, mediana 2431",
+        "at": "2026-12-06T00:01:16+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Build Outdoor Houses ideas Roblox: 10949 recientes, mediana 83",
+        "at": "2026-12-06T00:01:17+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-06T00:01:21+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-06T00:01:24+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-06T00:01:34+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-06T00:01:42+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-06T00:01:53+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-06T00:02:00+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-06T00:02:07+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-06T00:02:16+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-06T00:01:47+00:00"
+      }
+    ]
+  },
+  "warnings": [],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [],
+  "title": "Silent Killer Simulator: ¿Ataque directo o acecho?",
+  "duration": 35.049,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    }
+  ],
+  "finished": "2026-12-06T00:03:38+00:00",
+  "video_url": "https://youtube.com/shorts/G_gGPPJOiNU",
+  "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-d08fd516daf410818161",
+  "final_status": "publicado"
+}

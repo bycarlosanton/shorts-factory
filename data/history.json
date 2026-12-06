@@ -228,5 +228,26 @@
       834664674,
       834664748
     ]
+  },
+  {
+    "run_id": "2026-12-05_1930",
+    "title": "Silent Killer Simulator: ¿Ataque directo o acecho?",
+    "topic": "Silent Killer Simulator",
+    "format": "que_harias",
+    "status": "publicado",
+    "created_at": "2026-12-06T00:01:24+00:00",
+    "duration": 35.049,
+    "voice": "edge",
+    "video_id": "G_gGPPJOiNU",
+    "video_url": "https://youtube.com/shorts/G_gGPPJOiNU",
+    "privacy": "public",
+    "uploaded_at": "2026-12-06T00:03:35+00:00",
+    "publish_at": null,
+    "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-d08fd516daf410818161",
+    "outbox_release_id": 470755712,
+    "outbox_assets": [
+      838752989,
+      838753037
+    ]
   }
 ]

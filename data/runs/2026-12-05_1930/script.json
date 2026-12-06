@@ -1,0 +1,125 @@
+{
+  "title": "Silent Killer Simulator: ¿Ataque directo o acecho?",
+  "description": "Te muestro las dos formas de enfrentar al jefe en Silent Killer Simulator. ¿Cuál elegirías? #SilentKiller #Gaming #Humor\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Silent Killer Simulator",
+    "gaming",
+    "humor",
+    "elección",
+    "estrategia",
+    "Bloky"
+  ],
+  "hook_text": "¡ATAQUE O ACECHO!",
+  "opinion": "Yo siempre voy al ataque, aunque sea con la pistola de juguete; el juego es para reírse de los fails.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A cute blocky mascot with a blue cap and a grin, holding a tiny toy gun.",
+    "visual_prompt": "A cute blocky mascot with a blue cap and a grin, holding a tiny toy gun., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¡Ataque o acecho? ¿Qué harías frente al jefe de Silent Killer?",
+      "background": "A minimalist 3D block arena with neon lights, low‑poly style, empty floor, distant boss silhouette looming.",
+      "character_action": "none",
+      "emotion": "cool",
+      "emphasis": [
+        "Ataque",
+        "acecho"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A minimalist 3D block arena with neon lights, low‑poly style, empty floor, distant boss silhouette looming., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "A) Sacar la pistola de juguete, apuntar y disparar como si fuera el héroe.",
+      "background": "Close‑up of a blocky weapon rack with a tiny toy gun on a pedestal, bright colors, no characters.",
+      "character_action": "hold toy gun",
+      "emotion": "happy",
+      "emphasis": [
+        "Pistola",
+        "juguete"
+      ],
+      "overlay": {
+        "type": "choice",
+        "value": "A: Pistola de juguete"
+      },
+      "motion": "pan_right",
+      "background_prompt": "Close‑up of a blocky weapon rack with a tiny toy gun on a pedestal, bright colors, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "B) Esconderse entre los bloques, esperar a que el jefe se canse y darle el susto.",
+      "background": "A maze of gray blocks with shadows, a hidden nook visible, ambient lighting, no characters.",
+      "character_action": "crouch behind block",
+      "emotion": "thinking",
+      "emphasis": [
+        "Esconderse",
+        "susto"
+      ],
+      "overlay": {
+        "type": "choice",
+        "value": "B: Acecho silencioso"
+      },
+      "motion": "pan_left",
+      "background_prompt": "A maze of gray blocks with shadows, a hidden nook visible, ambient lighting, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Yo siempre voy al ataque, aunque sea con la pistola de juguete; ¡así se hacen los fails épicos!",
+      "background": "A vibrant arena with cheering block crowds, spotlights on a lone player, no text.",
+      "character_action": "laugh",
+      "emotion": "cool",
+      "emphasis": [
+        "ataque",
+        "fails"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "A vibrant arena with cheering block crowds, spotlights on a lone player, no ., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "¿Y tú? ¿Te atreves al disparo directo o prefieres el acecho silencioso? Comenta tu elección.",
+      "background": "Wide view of the block arena, empty stage, neon signs flickering, no characters.",
+      "character_action": "thumbs_up",
+      "emotion": "thinking",
+      "emphasis": [
+        "Comenta",
+        "elección"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "Wide view of the block arena, empty stage, neon signs flickering, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Recuerda, la decisión está en tus manos: ataque o acecho, como al principio.",
+      "background": "A panoramic block landscape at sunset, soft lighting, no characters, horizon line.",
+      "character_action": "wave",
+      "emotion": "cool",
+      "emphasis": [
+        "principio"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "A panoramic block landscape at sunset, soft lighting, no characters, horizon line., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "Recuerda, la decisión está en tus manos: ataque o acecho, como al principio.",
+  "format": "que_harias"
+}
