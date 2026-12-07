@@ -7,8 +7,8 @@
   },
   "groq": {
     "day": "2026-12-07",
-    "used": 3.0,
-    "calls": 3,
+    "used": 4.0,
+    "calls": 4,
     "exhausted": false
   },
   "cf_flux2": {

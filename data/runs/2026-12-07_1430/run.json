@@ -1,0 +1,70 @@
+{
+  "run_id": "2026-12-07_1430",
+  "started": "2026-12-07T04:32:30+00:00",
+  "status": "error",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 1.08
+    },
+    {
+      "step": "planeación",
+      "status": "error",
+      "error": "RuntimeError: todas las ideas eran repetidas o inválidas",
+      "seconds": 70.36
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "47 elementos",
+        "at": "2026-12-07T04:32:30+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-07T04:32:31+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2026-12-07T04:32:31+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-07T04:32:31+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": false,
+        "detail": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+        "at": "2026-12-07T04:33:38+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-07T04:33:41+00:00"
+      }
+    ]
+  },
+  "warnings": [],
+  "errors": [
+    {
+      "step": "planeación",
+      "error": "RuntimeError: todas las ideas eran repetidas o inválidas",
+      "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/shorts-factory/shorts-factory/src/factory/log.py\", line 57, in step\n    yield entry\n  File \"/home/runner/work/shorts-factory/shorts-factory/src/factory/pipeline.py\", line 153, in run\n    idea = planner.plan(cfg, tr, state.history(), state.performance(), seed,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/shorts-factory/shorts-factory/src/factory/planner.py\", line 128, in plan\n    raise RuntimeError(\"todas las ideas eran repetidas o inválidas\")\nRuntimeError: todas las ideas eran repetidas o inválidas\n"
+    }
+  ],
+  "trends_count": 40,
+  "finished": "2026-12-07T04:33:41+00:00"
+}

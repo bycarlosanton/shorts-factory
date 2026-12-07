@@ -291,5 +291,10 @@
       843140895,
       843140972
     ]
+  },
+  {
+    "run_id": "2026-12-07_1430",
+    "status": "error",
+    "error": "todas las ideas eran repetidas o inválidas"
   }
 ]
