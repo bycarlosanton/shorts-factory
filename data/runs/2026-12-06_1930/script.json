@@ -1,0 +1,122 @@
+{
+  "title": "Road to Area 51: La carrera contra el guardia invisible",
+  "description": "Un grupo de cuates busca el mito de Area 51 y se topa con un guardia que no existe. La historia se vuelve un chiste barato que no te puedes perder. #Area51 #Roblox #Gaming\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Area 51",
+    "Roblox",
+    "NPC",
+    "Conspiracy",
+    "Gaming",
+    "Shorts"
+  ],
+  "hook_text": "GUARDIA INVISIBLE",
+  "opinion": "Los juegos de conspiración son chistosos, pero cuando el misterio se vuelve un chiste barato pierden la magia.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A small cube-shaped dog with bright blue eyes, orange fur, and a playful tail, rendered in pixel art",
+    "visual_prompt": "A small cube-shaped dog with bright blue eyes, orange fur, and a playful tail, rendered in pixel art, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¡Guardia invisible! Un grupo de cuates se lanza al Road to Area 51, listos para el mito.",
+      "background": "A desert landscape of blocky sand dunes under a bright sky, distant mountain silhouettes.",
+      "character_action": "Bloky runs forward excitedly",
+      "emotion": "cool",
+      "emphasis": [
+        "Guardia",
+        "invisible"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "A desert landscape of blocky sand dunes under a bright sky, distant mountain silhouettes., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Al llegar al puesto, suena una voz que dice 'Nadie pasa', pero no ven a nadie.",
+      "background": "A low blocky checkpoint gate with a flashing red light, barren ground.",
+      "character_action": "Bloky looks up, puzzled",
+      "emotion": "shocked",
+      "emphasis": [
+        "voz"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_left",
+      "background_prompt": "A low blocky checkpoint gate with a flashing red light, barren ground., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Corren a la puerta, la abren y... nada, solo un bloque flotante que parpadea.",
+      "background": "Inside the checkpoint hallway, empty stone walls with a floating pixelated cube in the center.",
+      "character_action": "Bloky pushes the door",
+      "emotion": "thinking",
+      "emphasis": [
+        "bloque",
+        "flotante"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "Inside the checkpoint hallway, empty stone walls with a floating pixelated cube in the center., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "De pronto, aparece un personaje de traje gris, sonriendo, y les dice que el guardia nunca existió.",
+      "background": "A small plaza with a gray pedestal, empty except for a hovering holographic NPC projection.",
+      "character_action": "Bloky waves at NPC",
+      "emotion": "happy",
+      "emphasis": [
+        "gris"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "A small plaza with a gray pedestal, empty except for a hovering holographic NPC projection., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "La neta, esos juegos de conspiración son chistosos, pero cuando el misterio se vuelve chiste barato, pierden la magia.",
+      "background": "A rooftop of the base, blocky metal rails, night sky with pixel stars.",
+      "character_action": "Bloky shrugs",
+      "emotion": "angry",
+      "emphasis": [
+        "chistosos"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "A rooftop of the base, blocky metal rails, night sky with pixel stars., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Al final, Bloky se despide diciendo que el guardia invisible es solo su imaginación, ¡y vuelve al inicio! Y así, el guardia invisible vuelve a aparecer, justo como al inicio.",
+      "background": "A wide open desert vista, sunrise, distant pyramids, the same spot as scene 1.",
+      "character_action": "Bloky points to the horizon",
+      "emotion": "cool",
+      "emphasis": [
+        "invisible"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A wide open desert vista, sunrise, distant pyramids, the same spot as scene 1., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "Y así, el guardia invisible vuelve a aparecer, justo como al inicio.",
+  "format": "historia"
+}

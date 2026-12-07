@@ -1,0 +1,215 @@
+{
+  "run_id": "2026-12-06_1930",
+  "started": "2026-12-07T00:08:39+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 1.11
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 127.6
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 6.38
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 14.4
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 48.61
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 77.51
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 4.77
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "46 elementos",
+        "at": "2026-12-07T00:08:39+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-07T00:08:40+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2026-12-07T00:08:40+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-07T00:08:40+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": false,
+        "detail": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+        "at": "2026-12-07T00:10:45+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-07T00:10:47+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Adopt Me regalo extraño Roblox: 0 recientes, mediana 0",
+        "at": "2026-12-07T00:10:47+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Road to Area 51 secreto Roblox: 1 recientes, mediana 745",
+        "at": "2026-12-07T00:10:47+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Build an AI humor Roblox: 94342 recientes, mediana 1369",
+        "at": "2026-12-07T00:10:48+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Murder Mystery error Roblox: 45 recientes, mediana 2406",
+        "at": "2026-12-07T00:10:48+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-07T00:10:52+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-07T00:10:54+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-07T00:11:09+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-07T00:11:15+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-07T00:11:24+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-07T00:11:32+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-07T00:11:39+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-07T00:11:47+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-07T00:11:57+00:00"
+      }
+    ]
+  },
+  "warnings": [
+    "revisor: 1 corrección(es)"
+  ],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [
+    "escena 4: 'De pronto, aparece un NPC de traje gris, sonriendo, y les dice que el guardia nunca existió.' → 'De pronto, aparece un personaje de traje gris, sonriendo, y les dice que el guardia nunca existió.'"
+  ],
+  "title": "Road to Area 51: La carrera contra el guardia invisible",
+  "duration": 44.051,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    }
+  ],
+  "finished": "2026-12-07T00:13:20+00:00",
+  "video_url": "https://youtube.com/shorts/mT06j0RAxnc",
+  "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-f8849e93db02b3957bf9",
+  "final_status": "publicado"
+}

@@ -270,5 +270,26 @@
       839449397,
       839449475
     ]
+  },
+  {
+    "run_id": "2026-12-06_1930",
+    "title": "Road to Area 51: La carrera contra el guardia invisible",
+    "topic": "Road to Area 51",
+    "format": "historia",
+    "status": "publicado",
+    "created_at": "2026-12-07T00:10:54+00:00",
+    "duration": 44.051,
+    "voice": "edge",
+    "video_id": "mT06j0RAxnc",
+    "video_url": "https://youtube.com/shorts/mT06j0RAxnc",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T00:13:17+00:00",
+    "publish_at": null,
+    "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-f8849e93db02b3957bf9",
+    "outbox_release_id": 471653600,
+    "outbox_assets": [
+      843140895,
+      843140972
+    ]
   }
 ]
