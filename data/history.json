@@ -18,7 +18,20 @@
     "outbox_assets": [
       810738992,
       810739025
-    ]
+    ],
+    "metrics": {
+      "views": 299,
+      "likes": 7,
+      "comments": 2,
+      "shares": 0,
+      "checked_at": "2026-12-08T04:20:40+00:00",
+      "averageViewPercentage": 37.5,
+      "averageViewDuration": 12,
+      "engagedViews": 126,
+      "subscribersGained": 1,
+      "score": 0.3517
+    },
+    "privacy_now": "public"
   },
   {
     "run_id": "manual-2026-11-29_203012",
@@ -49,7 +62,20 @@
     "outbox_assets": [
       810803679,
       810803720
-    ]
+    ],
+    "metrics": {
+      "views": 98,
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "checked_at": "2026-12-08T04:20:40+00:00",
+      "averageViewPercentage": 42.28,
+      "averageViewDuration": 17,
+      "engagedViews": 25,
+      "subscribersGained": 0,
+      "score": 0.3773
+    },
+    "privacy_now": "public"
   },
   {
     "run_id": "manual-2026-11-29_205147",
@@ -70,7 +96,20 @@
     "outbox_assets": [
       810846807,
       810846837
-    ]
+    ],
+    "metrics": {
+      "views": 147,
+      "likes": 7,
+      "comments": 0,
+      "shares": 0,
+      "checked_at": "2026-12-08T04:20:40+00:00",
+      "averageViewPercentage": 41.41,
+      "averageViewDuration": 17,
+      "engagedViews": 39,
+      "subscribersGained": 2,
+      "score": 0.4032
+    },
+    "privacy_now": "public"
   },
   {
     "run_id": "manual-2026-11-29_212149",
@@ -91,7 +130,20 @@
     "outbox_assets": [
       810931023,
       810931066
-    ]
+    ],
+    "metrics": {
+      "views": 1181,
+      "likes": 36,
+      "comments": 1,
+      "shares": 0,
+      "checked_at": "2026-12-08T04:20:40+00:00",
+      "averageViewPercentage": 43.39,
+      "averageViewDuration": 19,
+      "engagedViews": 661,
+      "subscribersGained": 9,
+      "score": 0.4067
+    },
+    "privacy_now": "public"
   },
   {
     "run_id": "manual-2026-11-29_213528",
@@ -122,7 +174,20 @@
     "outbox_assets": [
       816497684,
       816497737
-    ]
+    ],
+    "metrics": {
+      "views": 1041,
+      "likes": 5,
+      "comments": 1,
+      "shares": 0,
+      "checked_at": "2026-12-08T04:20:40+00:00",
+      "averageViewPercentage": 44.03,
+      "averageViewDuration": 15,
+      "engagedViews": 297,
+      "subscribersGained": 1,
+      "score": 0.3296
+    },
+    "privacy_now": "public"
   },
   {
     "run_id": "2026-12-02_1430",
@@ -143,7 +208,20 @@
     "outbox_assets": [
       822764651,
       822764713
-    ]
+    ],
+    "metrics": {
+      "views": 1116,
+      "likes": 14,
+      "comments": 0,
+      "shares": 0,
+      "checked_at": "2026-12-08T04:20:40+00:00",
+      "averageViewPercentage": 36.47,
+      "averageViewDuration": 12,
+      "engagedViews": 371,
+      "subscribersGained": 1,
+      "score": 0.3238
+    },
+    "privacy_now": "public"
   },
   {
     "run_id": "2026-12-03_1430",
@@ -164,7 +242,20 @@
     "outbox_assets": [
       828704480,
       828704579
-    ]
+    ],
+    "metrics": {
+      "views": 17,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "checked_at": "2026-12-08T04:20:40+00:00",
+      "averageViewPercentage": 52.75,
+      "averageViewDuration": 23,
+      "engagedViews": 4,
+      "subscribersGained": 0,
+      "score": 0.2562
+    },
+    "privacy_now": "public"
   },
   {
     "run_id": "2026-12-03_1930",
@@ -185,7 +276,20 @@
     "outbox_assets": [
       829322834,
       829323105
-    ]
+    ],
+    "metrics": {
+      "views": 23,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "checked_at": "2026-12-08T04:20:40+00:00",
+      "averageViewPercentage": 34.49,
+      "averageViewDuration": 12,
+      "engagedViews": 9,
+      "subscribersGained": 0,
+      "score": 0.1955
+    },
+    "privacy_now": "public"
   },
   {
     "run_id": "2026-12-04_1430",
@@ -206,7 +310,20 @@
     "outbox_assets": [
       831914627,
       831914688
-    ]
+    ],
+    "metrics": {
+      "views": 5,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "checked_at": "2026-12-08T04:20:40+00:00",
+      "averageViewPercentage": 9.49,
+      "averageViewDuration": 3,
+      "engagedViews": 3,
+      "subscribersGained": 0,
+      "score": 0.0737
+    },
+    "privacy_now": "public"
   },
   {
     "run_id": "2026-12-04_1930",
@@ -227,7 +344,16 @@
     "outbox_assets": [
       834664674,
       834664748
-    ]
+    ],
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "checked_at": "2026-12-08T04:20:40+00:00",
+      "score": 0.0
+    },
+    "privacy_now": "public"
   },
   {
     "run_id": "2026-12-05_1930",
@@ -248,7 +374,16 @@
     "outbox_assets": [
       838752989,
       838753037
-    ]
+    ],
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "checked_at": "2026-12-08T04:20:40+00:00",
+      "score": 0.0
+    },
+    "privacy_now": "public"
   },
   {
     "run_id": "2026-12-06_1430",
@@ -269,7 +404,16 @@
     "outbox_assets": [
       839449397,
       839449475
-    ]
+    ],
+    "metrics": {
+      "views": 5,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "checked_at": "2026-12-08T04:20:40+00:00",
+      "score": 0.0778
+    },
+    "privacy_now": "public"
   },
   {
     "run_id": "2026-12-06_1930",
