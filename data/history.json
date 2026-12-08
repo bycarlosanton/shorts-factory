@@ -440,5 +440,26 @@
     "run_id": "2026-12-07_1430",
     "status": "error",
     "error": "todas las ideas eran repetidas o inválidas"
+  },
+  {
+    "run_id": "2026-12-08_1430",
+    "title": "Top 3 Easter Eggs ocultos de Anime Reborn",
+    "topic": "Anime Reborn",
+    "format": "top",
+    "status": "publicado",
+    "created_at": "2026-12-08T06:04:57+00:00",
+    "duration": 38.454,
+    "voice": "edge",
+    "video_id": "vWr_ByxqybI",
+    "video_url": "https://youtube.com/shorts/vWr_ByxqybI",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T06:06:55+00:00",
+    "publish_at": null,
+    "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-577784e8f11a93305908",
+    "outbox_release_id": 473305348,
+    "outbox_assets": [
+      849025533,
+      849025579
+    ]
   }
 ]

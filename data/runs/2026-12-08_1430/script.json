@@ -1,0 +1,105 @@
+{
+  "title": "Top 3 Easter Eggs ocultos de Anime Reborn",
+  "description": "Descubre los secretos que nadie te cuenta. Prepárate para reír y sorprenderte. #AnimeReborn #EasterEgg #Gaming\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Anime Reborn easter egg",
+    "roblox anime secretos",
+    "Anime Reborn"
+  ],
+  "hook_text": "DESCÚBRELO YA",
+  "opinion": "El huevo de Naruto es puro meme, pero le da vida al juego.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A cute blue blocky mascot with big eyes and a gaming headset",
+    "visual_prompt": "A cute blue blocky mascot with big eyes and a gaming headset, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¡Esto es lo que nadie te contó del Anime Reborn!",
+      "background": "A vibrant blocky cityscape at sunset, neon signs, no characters",
+      "character_action": "none",
+      "emotion": "cool",
+      "emphasis": [
+        "nadie"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "A vibrant blocky cityscape at sunset, neon signs, no characters, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "En el mapa secreto encuentras un huevo que alude a One Piece: el barco de Luffy aparece como ícono oculto.",
+      "background": "Hidden island made of blocks, a secret map area, subtle pirate flag",
+      "character_action": "Bloky points at the hidden icon",
+      "emotion": "happy",
+      "emphasis": [
+        "One",
+        "Piece"
+      ],
+      "overlay": {
+        "type": "number",
+        "value": "#3"
+      },
+      "motion": "push_in",
+      "background_prompt": "Hidden island made of blocks, a secret map area, subtle pirate flag, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Otro rincón guarda la silueta de Naruto corriendo, un guiño que los fans del ninja aman y comparten en memes.",
+      "background": "Jungle block terrain with a swirling vortex, a silhouette of a ninja appears",
+      "character_action": "Bloky does a surprised jump",
+      "emotion": "shocked",
+      "emphasis": [
+        "Naruto"
+      ],
+      "overlay": {
+        "type": "number",
+        "value": "#2"
+      },
+      "motion": "drift",
+      "background_prompt": "Jungle block terrain with a swirling vortex, a silhouette of a ninja appears, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "El más épico es el mapa con referencias a los clásicos: Dragon Ball, Sailor Moon y el legendario Studio Ghibli, todo en un solo nivel.",
+      "background": "Grand arena of blocks with floating statues of classic anime heroes",
+      "character_action": "Bloky spins excitedly",
+      "emotion": "cool",
+      "emphasis": [
+        "clásicos",
+        "Dragon",
+        "Ball"
+      ],
+      "overlay": {
+        "type": "number",
+        "value": "#1"
+      },
+      "motion": "pan_left",
+      "background_prompt": "Grand arena of blocks with floating statues of classic anime heroes, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Para mí, el huevo de Naruto es el mejor, puro meme que le da vida al juego. ¿Te animas a buscarlo? ¿Listo para descubrir más secretos? ¡Esto es lo que nadie te contó del Anime Reborn!",
+      "background": "Simple block floor with a glowing question mark",
+      "character_action": "Bloky winks",
+      "emotion": "thinking",
+      "emphasis": [
+        "mejor",
+        "meme"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "Simple block floor with a glowing question mark, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    }
+  ],
+  "loop_line": "¿Listo para descubrir más secretos? ¡Esto es lo que nadie te contó del Anime Reborn!",
+  "format": "top"
+}
