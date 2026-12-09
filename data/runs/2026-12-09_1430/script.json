@@ -1,0 +1,133 @@
+{
+  "title": "El fantasma que adoptó - Adopt Me! historia corta",
+  "description": "Una caza de mascota rara que termina en un giro inesperado. Descubre por qué el hype de Adopt Me! aún vale la pena. #AdoptMe #Roblox #Gaming\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Adopt Me",
+    "Roblox",
+    "mascota rara",
+    "gaming",
+    "humor"
+  ],
+  "hook_text": "PETO FANTASMA",
+  "opinion": "Adopt Me! es puro marketing, pero el hype vale cada centavo.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A cute blocky dog with blue fur, big eyes, wearing a skull hat.",
+    "visual_prompt": "A cute blocky dog with blue fur, big eyes, wearing a skull hat., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¡Peto fantasma! Una sombra ronda mi cuenta en Adopt Me!",
+      "background": "A colorful blocky neighborhood with floating balloons and a faint ghostly silhouette.",
+      "character_action": "none",
+      "emotion": "shocked",
+      "emphasis": [
+        "fantasma"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "A colorful blocky neighborhood with floating balloons and a faint ghostly silhouette., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Busco la mascota rara del mes, pero solo aparecen clones brillantes que nadie quiere.",
+      "background": "A bustling blocky market stall filled with shiny items and confused avatars.",
+      "character_action": "none",
+      "emotion": "sad",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "A bustling blocky market stall filled with shiny items and confused avatars., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Decido comprar un fantasma para asustar al vendedor y conseguirla gratis.",
+      "background": "A dim blocky alley with flickering neon signs and a mysterious shop door.",
+      "character_action": "none",
+      "emotion": "cool",
+      "emphasis": [
+        "gratis"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A dim blocky alley with flickering neon signs and a mysterious shop door., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Al abrir la caja, sale Bloky con un sombrero de calavera, no la mascota.",
+      "background": "A bright blocky room with a giant unopened crate in the center.",
+      "character_action": "Bloky appears",
+      "emotion": "happy",
+      "emphasis": [
+        "Bloky"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "A bright blocky room with a giant unopened crate in the center., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "En mi opinión, Adopt Me! es puro marketing, pero el hype vale cada centavo.",
+      "background": "A stylized blocky billboard advertising rare pets, surrounded by floating coins.",
+      "character_action": "none",
+      "emotion": "thinking",
+      "emphasis": [
+        "marketing"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "A stylized blocky billboard advertising rare pets, surrounded by floating coins., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Así que si ves un fantasma, recuerda que el mejor loot es un Bloky.",
+      "background": "A night blocky skyline with glowing stars and a floating treasure chest silhouette.",
+      "character_action": "none",
+      "emotion": "cool",
+      "emphasis": [
+        "loot"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_left",
+      "background_prompt": "A night blocky skyline with glowing stars and a floating treasure chest silhouette., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    },
+    {
+      "narration": "Intento vender el Bloky raro, pero el mercado solo acepta gatos normales. Así que si ves un fantasma, recuerda que el mejor loot es un Bloky.",
+      "background": "A crowded blocky marketplace with stalls labeled 'Pets' and 'Coins' under a bright sun.",
+      "character_action": "none",
+      "emotion": "angry",
+      "emphasis": [
+        "vender"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "A crowded blocky marketplace with stalls labeled 'Pets' and 'Coins' under a bright sun., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 6
+    }
+  ],
+  "loop_line": "Así que si ves un fantasma, recuerda que el mejor loot es un Bloky.",
+  "format": "historia"
+}

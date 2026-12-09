@@ -1,0 +1,219 @@
+{
+  "run_id": "2026-12-09_1430",
+  "started": "2026-12-09T03:40:03+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 0.99
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 129.53
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 7.53
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 10.05
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 51.06
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 54.23
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 4.39
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "48 elementos",
+        "at": "2026-12-09T03:40:03+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-09T03:40:04+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2026-12-09T03:40:04+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-09T03:40:04+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": false,
+        "detail": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+        "at": "2026-12-09T03:42:09+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-09T03:42:12+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Adopt Me Roblox: 89702 recientes, mediana 209488",
+        "at": "2026-12-09T03:42:12+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Anime Pixel Legends Roblox: 15134 recientes, mediana 13011",
+        "at": "2026-12-09T03:42:13+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Collect All Pets Roblox: 8848 recientes, mediana 541",
+        "at": "2026-12-09T03:42:13+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Pet Simulator 99 Roblox: 42251 recientes, mediana 2633",
+        "at": "2026-12-09T03:42:14+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-09T03:42:18+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-09T03:42:21+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-09T03:42:31+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-09T03:42:39+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-09T03:42:46+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-09T03:42:56+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-09T03:43:06+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-09T03:43:13+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-09T03:43:22+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-09T03:43:00+00:00"
+      }
+    ]
+  },
+  "warnings": [
+    "revisor: 1 corrección(es)"
+  ],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [
+    "escena 5: 'En mi opinion, Adopt Me! es puro marketing, pero el hype vale cada centavo.' → 'En mi opinión, Adopt Me! es puro marketing, pero el hype vale cada centavo.'"
+  ],
+  "title": "El fantasma que adoptó - Adopt Me! historia corta",
+  "duration": 40.175,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    }
+  ],
+  "finished": "2026-12-09T03:44:21+00:00",
+  "video_url": "https://youtube.com/shorts/yvCMl4dCkfg",
+  "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-7edba60c13c9b96180bc",
+  "final_status": "publicado"
+}
