@@ -1,0 +1,93 @@
+{
+  "title": "Top 3 obbys imposibles en Roblox",
+  "description": "Descubre los tres obbys más brutales de Roblox que pondrán a prueba tu paciencia. ¡Prepárate para morir y reír! #Roblox #ObbyImposible #Gaming\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Roblox",
+    "Obby",
+    "Gaming",
+    "Top3",
+    "Imposibles"
+  ],
+  "hook_text": "¡NO VAS A CREER!",
+  "opinion": "El último es una tortura divertida, no lo recomiendo si odias morir.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A small, blocky mascot with a bright blue body, white eyes, and a playful grin.",
+    "visual_prompt": "A small, blocky mascot with a bright blue body, white eyes, and a playful grin., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¡NO VAS A CREER! Hoy te muestro los obbys más locos de Roblox que te harán perder la cabeza.",
+      "background": "A colorful pixelated arena made of floating platforms and neon blocks, empty, no characters, no text.",
+      "character_action": "Bloky points to the camera",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A colorful pixelated arena made of floating platforms and neon blocks, empty, no characters, no ., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "En el puesto #1, “Escaleras del Infierno”. Saltos cortos, plataformas que desaparecen y un salto final que te deja colgado.",
+      "background": "A towering stairwell of red and orange blocks, some fading away, ambient lighting.",
+      "character_action": "Bloky jumps onto a disappearing platform",
+      "emotion": "cool",
+      "emphasis": [],
+      "overlay": {
+        "type": "number",
+        "value": "#1"
+      },
+      "motion": "pan_right",
+      "background_prompt": "A towering stairwell of red and orange blocks, some fading away, ambient lighting., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "En el #2, “Laberinto de Cristal”. Pasillos que giran, suelos invisibles y un cronómetro que te obliga a correr como loco.",
+      "background": "A maze of translucent crystal blocks, twisting corridors, glowing faintly.",
+      "character_action": "Bloky runs through a rotating corridor",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "number",
+        "value": "#2"
+      },
+      "motion": "pan_left",
+      "background_prompt": "A maze of translucent crystal blocks, twisting corridors, glowing faintly., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Y el #3, “Cañón del Caos”. Lanzamientos a velocidad brutal, trampas que te hacen morir al instante. En mi opinión, es una tortura divertida, no lo recomiendo si odias morir.",
+      "background": "A massive cannon made of black steel blocks firing bright orange projectiles, surrounded by hazard spikes.",
+      "character_action": "Bloky gets launched and lands dramatically",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "number",
+        "value": "#3"
+      },
+      "motion": "shake",
+      "background_prompt": "A massive cannon made of black steel blocks firing bright orange projectiles, surrounded by hazard spikes., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Así que ya sabes, si quieres sudar, prueba el Cañón del Caos. ¡No vas a creer lo que pasa al final! ¡No vas a creer!",
+      "background": "A wide open arena with the cannon in the center, neon lights flickering, empty space.",
+      "character_action": "Bloky waves goodbye",
+      "emotion": "happy",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "A wide open arena with the cannon in the center, neon lights flickering, empty space., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    }
+  ],
+  "loop_line": "¡No vas a creer!",
+  "format": "top"
+}

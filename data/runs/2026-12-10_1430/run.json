@@ -1,0 +1,217 @@
+{
+  "run_id": "2026-12-10_1430",
+  "started": "2026-12-10T07:34:01+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 1.3
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 17.99
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 26.09
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 10.62
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 30.49
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 99.87
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 5.99
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "48 elementos",
+        "at": "2026-12-10T07:34:01+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-10T07:34:02+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2026-12-10T07:34:02+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-10T07:34:03+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": false,
+        "detail": "gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+        "at": "2026-12-10T07:34:17+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-10T07:34:20+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "obby imposible Roblox: 48320 recientes, mediana 26315",
+        "at": "2026-12-10T07:34:20+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Collect All Pets truco Roblox: 50 recientes, mediana 0",
+        "at": "2026-12-10T07:34:20+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "groq",
+        "ok": false,
+        "detail": "ProviderError: groq 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}}\n",
+        "at": "2026-12-10T07:34:27+00:00"
+      },
+      {
+        "provider": "mistral",
+        "ok": false,
+        "detail": "auth: falta la variable MISTRAL_API_KEY",
+        "at": "2026-12-10T07:34:27+00:00"
+      },
+      {
+        "provider": "openrouter",
+        "ok": false,
+        "detail": "auth: falta la variable OPENROUTER_API_KEY",
+        "at": "2026-12-10T07:34:27+00:00"
+      },
+      {
+        "provider": "cloudflare",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-10T07:34:35+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-10T07:34:40+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-10T07:34:47+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-10T07:34:57+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-10T07:35:01+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-10T07:35:07+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-10T07:35:14+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-10T07:35:21+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-10T07:35:27+00:00"
+      }
+    ]
+  },
+  "warnings": [
+    "revisor: 1 corrección(es)"
+  ],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [
+    "escena 3: 'En el #2, “Laberinto de Cristal”. Pasillos que giran, suelos invisibles y un timer que te obliga a correr como loco.' → 'En el #2, “Laberinto de Cristal”. Pasillos que giran, suelos invisibles y un cronómetro que te obliga a correr como loco.'"
+  ],
+  "title": "Top 3 obbys imposibles en Roblox",
+  "duration": 46.48,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    }
+  ],
+  "finished": "2026-12-10T07:37:14+00:00",
+  "video_url": "https://youtube.com/shorts/674WLVqEnY0",
+  "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-e0dc3eafb1bef90b3929",
+  "final_status": "publicado"
+}
