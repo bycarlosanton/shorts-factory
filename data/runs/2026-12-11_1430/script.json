@@ -1,0 +1,129 @@
+{
+  "title": "Deslízate y descubre el tesoro oculto en DON'T SLIP",
+  "description": "Un jugador cree que el obby de hielo es imposible, pero un resbalón lo lleva a un premio inesperado. #DONTSLIP #Roblox #TesoroOculto\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "DON'T SLIP",
+    "obby hielo",
+    "tesoro Roblox",
+    "gaming",
+    "shorts"
+  ],
+  "hook_text": "¡RESBALÓN DORADO!",
+  "opinion": "Los obbys imposibles son excusas para premiar a los que se caen y siguen intentando.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A cute blue blocky mascot with big eyes and a yellow cap, cartoon style.",
+    "visual_prompt": "A cute blue blocky mascot with big eyes and a yellow cap, cartoon style., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¡Resbalón dorado! Bloky pisa el primer bloque de hielo y siente que el suelo se vuelve como mantequilla.",
+      "background": "A vast icy platform with sparkling frost, no characters, just blocks and a faint blue glow.",
+      "character_action": "steps onto ice",
+      "emotion": "shocked",
+      "emphasis": [
+        "Resbalón",
+        "dorado",
+        "mantequilla"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "A vast icy platform with sparkling frost, no characters, just blocks and a faint blue glow., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Intenta avanzar, pero cada salto lo lanza de nuevo al inicio, como una rueda sin frenos.",
+      "background": "Endless icy corridor with slippery slabs, bright reflections, no obstacles besides the ice.",
+      "character_action": "jumps repeatedly",
+      "emotion": "angry",
+      "emphasis": [
+        "sin",
+        "frenos"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_left",
+      "background_prompt": "Endless icy corridor with slippery slabs, bright reflections, no obstacles besides the ice., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "De repente, su pie resbala más fuerte y lo lanza a una grieta que nadie ve.",
+      "background": "A hidden narrow fissure in the ice, dark shadows, glimmering beyond.",
+      "character_action": "falls into crack",
+      "emotion": "shocked",
+      "emphasis": [
+        "grieta",
+        "nadie",
+        "ve"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "A hidden narrow fissure in the ice, dark shadows, glimmering beyond., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Al caer, descubre una cueva secreta con cofres brillantes y un mapa que apunta al tesoro.",
+      "background": "Underground icy cavern illuminated by golden light, chests scattered, no characters.",
+      "character_action": "looks around",
+      "emotion": "cool",
+      "emphasis": [
+        "tesoro",
+        "brillantes"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "Underground icy cavern illuminated by golden light, chests scattered, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Opinión: los obbys imposibles son trampas para los que se rinden, pero premiar al caído es puro ingenio.",
+      "background": "Same cavern, focus on a glittering chest, ambient glow.",
+      "character_action": "opens chest",
+      "emotion": "happy",
+      "emphasis": [
+        "premiar",
+        "caído",
+        "ingenio"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "Same cavern, focus on a glittering chest, ambient glow., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Dentro, una corona de hielo que brilla como oro. Bloky la coloca y vuelve al inicio, listo para otro resbalón. Y así, otro resbalón dorado comienza...",
+      "background": "Back to the icy platform, now with a golden crown floating beside the start block.",
+      "character_action": "places crown",
+      "emotion": "cool",
+      "emphasis": [
+        "resbalón",
+        "oro",
+        "inicio"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "Back to the icy platform, now with a golden crown floating beside the start block., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "Y así, otro resbalón dorado comienza...",
+  "format": "historia"
+}

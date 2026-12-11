@@ -1,25 +1,25 @@
 {
   "gemini": {
-    "day": "2026-12-09",
+    "day": "2026-12-11",
     "used": 0.0,
     "calls": 0,
     "exhausted": false
   },
   "groq": {
-    "day": "2026-12-10",
+    "day": "2026-12-11",
     "used": 3.0,
     "calls": 3,
     "exhausted": false
   },
   "cf_flux2": {
-    "day": "2026-12-10",
+    "day": "2026-12-11",
     "used": 0.0,
     "calls": 0,
     "exhausted": false
   },
   "cloudflare": {
-    "day": "2026-12-10",
-    "used": 787.87,
+    "day": "2026-12-11",
+    "used": 943.17,
     "calls": 6,
     "exhausted": false
   },
@@ -30,21 +30,21 @@
     "exhausted": false
   },
   "youtube_insert": {
-    "day": "2026-12-09",
+    "day": "2026-12-11",
     "used": 1.0,
     "calls": 1,
     "exhausted": false
   },
   "youtube": {
-    "day": "2026-12-09",
-    "used": 2.0,
-    "calls": 2,
+    "day": "2026-12-11",
+    "used": 3.0,
+    "calls": 3,
     "exhausted": false
   },
   "youtube_search": {
-    "day": "2026-12-09",
-    "used": 2.0,
-    "calls": 2,
+    "day": "2026-12-11",
+    "used": 3.0,
+    "calls": 3,
     "exhausted": false
   },
   "mistral": {
