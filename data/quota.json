@@ -1,14 +1,14 @@
 {
   "gemini": {
     "day": "2026-12-12",
-    "used": 1.0,
-    "calls": 1,
+    "used": 3.0,
+    "calls": 3,
     "exhausted": false
   },
   "groq": {
-    "day": "2026-12-11",
-    "used": 3.0,
-    "calls": 3,
+    "day": "2026-12-12",
+    "used": 2.0,
+    "calls": 2,
     "exhausted": false
   },
   "cf_flux2": {
@@ -36,15 +36,15 @@
     "exhausted": false
   },
   "youtube": {
-    "day": "2026-12-11",
-    "used": 3.0,
-    "calls": 3,
+    "day": "2026-12-12",
+    "used": 2.0,
+    "calls": 2,
     "exhausted": false
   },
   "youtube_search": {
-    "day": "2026-12-11",
-    "used": 3.0,
-    "calls": 3,
+    "day": "2026-12-12",
+    "used": 2.0,
+    "calls": 2,
     "exhausted": false
   },
   "mistral": {

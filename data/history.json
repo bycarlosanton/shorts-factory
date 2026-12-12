@@ -528,6 +528,6 @@
   {
     "run_id": "2026-12-12_1430",
     "status": "error",
-    "error": "todas las ideas eran repetidas o inválidas"
+    "error": "no se obtuvo un guion válido: ['la opinión no aparece en la narración']"
   }
 ]

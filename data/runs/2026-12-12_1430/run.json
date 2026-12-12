@@ -1,18 +1,23 @@
 {
   "run_id": "2026-12-12_1430",
-  "started": "2026-12-12T09:27:49+00:00",
+  "started": "2026-12-12T12:27:49+00:00",
   "status": "error",
   "steps": [
     {
       "step": "tendencias",
       "status": "ok",
-      "seconds": 1.81
+      "seconds": 1.38
     },
     {
       "step": "planeación",
+      "status": "ok",
+      "seconds": 48.29
+    },
+    {
+      "step": "guion",
       "status": "error",
-      "error": "RuntimeError: todas las ideas eran repetidas o inválidas",
-      "seconds": 32.78
+      "error": "RuntimeError: no se obtuvo un guion válido: ['la opinión no aparece en la narración']",
+      "seconds": 202.08
     }
   ],
   "providers": {
@@ -20,26 +25,26 @@
       {
         "provider": "youtube_popular",
         "ok": true,
-        "detail": "48 elementos",
-        "at": "2026-12-12T09:27:49+00:00"
+        "detail": "49 elementos",
+        "at": "2026-12-12T12:27:50+00:00"
       },
       {
         "provider": "google_trends_rss",
         "ok": true,
         "detail": "20 elementos",
-        "at": "2026-12-12T09:27:50+00:00"
+        "at": "2026-12-12T12:27:50+00:00"
       },
       {
         "provider": "roblox_explore",
         "ok": true,
         "detail": "50 elementos",
-        "at": "2026-12-12T09:27:51+00:00"
+        "at": "2026-12-12T12:27:50+00:00"
       },
       {
         "provider": "steam_top",
         "ok": true,
         "detail": "20 elementos",
-        "at": "2026-12-12T09:27:51+00:00"
+        "at": "2026-12-12T12:27:51+00:00"
       }
     ],
     "llm:ideas": [
@@ -47,18 +52,59 @@
         "provider": "gemini",
         "ok": true,
         "detail": "",
-        "at": "2026-12-12T09:28:24+00:00"
+        "at": "2026-12-12T12:28:38+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "dont trust your friends roblox Roblox: 18856 recientes, mediana 7451",
+        "at": "2026-12-12T12:28:39+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "1v1 minigame duel roblox Roblox: 262 recientes, mediana 143",
+        "at": "2026-12-12T12:28:39+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-12T12:30:27+00:00"
+      },
+      {
+        "provider": "gemini",
+        "ok": false,
+        "detail": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+        "at": "2026-12-12T12:31:50+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-12T12:31:55+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-12T12:32:01+00:00"
       }
     ]
   },
   "warnings": [],
   "errors": [
     {
-      "step": "planeación",
-      "error": "RuntimeError: todas las ideas eran repetidas o inválidas",
-      "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/shorts-factory/shorts-factory/src/factory/log.py\", line 57, in step\n    yield entry\n  File \"/home/runner/work/shorts-factory/shorts-factory/src/factory/pipeline.py\", line 153, in run\n    idea = planner.plan(cfg, tr, state.history(), state.performance(), seed,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/shorts-factory/shorts-factory/src/factory/planner.py\", line 128, in plan\n    raise RuntimeError(\"todas las ideas eran repetidas o inválidas\")\nRuntimeError: todas las ideas eran repetidas o inválidas\n"
+      "step": "guion",
+      "error": "RuntimeError: no se obtuvo un guion válido: ['la opinión no aparece en la narración']",
+      "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/shorts-factory/shorts-factory/src/factory/log.py\", line 57, in step\n    yield entry\n  File \"/home/runner/work/shorts-factory/shorts-factory/src/factory/pipeline.py\", line 157, in run\n    script = scriptmod.write(cfg, idea, runlog, quota)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/shorts-factory/shorts-factory/src/factory/script.py\", line 182, in write\n    raise RuntimeError(f\"no se obtuvo un guion válido: {last_errors}\")\nRuntimeError: no se obtuvo un guion válido: ['la opinión no aparece en la narración']\n"
     }
   ],
+  "previous_attempts": 1,
   "trends_count": 40,
-  "finished": "2026-12-12T09:28:24+00:00"
+  "finished": "2026-12-12T12:32:01+00:00"
 }
