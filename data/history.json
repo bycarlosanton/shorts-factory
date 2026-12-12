@@ -524,5 +524,10 @@
       864596469,
       864596608
     ]
+  },
+  {
+    "run_id": "2026-12-12_1430",
+    "status": "error",
+    "error": "todas las ideas eran repetidas o inválidas"
   }
 ]
