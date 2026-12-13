@@ -529,5 +529,26 @@
     "run_id": "2026-12-12_1430",
     "status": "error",
     "error": "no se obtuvo un guion válido: ['la opinión no aparece en la narración']"
+  },
+  {
+    "run_id": "2026-12-13_1430",
+    "title": "Top 3 bichos más catastróficos de Dandy's World",
+    "topic": "Monstruos insoportables en Dandy's World",
+    "format": "top",
+    "status": "publicado",
+    "created_at": "2026-12-13T07:34:20+00:00",
+    "duration": 41.243,
+    "voice": "edge",
+    "video_id": "eNARfqC6HQE",
+    "video_url": "https://youtube.com/shorts/eNARfqC6HQE",
+    "privacy": "public",
+    "uploaded_at": "2026-12-13T07:36:19+00:00",
+    "publish_at": null,
+    "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-69a70b10c6e1e2dbcf38",
+    "outbox_release_id": 480189436,
+    "outbox_assets": [
+      873583004,
+      873583050
+    ]
   }
 ]

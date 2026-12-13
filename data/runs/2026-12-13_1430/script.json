@@ -1,0 +1,95 @@
+{
+  "title": "Top 3 bichos más catastróficos de Dandy's World",
+  "description": "Descubre los monstruos que arruinan tu partida en Dandy's World. ¡No te lo pierdas! #DandysWorld #Monstruos #Gaming\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Dandys World",
+    "Monstruos",
+    "Top 3",
+    "Gaming",
+    "Roblox"
+  ],
+  "hook_text": "TE VAN A CORRETEAR",
+  "opinion": "Los corredores enanos dan más coraje que el bicho gigante porque te caen por la espalda sin hacer ruido.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "a cute blocky dog with blue fur and a gamer headset",
+    "visual_prompt": "a cute blocky dog with blue fur and a gamer headset, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¿Listo para que te persigan los bichos más catastróficos?",
+      "background": "A dimly lit blocky corridor with glowing red tiles and mist",
+      "character_action": "none",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A dimly lit blocky corridor with glowing red tiles and mist, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "En el tercer lugar, el Bicho Gordo. Lento, pero su olor te ciega y te atrapa cuando menos lo esperas.",
+      "background": "A blocky kitchen with oversized food items and a plump green monster looming",
+      "character_action": "Bloky shivers",
+      "emotion": "scared",
+      "emphasis": [],
+      "overlay": {
+        "type": "number",
+        "value": "#3"
+      },
+      "motion": "pan_left",
+      "background_prompt": "A blocky kitchen with oversized food items and a plump green monster looming, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "En el segundo puesto, los Corredores Enanos. Pequeños, silenciosos, aparecen por la espalda y te dejan sin salida. En serio, me sacan más de quicio que el Bicho Gigante.",
+      "background": "A narrow blocky hallway with flickering lights and tiny dark figures sprinting",
+      "character_action": "Bloky looks behind nervously",
+      "emotion": "scared",
+      "emphasis": [],
+      "overlay": {
+        "type": "number",
+        "value": "#2"
+      },
+      "motion": "shake",
+      "background_prompt": "A narrow blocky hallway with flickering lights and tiny dark figures sprinting, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Y el número uno, el Bicho Gigante. Aparece de la nada, te aplasta y te roba la salida justo cuando vas a ganar.",
+      "background": "A massive blocky arena with towering red monster looming over a broken escape gate",
+      "character_action": "Bloky gasps",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "number",
+        "value": "#1"
+      },
+      "motion": "push_in",
+      "background_prompt": "A massive blocky arena with towering red monster looming over a broken escape gate, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Así que ya sabes, evita a los bichos y no dejes que te correteen. ¿Listo para el próximo reto? Te van a corretear",
+      "background": "A bright blocky exit sign with arrows pointing outward and scattered power-ups",
+      "character_action": "none",
+      "emotion": "cool",
+      "emphasis": [
+        "correteen"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "A bright blocky exit sign with arrows pointing outward and scattered power-ups, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    }
+  ],
+  "loop_line": "Te van a corretear",
+  "format": "top"
+}
