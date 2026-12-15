@@ -1,0 +1,142 @@
+{
+  "title": "Tier List: Jugadores traidores en DON'T TRUST YOUR FRIENDS",
+  "description": "Descubre quiénes son los verdaderos traidores en Skinwalker. Mi lista te hará reír y desconfiar. #DontTrustYourFriends #TierList #Gaming\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "DON'T TRUST YOUR FRIENDS",
+    "tier list",
+    "jugadores traidores",
+    "Skinwalker",
+    "gaming"
+  ],
+  "hook_text": "NO CONFÍES NUNCA",
+  "opinion": "El Amigo Fantasma es peor que el Cazador de Sombras porque desaparece justo cuando más lo necesitas.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "Bloky, a small blue block with big eyes and a mischievous grin.",
+    "visual_prompt": "Bloky, a small blue block with big eyes and a mischievous grin., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¿Crees que tus compas son leales? Piensa otra vez.",
+      "background": "A minimalist block arena with floating platforms, soft lighting, no characters.",
+      "character_action": "none",
+      "emotion": "shocked",
+      "emphasis": [
+        "Piensa",
+        "otra",
+        "vez"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "A minimalist block arena with floating platforms, soft lighting, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "S – El Amigo Fantasma: desaparece cuando necesitas curarte, como si fuera magia negra.",
+      "background": "A dark block corridor, misty, with glowing runes.",
+      "character_action": "point",
+      "emotion": "angry",
+      "emphasis": [
+        "desaparece"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "S"
+      },
+      "motion": "push_in",
+      "background_prompt": "A dark block corridor, misty, with glowing runes., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "A – El Cazador de Sombras: te cubre la espalda… hasta que le toca a él y se rinde.",
+      "background": "A shadowy block arena with dim lights and flickering torches.",
+      "character_action": "nod",
+      "emotion": "cool",
+      "emphasis": [
+        "cubre",
+        "espalda"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "A"
+      },
+      "motion": "drift",
+      "background_prompt": "A shadowy block arena with dim lights and flickering torches., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "B – El Ladrón de Botín: te roba el botín justo cuando ya celebras, puro drama de barrio.",
+      "background": "A bright block plaza with treasure chests scattered.",
+      "character_action": "shrug",
+      "emotion": "sad",
+      "emphasis": [
+        "roba",
+        "botín"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "B"
+      },
+      "motion": "pan_left",
+      "background_prompt": "A bright block plaza with treasure chests scattered., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "C – El Saboteador de Pistas: suena la alarma y él ya está corriendo, como si fuera el rey del escape.",
+      "background": "A chaotic block maze with alarm lights flashing.",
+      "character_action": "facepalm",
+      "emotion": "scared",
+      "emphasis": [
+        "alarma",
+        "corriendo"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "C"
+      },
+      "motion": "shake",
+      "background_prompt": "A chaotic block maze with alarm lights flashing., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "En mi experiencia, el Amigo Fantasma supera al Cazador; su desaparición es peor que cualquier ataque directo.",
+      "background": "A simple block stage with a single spotlight.",
+      "character_action": "talk",
+      "emotion": "thinking",
+      "emphasis": [
+        "Fantasma",
+        "supera"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "A simple block stage with a single spotlight., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    },
+    {
+      "narration": "Así que la próxima vez, revisa bien a tu compañero antes de confiar.",
+      "background": "A looping block path that circles back to the start.",
+      "character_action": "wave",
+      "emotion": "happy",
+      "emphasis": [
+        "revisa",
+        "compañero"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A looping block path that circles back to the start., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 6
+    }
+  ],
+  "loop_line": "Así que la próxima vez, revisa bien a tu compañero antes de confiar.",
+  "format": "tier"
+}
