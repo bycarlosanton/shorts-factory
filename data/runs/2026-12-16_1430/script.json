@@ -1,0 +1,97 @@
+{
+  "title": "1v1 Minigame Duel: ¿Juego seguro o ruleta loca?",
+  "description": "Estás a un punto de ganar el duelo definitivo y te toca elegir la partida final. ¿Aseguras la copa o prefieres que todo explote? #roblox #duelos #gaming\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "1v1 Minigame Duel",
+    "duelos rapidos roblox",
+    "roblox mexico",
+    "videojuegos"
+  ],
+  "hook_text": "¿ASEGURAR O ARRIESGAR?",
+  "opinion": "Prefiero perder en un minijuego ridículo de bombas al azar antes que ganar de forma aburrida brincando bloques.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A small blue blocky character wearing oversized gamer headphones with big expressive cartoon eyes",
+    "visual_prompt": "A small blue blocky character wearing oversized gamer headphones with big expressive cartoon eyes, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "Última ronda, empate a dos y te toca elegir el juego decisivo: ¿asegurar la copa o armar el caos total?",
+      "background": "A floating neon duel arena with scoreboards displaying two to two, surrounded by giant glowing blocks, no characters",
+      "character_action": "Bloky looks shocked at the scoreboard while biting his nails nervously",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A floating neon duel arena with scoreboards displaying two to two, surrounded by giant glowing blocks, no characters, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Opción A: metes el minijuego de saltos. Cero riesgo, ya te lo sabes de memoria, pero te vas a dormir del aburrimiento.",
+      "background": "A straight line of grey floating stone platforms over calm blue water, extremely dull and predictable, no characters",
+      "character_action": "Bloky yawns with half-closed eyes and walks like a robot across the platform",
+      "emotion": "sad",
+      "emphasis": [
+        "saltos",
+        "aburrimiento"
+      ],
+      "overlay": {
+        "type": "choice",
+        "value": "A: Saltos aburridos"
+      },
+      "motion": "pan_right",
+      "background_prompt": "A straight line of grey floating stone platforms over calm blue water, extremely dull and predictable, no characters, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Opción B: ruleta loca donde llueven bombas al azar. Cualquiera puede ganar en un segundo y la sala va a arder.",
+      "background": "A red hazard arena with warning signs, cartoon TNT crates bouncing around, fire particles floating, no characters",
+      "character_action": "Bloky runs around in total panic with hands on his head as fiery sparks drop",
+      "emotion": "scared",
+      "emphasis": [
+        "arder"
+      ],
+      "overlay": {
+        "type": "choice",
+        "value": "B: Ruleta de bombas"
+      },
+      "motion": "shake",
+      "background_prompt": "A red hazard arena with warning signs, cartoon TNT crates bouncing around, fire particles floating, no characters, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "La neta, yo prefiero salir volando hecho pedazos en un minuto ridículo antes que ganar como abuelo brincando bloques grises.",
+      "background": "A comedic explosion cloud of confetti and block pieces floating in the sky, no characters",
+      "character_action": "Bloky crosses his arms with cool sunglasses, looking smug and unbothered",
+      "emotion": "cool",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "A comedic explosion cloud of confetti and block pieces floating in the sky, no characters, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Dime en los comentarios qué harías tú si estuvieras a un punto de la copa, justo en la... última ronda, empate a dos y te toca elegir el juego decisivo.",
+      "background": "A glowing golden trophy podium in a blocky colosseum waiting for the final winner, no characters",
+      "character_action": "Bloky points directly forward at the camera, waiting for an answer with curiosity",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "A glowing golden trophy podium in a blocky colosseum waiting for the final winner, no characters, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    }
+  ],
+  "loop_line": "...última ronda, empate a dos y te toca elegir el juego decisivo.",
+  "format": "que_harias"
+}

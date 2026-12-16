@@ -679,5 +679,26 @@
       886259577,
       886259669
     ]
+  },
+  {
+    "run_id": "2026-12-16_1430",
+    "title": "1v1 Minigame Duel: ¿Juego seguro o ruleta loca?",
+    "topic": "1v1 Minigame Duel",
+    "format": "que_harias",
+    "status": "publicado",
+    "created_at": "2026-12-16T08:31:34+00:00",
+    "duration": 40.505,
+    "voice": "edge",
+    "video_id": "wdj0QJ-g7rQ",
+    "video_url": "https://youtube.com/shorts/wdj0QJ-g7rQ",
+    "privacy": "public",
+    "uploaded_at": "2026-12-16T08:33:40+00:00",
+    "publish_at": null,
+    "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-0ef76abf1570c98477f8",
+    "outbox_release_id": 484477743,
+    "outbox_assets": [
+      889476633,
+      889476728
+    ]
   }
 ]
