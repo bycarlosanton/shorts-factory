@@ -721,5 +721,26 @@
       893085426,
       893085517
     ]
+  },
+  {
+    "run_id": "2026-12-17_1930",
+    "title": "¿Salvar al random o escapar en Dandy's World?",
+    "topic": "Supervivencia cooperativa en Dandy's World",
+    "format": "que_harias",
+    "status": "publicado",
+    "created_at": "2026-12-17T22:00:24+00:00",
+    "duration": 36.2,
+    "voice": "edge",
+    "video_id": "o1hlYtfbVf4",
+    "video_url": "https://youtube.com/shorts/o1hlYtfbVf4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-17T22:01:52+00:00",
+    "publish_at": null,
+    "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-615e1cad8353f3e52fca",
+    "outbox_release_id": 487089681,
+    "outbox_assets": [
+      898043281,
+      898043334
+    ]
   }
 ]
