@@ -1,0 +1,215 @@
+{
+  "run_id": "2026-12-16_1930",
+  "started": "2026-12-16T23:58:24+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 1.0
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 27.55
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 81.46
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 11.64
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 21.8
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 68.37
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 5.11
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "47 elementos",
+        "at": "2026-12-16T23:58:24+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-16T23:58:24+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2026-12-16T23:58:25+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-16T23:58:25+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-16T23:58:51+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "real plane damage roblox Roblox: 5879 recientes, mediana 1759",
+        "at": "2026-12-16T23:58:52+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "goof horror roblox Roblox: 275602 recientes, mediana 17619",
+        "at": "2026-12-16T23:58:52+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "gemini",
+        "ok": false,
+        "detail": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+        "at": "2026-12-17T00:00:04+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-17T00:00:10+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-17T00:00:14+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-17T00:00:25+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-17T00:00:28+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-17T00:00:34+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-17T00:00:40+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-17T00:00:42+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-17T00:00:44+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-17T00:00:47+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-17T00:00:30+00:00"
+      }
+    ]
+  },
+  "warnings": [
+    "revisor: 4 corrección(es)"
+  ],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [
+    "escena 2: 'S - El salto del pollo: avión se vuelve una salchicha voladora y explota al tocar tierra.' → 'S - El salto del pollo: el avión se vuelve una salchicha voladora y explota al tocar tierra.'",
+    "escena 3: 'A - El rebote del taco: choca con la pista y sale botado como pelota, deja alas por todos lados.' → 'A - El rebote del taco: choca con la pista y sale rebotando como pelota, deja alas por todos lados.'",
+    "escena 5: 'C - El toque del cactus: impacta con una rama, se queda medio clavado y suena como trompeta.' → 'C - El golpe del cactus: impacta con una rama, se queda medio clavado y suena como trompeta.'",
+    "escena 6: 'En mi opinión, los que intentan aterrizar con cuidado son unos aburridos, el caos es arte.' → 'En mi opinión, los que intentan aterrizar con cuidado son aburridos; el caos es arte.'"
+  ],
+  "title": "Tier List: Los peores aterrizajes en Real Plane Damage",
+  "duration": 43.272,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    }
+  ],
+  "finished": "2026-12-17T00:02:01+00:00",
+  "video_url": "https://youtube.com/shorts/qSLJfTByVTc",
+  "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-258056694898679cc203",
+  "final_status": "publicado"
+}

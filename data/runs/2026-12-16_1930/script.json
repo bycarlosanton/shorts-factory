@@ -1,0 +1,138 @@
+{
+  "title": "Tier List: Los peores aterrizajes en Real Plane Damage",
+  "description": "Los choques más épicos y ridículos. Descubre cuál es el desastre supremo. #RealPlaneDamage #Roblox #TierList\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Real Plane Damage",
+    "Roblox",
+    "Tier List",
+    "Aterrizajes",
+    "Gaming"
+  ],
+  "hook_text": "ATERRIZAR ES PECADO",
+  "opinion": "Los que intentan aterrizar con cuidado son unos aburridos, el caos es arte.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A cute blocky dog with a red bandana, floating in a pixelated sky",
+    "visual_prompt": "A cute blocky dog with a red bandana, floating in a pixelated sky, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "ATERRIZAR ES PECADO, y aquí tienes el top de desastres aéreos.",
+      "background": "A blocky sky with a simple runway, clouds in low poly style",
+      "character_action": "none",
+      "emotion": "cool",
+      "emphasis": [
+        "ATERRIZAR",
+        "PECADO"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "A blocky sky with a simple runway, clouds in low poly style, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "S - El salto del pollo: el avión se vuelve una salchicha voladora y explota al tocar tierra.",
+      "background": "A pixelated runway where a plane turns into a sausage shape before crashing",
+      "character_action": "Bloky watches the sausage plane",
+      "emotion": "shocked",
+      "emphasis": [
+        "salchicha"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "S"
+      },
+      "motion": "shake",
+      "background_prompt": "A pixelated runway where a plane turns into a sausage shape before crashing, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "A - El rebote del taco: choca con la pista y sale rebotando como pelota, deja alas por todos lados.",
+      "background": "Blocky arena with a taco-shaped plane bouncing off the runway",
+      "character_action": "Bloky bounces a ball",
+      "emotion": "happy",
+      "emphasis": [
+        "taco"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "A"
+      },
+      "motion": "drift",
+      "background_prompt": "Blocky arena with a taco-shaped plane bouncing off the runway, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "B - El desliz del burro: aterriza en ángulo, rueda 5 segundos como un carro sin frenos.",
+      "background": "Low poly runway with a donkey-shaped plane rolling",
+      "character_action": "Bloky rolls a wheel",
+      "emotion": "thinking",
+      "emphasis": [
+        "rueda"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "B"
+      },
+      "motion": "pan_left",
+      "background_prompt": "Low poly runway with a donkey-shaped plane rolling, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "C - El golpe del cactus: impacta con una rama, se queda medio clavado y suena como trompeta.",
+      "background": "Blocky desert runway with a cactus protruding",
+      "character_action": "Bloky points to cactus",
+      "emotion": "angry",
+      "emphasis": [
+        "cactus"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "C"
+      },
+      "motion": "pull_out",
+      "background_prompt": "Blocky desert runway with a cactus protruding, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "En mi opinión, los que intentan aterrizar con cuidado son aburridos; el caos es arte.",
+      "background": "Simple blocky sky with floating clouds",
+      "character_action": "Bloky shrugs",
+      "emotion": "cool",
+      "emphasis": [
+        "opinión",
+        "aburridos"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "Simple blocky sky with floating clouds, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    },
+    {
+      "narration": "Así que la próxima vez que vueles, recuerda: aterrizar es pecado, vuelve a empezar.",
+      "background": "Blocky runway looping back to start",
+      "character_action": "Bloky gestures to restart",
+      "emotion": "cool",
+      "emphasis": [
+        "pecado",
+        "empezar"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "Blocky runway looping back to start, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 6
+    }
+  ],
+  "loop_line": "Así que la próxima vez que vueles, recuerda: aterrizar es pecado, vuelve a empezar.",
+  "format": "tier"
+}
