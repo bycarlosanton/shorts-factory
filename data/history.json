@@ -742,5 +742,10 @@
       898043281,
       898043334
     ]
+  },
+  {
+    "run_id": "2026-12-18_1430",
+    "status": "error",
+    "error": "todas las ideas eran repetidas o inválidas"
   }
 ]
