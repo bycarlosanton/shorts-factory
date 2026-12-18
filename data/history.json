@@ -747,5 +747,26 @@
     "run_id": "2026-12-18_1430",
     "status": "error",
     "error": "todas las ideas eran repetidas o inválidas"
+  },
+  {
+    "run_id": "2026-12-18_1930",
+    "title": "Tier List: Momentos épicos en Siren Head: INVASIÓN",
+    "topic": "Siren Head: INVASIÓN",
+    "format": "tier",
+    "status": "publicado",
+    "created_at": "2026-12-18T21:55:16+00:00",
+    "duration": 45.304,
+    "voice": "edge",
+    "video_id": "uVUi5s9vz-g",
+    "video_url": "https://youtube.com/shorts/uVUi5s9vz-g",
+    "privacy": "public",
+    "uploaded_at": "2026-12-18T21:56:54+00:00",
+    "publish_at": null,
+    "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-8143e204673e55f00ecd",
+    "outbox_release_id": 488521706,
+    "outbox_assets": [
+      903198273,
+      903198342
+    ]
   }
 ]

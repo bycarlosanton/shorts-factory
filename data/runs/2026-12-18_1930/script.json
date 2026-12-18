@@ -1,0 +1,122 @@
+{
+  "title": "Tier List: Momentos épicos en Siren Head: INVASIÓN",
+  "description": "Descubre los momentos que hacen temblar más que el propio Siren Head. Ríe, grita y vuelve a ver el inicio. #SirenHead #Roblox #Gaming\n\nVideo hecho con ayuda de herramientas de inteligencia artificial.\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Siren Head",
+    "Roblox",
+    "Tier List",
+    "Momentos épicos",
+    "Gaming"
+  ],
+  "hook_text": "¡SIREN HEAD LOCO!",
+  "opinion": "Cuando el Siren Head suena, el único remedio es reírse de lo ridículo que te quedas paralizado",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A cute blocky mascot with bright eyes and a red cap, floating in a pixelated world",
+    "visual_prompt": "A cute blocky mascot with bright eyes and a red cap, floating in a pixelated world, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¡SIREN HEAD LOCO! ¿Listos para los momentos que hacen temblar incluso al más valiente?",
+      "background": "A dark forest of blocky trees with a distant towering siren-shaped silhouette, no characters visible",
+      "character_action": "none",
+      "emotion": "shocked",
+      "emphasis": [
+        "LOCO"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "A dark forest of blocky trees with a distant towering siren-shaped silhouette, no characters visible, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "S – Cuando el Siren Head aparece justo detrás de ti y suena el silbido, te saltas de sorpresa y gritas más que él",
+      "background": "A narrow blocky hallway with flickering lights, Siren Head looming at the end",
+      "character_action": "jump",
+      "emotion": "shocked",
+      "emphasis": [
+        "silbido"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "S"
+      },
+      "motion": "shake",
+      "background_prompt": "A narrow blocky hallway with flickering lights, Siren Head looming at the end, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "A – El salto épico al techo mientras el monstruo ruge, y logras grabar el grito y subirlo, aunque la cámara tiemble",
+      "background": "A blocky rooftop under a stormy sky, Siren Head roaring in the distance",
+      "character_action": "climb",
+      "emotion": "cool",
+      "emphasis": [
+        "épico",
+        "grito"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "A"
+      },
+      "motion": "pan_right",
+      "background_prompt": "A blocky rooftop under a stormy sky, Siren Head roaring in the distance, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "B – Cuando intentas esconderte detrás de una caja y el Siren Head te la pasa por encima, dejándote sin salida y con cara de sorpresa",
+      "background": "A cramped blocky room with a small box, Siren Head towering overhead",
+      "character_action": "hide",
+      "emotion": "scared",
+      "emphasis": [
+        "caja"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "B"
+      },
+      "motion": "push_in",
+      "background_prompt": "A cramped blocky room with a small box, Siren Head towering overhead, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "C – El clásico de tropezar con el propio pie mientras el sonido te persigue; mi opinión: es más gracioso que aterrador, ¡ríete y sigue!",
+      "background": "A blocky corridor with scattered debris, echoing siren sounds",
+      "character_action": "stumble",
+      "emotion": "happy",
+      "emphasis": [
+        "opinión",
+        "gracioso"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "C"
+      },
+      "motion": "drift",
+      "background_prompt": "A blocky corridor with scattered debris, echoing siren sounds, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Así que la próxima vez que oigas el silbido, recuerda: lo peor es reírse y volver al inicio, ¡SIREN HEAD LOCO!",
+      "background": "A looping blocky path that circles back to the starting point, no characters",
+      "character_action": "none",
+      "emotion": "thinking",
+      "emphasis": [
+        "silbido",
+        "LOCO"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "A looping blocky path that circles back to the starting point, no characters, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "¡SIREN HEAD LOCO!",
+  "format": "tier"
+}
