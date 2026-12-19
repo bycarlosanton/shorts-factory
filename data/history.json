@@ -768,5 +768,26 @@
       903198273,
       903198342
     ]
+  },
+  {
+    "run_id": "2026-12-19_1430",
+    "title": "¿Comerte una fruta legendaria o huir en Blox Fruits?",
+    "topic": "Encuentro de fruta legendaria en Blox Fruits",
+    "format": "que_harias",
+    "status": "publicado",
+    "created_at": "2026-12-19T02:36:41+00:00",
+    "duration": 36.822,
+    "voice": "edge",
+    "video_id": "SBhaQ7LroyM",
+    "video_url": "https://youtube.com/shorts/SBhaQ7LroyM",
+    "privacy": "public",
+    "uploaded_at": "2026-12-19T02:38:22+00:00",
+    "publish_at": null,
+    "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-bc4e50988eef26736d64",
+    "outbox_release_id": 488711861,
+    "outbox_assets": [
+      904090825,
+      904090900
+    ]
   }
 ]

@@ -1,0 +1,95 @@
+{
+  "title": "¿Comerte una fruta legendaria o huir en Blox Fruits?",
+  "description": "El dilema definitivo cuando te persigue un nivel máximo en Blox Fruits. ¿Tú qué harías en esta situación? #BloxFruits #RobloxEspanol #Gamer\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Blox Fruits dilema",
+    "frutas Blox Fruits",
+    "Roblox Blox Fruits",
+    "Blox Fruits momentos",
+    "gaming Mexico"
+  ],
+  "hook_text": "VIENE EL NIVEL MÁXIMO",
+  "opinion": "Trágatela de un bocado sin pensarlo aunque te arruine el estilo de pelea; la cara de coraje del cazador al ver que te la comiste frente a él no tiene precio.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A blocky yellow character wearing a pirate bandana and holding a glowing mythical fruit.",
+    "visual_prompt": "A blocky yellow character wearing a pirate bandana and holding a glowing mythical fruit., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "Viene el nivel máximo volando directo a ti y acabas de encontrar una fruta carísima tirada bajo un árbol.",
+      "background": "A tropical blocky pirate island with palm trees, sandy shores, and stone docks under a sunny blue sky, voxel style.",
+      "character_action": "holding a glowing mystical fruit while trembling in fear and looking at the sky",
+      "emotion": "scared",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "A tropical blocky pirate island with palm trees, sandy shores, and stone docks under a sunny blue sky, voxel style., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Opción A: correr al muelle, prender tu lanchita y rezarle a todos los santos para que no te alcance.",
+      "background": "A wooden pier on a blocky ocean with small wooden boats moored nearby, voxel style.",
+      "character_action": "running at full speed toward a wooden boat",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "choice",
+        "value": "A: Huir en lancha"
+      },
+      "motion": "pan_left",
+      "background_prompt": "A wooden pier on a blocky ocean with small wooden boats moored nearby, voxel style., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Opción B: metértela a la boca en ese mismo segundo, sin pensarlo dos veces.",
+      "background": "A dense blocky jungle grove with glowing pixelated flowers and stone ruins, voxel style.",
+      "character_action": "raising the fruit toward its mouth aggressively",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "choice",
+        "value": "B: Comértela ya"
+      },
+      "motion": "push_in",
+      "background_prompt": "A dense blocky jungle grove with glowing pixelated flowers and stone ruins, voxel style., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Mi opinión es clara: trágatela de un bocado aunque te arruine el estilo; la cara de coraje del cazador no tiene precio.",
+      "background": "An open grassy pirate arena surrounded by blocky stone walls, voxel style.",
+      "character_action": "chewing happily with arms crossed and smirking proudly",
+      "emotion": "cool",
+      "emphasis": [
+        "trágatela"
+      ],
+      "overlay": {
+        "type": "choice",
+        "value": "Tragártela ya"
+      },
+      "motion": "drift",
+      "background_prompt": "An open grassy pirate arena surrounded by blocky stone walls, voxel style., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Se queda con las ganas de quitártela y te vas riendo. ¿Tú qué harías? Dime en los comentarios porque... Viene el nivel máximo volando directo a ti.",
+      "background": "A high blocky watchtower overlooking the ocean at sunset, voxel style.",
+      "character_action": "laughing and pointing toward the camera with enthusiasm",
+      "emotion": "happy",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "A high blocky watchtower overlooking the ocean at sunset, voxel style., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    }
+  ],
+  "loop_line": "Viene el nivel máximo volando directo a ti.",
+  "format": "que_harias"
+}

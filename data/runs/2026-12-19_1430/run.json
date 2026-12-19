@@ -1,0 +1,206 @@
+{
+  "run_id": "2026-12-19_1430",
+  "started": "2026-12-19T02:33:41+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 1.14
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 93.18
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 85.77
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 6.6
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 22.28
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 70.14
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 5.19
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "49 elementos",
+        "at": "2026-12-19T02:33:41+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-19T02:33:41+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2026-12-19T02:33:41+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-19T02:33:42+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-19T02:35:13+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Roblox Steal An Egg Roblox: 187269 recientes, mediana 2509245",
+        "at": "2026-12-19T02:35:14+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Blox Fruits dilema Roblox: 1 recientes, mediana 1049",
+        "at": "2026-12-19T02:35:14+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Dress To Impress truco Roblox: 71 recientes, mediana 38421",
+        "at": "2026-12-19T02:35:15+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Brookhaven momentos graciosos Roblox: 18539 recientes, mediana 28602",
+        "at": "2026-12-19T02:35:15+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-19T02:35:31+00:00"
+      },
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-19T02:36:04+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-19T02:36:41+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-19T02:36:47+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-19T02:36:52+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-19T02:36:56+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-19T02:37:01+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-19T02:37:05+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-19T02:37:09+00:00"
+      }
+    ]
+  },
+  "warnings": [
+    "revisor: 2 corrección(es)"
+  ],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [
+    "escena 4: 'Mi opinión es clara: trágatela de un bocado sin pensarlo aunque te arruine el estilo, la cara de coraje del cazador no tiene precio.' → 'Mi opinión es clara: trágatela de un bocado aunque te arruine el estilo; la cara de coraje del cazador no tiene precio.'",
+    "escena 5: 'Se quedan con las ganas de quitártela y te vas riendo. ¿Tú qué harías? Dime en los comentarios porque... Viene el nivel máximo volando directo a ti.' → 'Se queda con las ganas de quitártela y te vas riendo. ¿Tú qué harías? Dime en los comentarios porque... Viene el nivel máximo volando directo a ti.'"
+  ],
+  "title": "¿Comerte una fruta legendaria o huir en Blox Fruits?",
+  "duration": 36.822,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    }
+  ],
+  "finished": "2026-12-19T02:38:25+00:00",
+  "video_url": "https://youtube.com/shorts/SBhaQ7LroyM",
+  "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-bc4e50988eef26736d64",
+  "final_status": "publicado"
+}
