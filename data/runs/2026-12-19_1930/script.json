@@ -1,0 +1,107 @@
+{
+  "title": "POV: Te subes al carrito más barato en Crash Down a Hill",
+  "description": "Ahorraste para una caja con ruedas y el resultado fue pura tragedia divertida. ¿Para qué gastar en autos de lujo si este da más risa? #CrashDownAHill #RobloxEspanol #GamingHumor\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Crash Down a Hill",
+    "Roblox caídas graciosas",
+    "Roblox comedia",
+    "humor gamer",
+    "POV Roblox"
+  ],
+  "hook_text": "COMPRASTE EL PEOR CARRITO",
+  "opinion": "Comprar naves caras en este juego es tirar monedas a lo loco; el carrito de súper da diez veces más risa cuando sales disparado.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A small blocky figure with an energetic smile, blue shirt, dark pants, and red sneakers",
+    "visual_prompt": "A small blocky figure with an energetic smile, blue shirt, dark pants, and red sneakers, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "POV: Compraste el peor carrito de la tienda y juras que vas a llegar enterito hasta abajo.",
+      "background": "Top of a massive steep blocky mountain looking down a wild rocky slope under a bright sky",
+      "character_action": "Bloky sitting proudly inside a flimsy cardboard box with tiny wooden wheels",
+      "emotion": "cool",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "Top of a massive steep blocky mountain looking down a wild rocky slope under a bright sky, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Te avientas en esa caja con ruedas oxidadas. Apenas dos segundos de bajada y ya sientes que vas volando como bólido.",
+      "background": "Steep blocky dirt slope with crazy wooden ramps and speed line effects",
+      "character_action": "Bloky gripping the edges of the shaking cardboard box in sheer panic as it accelerates violently",
+      "emotion": "scared",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "Steep blocky dirt slope with crazy wooden ramps and speed line effects, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Pum, primera piedrita en el camino. Tu carcacha pierde dos ruedas y tú sales disparado dando marometas en el aire.",
+      "background": "Rocky downhill mountain surface with bouncing block pieces and dust clouds",
+      "character_action": "Bloky flying through the air upside down with flailing arms as the box falls apart",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "Rocky downhill mountain surface with bouncing block pieces and dust clouds, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "La neta, comprar naves carísimas es tirar monedas a lo loco; este trasto destartalado da diez veces más risa cuando explota.",
+      "background": "Mid-hill section filled with giant colorful bouncy spheres and obstacles",
+      "character_action": "Bloky tumbling uncontrollably down the hill while giving a thumbs up",
+      "emotion": "happy",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "Mid-hill section filled with giant colorful bouncy spheres and obstacles, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Terminas rodando de cabeza por toda la montaña, mientras el puro asiento vacío cruza la meta sin ti.",
+      "background": "Finish line arch at the base of the mountain with a neon banner and colorful targets",
+      "character_action": "Bloky faceplanting on the ground while a single broken cardboard wheel rolls across the line",
+      "emotion": "sad",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "Finish line arch at the base of the mountain with a neon banner and colorful targets, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Reapareces arriba sin un solo centavo, pero listo para aventarte otra vez por la colina porque... compraste el peor carrito de la tienda y juras que vas a llegar enterito.",
+      "background": "Summit spawn area with vibrant shop stalls and a steep ledge overlooking the drop",
+      "character_action": "Bloky dusting himself off and running excitedly toward the edge again",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "Summit spawn area with vibrant shop stalls and a steep ledge overlooking the drop, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "...compraste el peor carrito de la tienda y juras que vas a llegar enterito.",
+  "format": "pov"
+}

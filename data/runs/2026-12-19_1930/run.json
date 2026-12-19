@@ -1,0 +1,204 @@
+{
+  "run_id": "2026-12-19_1930",
+  "started": "2026-12-19T21:11:11+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 1.77
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 33.81
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 77.71
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 9.34
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 22.51
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 69.15
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 5.37
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "49 elementos",
+        "at": "2026-12-19T21:11:11+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-19T21:11:12+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2026-12-19T21:11:12+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-19T21:11:13+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-19T21:11:45+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Be a teacher Roblox Roblox: 193568 recientes, mediana 1377979",
+        "at": "2026-12-19T21:11:46+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Crash Down a Hill Roblox: 278 recientes, mediana 735",
+        "at": "2026-12-19T21:11:46+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Pinkie Promise Roblox Roblox: 14384 recientes, mediana 24662",
+        "at": "2026-12-19T21:11:47+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-19T21:12:29+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-19T21:13:04+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-19T21:13:14+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-19T21:13:19+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-19T21:13:22+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-19T21:13:25+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-19T21:13:28+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-19T21:13:33+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-19T21:13:36+00:00"
+      }
+    ]
+  },
+  "warnings": [
+    "revisor: 2 corrección(es)"
+  ],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [
+    "escena 2: 'Te empujas en esa caja con ruedas oxidadas. Apenas dos segundos de bajada y ya sientes que vas volando como bólido.' → 'Te avientas en esa caja con ruedas oxidadas. Apenas dos segundos de bajada y ya sientes que vas volando como bólido.'",
+    "escena 6: 'Reapareces arriba sin un solo centavo, pero listo para aventarte otra vez por la colina porque... ...compraste el peor carrito de la tienda y juras que vas a llegar enterito.' → 'Reapareces arriba sin un solo centavo, pero listo para aventarte otra vez por la colina porque... compraste el peor carrito de la tienda y juras que vas a llegar enterito.'"
+  ],
+  "title": "POV: Te subes al carrito más barato en Crash Down a Hill",
+  "duration": 46.351,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    }
+  ],
+  "finished": "2026-12-19T21:14:51+00:00",
+  "video_url": "https://youtube.com/shorts/_1H7rbjCB64",
+  "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-9f64a791bdd4e3e593f0",
+  "final_status": "publicado"
+}

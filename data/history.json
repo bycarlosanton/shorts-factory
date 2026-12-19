@@ -789,5 +789,26 @@
       904090825,
       904090900
     ]
+  },
+  {
+    "run_id": "2026-12-19_1930",
+    "title": "POV: Te subes al carrito más barato en Crash Down a Hill",
+    "topic": "Crash Down a Hill",
+    "format": "pov",
+    "status": "publicado",
+    "created_at": "2026-12-19T21:13:04+00:00",
+    "duration": 46.351,
+    "voice": "edge",
+    "video_id": "_1H7rbjCB64",
+    "video_url": "https://youtube.com/shorts/_1H7rbjCB64",
+    "privacy": "public",
+    "uploaded_at": "2026-12-19T21:14:47+00:00",
+    "publish_at": null,
+    "outbox_url": "https://github.com/bycarlosanton/shorts-factory/releases/tag/untagged-9f64a791bdd4e3e593f0",
+    "outbox_release_id": 489455258,
+    "outbox_assets": [
+      907739882,
+      907739966
+    ]
   }
 ]
