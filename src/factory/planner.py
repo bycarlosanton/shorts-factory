@@ -11,7 +11,7 @@ from collections import Counter
 from difflib import SequenceMatcher
 
 from . import config as C
-from . import llm, market
+from . import learn, llm, market
 from .safety import find_banned, find_sensitive, norm
 
 LOG = logging.getLogger("factory.planner")
@@ -68,7 +68,8 @@ def series_part(cfg: dict, game: str, history: list[dict]) -> int:
                                    "esperando_aprobacion"):
             continue
         ser = h.get("series") or {}
-        if ser.get("name") == game or game_of(cfg, f"{h.get('title', '')} {h.get('topic', '')}") == game:
+        g = learn.game_of_entry(cfg, h)
+        if ser.get("name") == game or (g and learn.canonical_game(cfg, g) == game):
             done += 1
     return done + 1
 
@@ -113,7 +114,8 @@ SYSTEM = ("Eres estratega de contenido de YouTube Shorts en español de México.
 
 
 def _prompt(cfg: dict, fmt: str, trends: list[dict], history: list[dict], perf: dict,
-            focus: str | None = None, rejected: list[str] | None = None) -> str:
+            focus: str | None = None, rejected: list[str] | None = None,
+            hook_style: str | None = None) -> str:
     spec = C.get(cfg, f"formats.{fmt}", {})
     recent_titles = [h.get("title", "") for h in history[-25:] if h.get("title")]
     with_metrics = [h for h in history if h.get("metrics", {}).get("score") is not None]
@@ -131,6 +133,8 @@ def _prompt(cfg: dict, fmt: str, trends: list[dict], history: list[dict], perf: 
                      f"tendencias, prefiérelos; si no, usa otro juego popular.\n")
     else:
         focus_txt = ""
+    if hook_style in learn.HOOK_STYLES:
+        focus_txt += (f"\nESTILO DE GANCHO para este video: {learn.HOOK_STYLES[hook_style]}.\n")
     if rejected:
         focus_txt += ("\nESTAS IDEAS SE DESCARTARON POR PARECERSE A VIDEOS ANTERIORES; propone "
                       f"otras claramente distintas: {json.dumps(rejected[:12], ensure_ascii=False)}\n")
@@ -158,8 +162,9 @@ Reglas:
 - Nada de clickbait engañoso (cuentas borradas, juegos cerrados, regalos de moneda virtual).
 - Nombrar el juego en el título está bien; no prometas contenido oficial.
 Responde con este JSON:
-{{"ideas": [{{"topic": "...", "format": "{fmt}", "title_idea": "...", "angle": "...",
-  "opinion": "...", "hook": "frase de 2 a 5 palabras", "keywords": ["búsqueda 1", "búsqueda 2"]}}]}}
+{{"ideas": [{{"topic": "...", "game": "nombre exacto del juego", "format": "{fmt}", "title_idea": "...",
+  "angle": "...", "opinion": "...", "hook": "frase de 2 a 5 palabras",
+  "keywords": ["búsqueda 1", "búsqueda 2"]}}]}}
 El "hook" es lo primero que se oye: una pregunta o un giro que obligue a quedarse en el primer
 segundo (nada de saludos ni "en este video")."""
 
@@ -167,9 +172,18 @@ segundo (nada de saludos ni "en este video")."""
 def plan(cfg: dict, trends: list[dict], history: list[dict], perf: dict, seed: int,
          runlog=None, quota=None) -> dict:
     rng = random.Random(seed)
-    fmt = choose_format(cfg, history, perf, rng)
-    focus = focus_game(cfg, history, rng)
-    LOG.info("formato elegido: %s · juego foco: %s", fmt, focus or "libre")
+    enabled = [f for f, spec in C.get(cfg, "formats", {}).items() if spec.get("enabled", True)]
+    last_fmt = next((h.get("format") for h in reversed(history) if h.get("format")), None)
+    decision = learn.decide(cfg, history, rng, enabled, last_fmt)
+    if decision.get("format"):
+        fmt = decision["format"]
+        focus = decision.get("game")
+    else:   # aprendizaje apagado: comportamiento anterior
+        fmt = choose_format(cfg, history, perf, rng)
+        focus = focus_game(cfg, history, rng)
+    hook_style = decision.get("hook_style")
+    LOG.info("decisión: formato %s · juego %s · gancho %s · primer cuadro %s", fmt,
+             focus or "libre", hook_style, decision.get("opening"))
     # Solo se compara contra lo reciente: con todo el historial, tarde o temprano ninguna idea pasa.
     window = int(C.get(cfg, "planner.history_window", 40))
     recent = history[-window:] if window > 0 else history
@@ -198,7 +212,8 @@ def plan(cfg: dict, trends: list[dict], history: list[dict], perf: dict, seed: i
             kept.append(idea)
         return kept, valid
 
-    data = llm.complete_json(cfg, SYSTEM, _prompt(cfg, fmt, trends, history, perf, focus), "ideas",
+    data = llm.complete_json(cfg, SYSTEM, _prompt(cfg, fmt, trends, history, perf, focus,
+                                                  hook_style=hook_style), "ideas",
                              runlog=runlog, quota=quota)
     ideas = data.get("ideas", data if isinstance(data, list) else [])
     kept, valid = filtrar(ideas)
@@ -207,7 +222,7 @@ def plan(cfg: dict, trends: list[dict], history: list[dict], perf: dict, seed: i
         rejected = [i.get("title_idea", "") for i in valid]
         try:
             data = llm.complete_json(cfg, SYSTEM, _prompt(cfg, fmt, trends, history, perf, focus,
-                                                          rejected), "ideas",
+                                                          rejected, hook_style), "ideas",
                                      runlog=runlog, quota=quota)
             more = data.get("ideas", data if isinstance(data, list) else [])
             kept, more_valid = filtrar(more)
@@ -254,7 +269,8 @@ def plan(cfg: dict, trends: list[dict], history: list[dict], perf: dict, seed: i
 
     def score(idea: dict) -> float:
         s = 0.45 * idea["_novelty"] + 0.2 * idea["_trend"]
-        if game_of(cfg, f"{idea.get('title_idea', '')} {idea.get('topic', '')}"):
+        g = game_of(cfg, f"{idea.get('title_idea', '')} {idea.get('topic', '')} {idea.get('game', '')}")
+        if g and (not focus or g == focus):
             s += bonus
         if idea.get("_market"):
             s += 0.35 * ((idea["_market"]["opportunity"] - lo) / ((hi - lo) or 1))
@@ -266,9 +282,18 @@ def plan(cfg: dict, trends: list[dict], history: list[dict], perf: dict, seed: i
     best = kept[0]
     best["_score"] = round(score(best), 3)
     best["_alternatives"] = [k["title_idea"] for k in kept[1:4]]
-    game = game_of(cfg, f"{best.get('title_idea', '')} {best.get('topic', '')}")
-    if game and C.get(cfg, "planner.series_enabled", True):
+    # El juego real de la idea manda; el foco elegido solo es el respaldo.
+    game = (game_of(cfg, f"{best.get('title_idea', '')} {best.get('topic', '')} {best.get('game', '')}")
+            or (best.get("game") or "").strip() or focus or None)
+    if game:
+        game = learn.canonical_game(cfg, game)
+        best["game"] = game
+    if game and C.get(cfg, "planner.series_enabled", True) and (
+            game == focus or game_of(cfg, game)):
         best["series"] = {"name": game, "part": series_part(cfg, game, history)}
+    best["hook_style"] = hook_style
+    best["opening"] = decision.get("opening")
+    best["decision"] = decision.get("why", {})
     return best
 
 

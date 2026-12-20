@@ -203,7 +203,8 @@ publish:
   max_uploads_per_day: 2
   timezone: "America/Mexico_City"
   # Horas objetivo de publicación (hora local). Cada corrida produce para el siguiente horario.
-  publish_times_local: ["14:30", "19:30"]
+  # 8 horas entre videos para que el segundo no le quite empuje al primero en el feed.
+  publish_times_local: ["13:00", "21:00"]
   # Ventana de producción (el workflow corre cada hora y solo produce cuando toca).
   # Así los retrasos del cron de GitHub ya no hacen perder horarios.
   window_mode: true
@@ -265,9 +266,26 @@ planner:
       aliases: ["Dandys World", "Dandy World"]
     - name: "Murder Mystery 2"
       aliases: ["MM2", "Murder Mystery"]
-  priority_share: 0.6        # 6 de cada 10 videos se enfocan en uno de esos juegos
-  priority_bonus: 0.2        # ventaja al elegir entre ideas cuando mencionan uno de esos juegos
+  priority_share: 0.6        # solo si learning.enabled es false (reparto fijo)
+  priority_bonus: 0.2        # ventaja al elegir entre ideas que son del juego elegido
   series_enabled: true       # "| Parte N" en el título para que la gente vuelva por la siguiente
+
+# ------------------------------------------------------------
+# Aprendizaje: con las métricas de cada video (vistas, % que se queda, suscriptores)
+# decide el juego, el formato, el estilo de gancho y el primer cuadro del siguiente.
+# Explota lo que funciona y sigue probando lo poco usado (muestreo de Thompson, ver learn.py).
+# ------------------------------------------------------------
+learning:
+  enabled: true
+  explore_rate: 0.1          # 1 de cada 10 decisiones prueba lo menos usado, a propósito
+  ucb_c: 0.25                # cuánta variedad: más alto = prueba más cosas distintas
+  prior_strength: 2          # con pocos videos, la media se acerca al punto de partida
+  half_life_days: 21         # un video de hace 3 semanas cuenta la mitad que uno de hoy
+  default_mean: 0.3          # puntaje supuesto de lo que nunca se ha probado
+  priority_prior: 0.45       # punto de partida de los juegos prioritarios sin datos propios
+  max_games: 6               # cuántos juegos con datos compiten además de los prioritarios
+  hook_styles: ["pregunta", "giro", "reto", "peligro", "secreto"]
+  openings: ["accion", "reaccion", "escena"]
 
 quotas:
   cloudflare_neurons_per_day: 9500   # de 10,000 gratis (reinicio 00:00 UTC)

@@ -224,7 +224,10 @@ def run(cfg: dict, slot: str | None = None, dry_run: bool = False, force: bool =
         runlog.data["title"] = script["title"]
         state.upsert_run({"run_id": run_id, "title": script["title"], "topic": idea.get("topic", ""),
                           "format": script["format"], "status": "guion", "created_at": now_iso(),
-                          "series": idea.get("series")})
+                          "series": idea.get("series"), "game": idea.get("game"),
+                          "hook_style": idea.get("hook_style"),
+                          "opening": script.get("opening") or idea.get("opening"),
+                          "decision": idea.get("decision")})
         with runlog.step("voz"):
             vres = voice.synthesize(cfg, script["scenes"], work / "voz", runlog)
         with runlog.step("visuales"):

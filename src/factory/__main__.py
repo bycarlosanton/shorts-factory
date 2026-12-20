@@ -29,7 +29,9 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("--force", action="store_true")
     r.add_argument("--tema", default="", help="pedido libre: de qué quieres el video")
     r.add_argument("--formato", default="auto", help="auto, top, historia, mito, que_harias, tier, pov")
-    sub.add_parser("analytics")
+    an = sub.add_parser("analytics")
+    an.add_argument("--if-older-hours", type=float, default=0,
+                    help="solo actualiza si la última vez fue hace más de estas horas")
     sub.add_parser("report")
     d = sub.add_parser("doctor")
     d.add_argument("--full", action="store_true")
@@ -55,6 +57,9 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if args.cmd == "analytics":
         from . import analytics
+        if args.if_older_hours and not analytics.due(args.if_older_hours):
+            print(json.dumps({"status": "skipped", "reason": "métricas recientes"}))
+            return 0
         print(json.dumps(analytics.update(cfg), ensure_ascii=False, indent=2))
         return 0
     if args.cmd == "report":

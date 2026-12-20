@@ -6,7 +6,7 @@ import logging
 import re
 
 from . import config as C
-from . import llm
+from . import learn, llm
 from .safety import find_banned, find_sensitive, norm, sanitize_prompt, tokens_overlap
 
 LOG = logging.getLogger("factory.script")
@@ -45,12 +45,19 @@ def _prompt(cfg: dict, idea: dict, errors: list[str] | None) -> str:
                       f"con \" | Parte {series['part']}\" y la última escena invita en pocas palabras a "
                       f"seguir el canal para la parte {int(series['part']) + 1}, sin romper el bucle.")
     hook_words = int(C.get(cfg, "script.max_hook_words", 12))
+    style = idea.get("hook_style")
+    if style in learn.HOOK_STYLES:
+        series_txt += f"\n- Estilo del gancho: {learn.HOOK_STYLES[style]}."
+    opening = idea.get("opening")
+    if opening in learn.OPENINGS:
+        series_txt += (f"\n- Primer cuadro (escena 1): {learn.OPENINGS[opening]}. Es lo que se ve "
+                       f"antes de que alguien decida deslizar.")
     fix = ""
     if errors:
         fix = "\nTU INTENTO ANTERIOR FALLÓ ESTAS VALIDACIONES, CORRÍGELAS:\n- " + "\n- ".join(errors)
     return f"""FORMATO: {fmt}
 ESTRUCTURA: {spec.get('instructions', '').strip()}
-IDEA: {json.dumps({k: v for k, v in idea.items() if not k.startswith('_')}, ensure_ascii=False)}
+IDEA: {json.dumps({k: v for k, v in idea.items() if not k.startswith('_') and k != 'decision'}, ensure_ascii=False)}
 PERSONALIDAD: {C.get(cfg, 'channel.persona', '').strip()}
 {mascot_txt}
 
@@ -169,6 +176,7 @@ def normalize(cfg: dict, s: dict, fmt: str) -> dict:
     s["title"] = s["title"].strip()[:95]
     s["series"] = s.pop("_series", None) or None
     ensure_series_title(s)
+    apply_opening(cfg, s, s.pop("_opening", None))
     desc = s.get("description", "").strip()
     if "IA" not in desc:
         desc += "\n\nVideo hecho con ayuda de herramientas de IA."
@@ -204,6 +212,7 @@ def write(cfg: dict, idea: dict, runlog=None, quota=None) -> dict:
             continue
         data["scenes"] = [sc for sc in data["scenes"] if isinstance(sc, dict)]
         data["_series"] = idea.get("series")
+        data["_opening"] = idea.get("opening")
         errors = validate(cfg, data, fmt)
         if not errors:
             return normalize(cfg, data, fmt)
@@ -217,6 +226,34 @@ def write(cfg: dict, idea: dict, runlog=None, quota=None) -> dict:
             runlog.warn(f"guion aceptado con ajustes: {last_errors}")
         return normalize(cfg, repair(cfg, best_soft), fmt)
     raise RuntimeError(f"no se obtuvo un guion válido: {last_errors}")
+
+
+OPENING_ACTION = "running toward the camera escaping from danger, dynamic action pose, motion blur"
+OPENING_REACTION = "close-up of the face with a shocked scared expression, leaning toward the camera"
+
+
+def apply_opening(cfg: dict, s: dict, opening: str | None) -> dict:
+    """Ajusta la escena 1 según el primer cuadro elegido (para medir cuál retiene más)."""
+    if not opening or not s.get("scenes"):
+        return s
+    first = s["scenes"][0]
+    mascot_on = bool(C.get(cfg, "channel.mascot.enabled"))
+    if opening in ("accion", "reaccion") and mascot_on:
+        act = (first.get("character_action") or "none").strip()
+        if opening == "reaccion":
+            first["character_action"] = OPENING_REACTION
+            first["emotion"] = first.get("emotion") if first.get("emotion") in ("shocked", "scared") else "shocked"
+            first["motion"] = "push_in"
+        else:
+            if act == "none" or any(w in act.lower() for w in ("standing", "front view", "posing")):
+                first["character_action"] = OPENING_ACTION
+            first["motion"] = "shake"
+        s.setdefault("character", {})["use_mascot"] = True
+    elif opening == "escena":
+        first["character_action"] = "none"
+        first["motion"] = "push_in"
+    s["opening"] = opening
+    return s
 
 
 def ensure_series_title(s: dict) -> dict:

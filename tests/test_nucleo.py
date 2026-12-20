@@ -181,6 +181,7 @@ def test_cuota_se_reinicia_por_dia(monkeypatch):
 
 def test_horario_y_metadatos():
     cfg = C.load()
+    cfg["publish"]["publish_times_local"] = ["14:30", "19:30"]
     now = datetime(2026, 11, 29, 18, 0, tzinfo=timezone.utc)  # 12:00 CDMX
     t = youtube.next_publish_time(cfg, now)
     assert (t.hour, t.minute) == (14, 30)
@@ -269,3 +270,49 @@ def test_guion_gancho_y_reparacion():
     assert "sheriff" in fixed["scenes"][1]["narration"] or "sheriff" in fixed["scenes"][-1]["narration"]
     t = sm.ensure_series_title({"title": "Tier list de asesinos", "series": {"name": "MM2", "part": 4}})
     assert t["title"].endswith("| Parte 4")
+
+
+def test_aprendizaje_explota_y_explora():
+    from datetime import timedelta
+    from factory import analytics, learn
+    cfg = C.load()
+    cfg["learning"]["explore_rate"] = 0.0
+    now = datetime.now(timezone.utc)
+    hist = []
+    for i in range(6):
+        good = i % 2 == 0
+        m = {"views": 1000 if good else 50, "engagedViews": 600 if good else 10,
+             "averageViewPercentage": 80 if good else 20, "subscribersGained": 5 if good else 0,
+             "likes": 10, "comments": 1, "shares": 0}
+        m["score"] = analytics.score(m)
+        hist.append({"run_id": f"r{i}", "format": "que_harias" if good else "mito",
+                     "game": "Dandy's World" if good else "Brookhaven",
+                     "hook_style": "pregunta" if good else "secreto", "opening": "accion" if good else "escena",
+                     "uploaded_at": (now - timedelta(days=i)).isoformat(), "metrics": m})
+    st = learn.stats(cfg, hist, "hook_style")
+    assert st["pregunta"]["mean"] > st["secreto"]["mean"]
+    d = learn.decide(cfg, hist, random.Random(0), ["que_harias", "mito"], last_format="mito")
+    assert d["format"] == "que_harias"
+    assert d["hook_style"] in ("pregunta", "giro", "reto", "peligro")   # nunca el peor probado
+    # Con exploración total prueba lo que nunca se ha usado.
+    cfg["learning"]["explore_rate"] = 1.0
+    d2 = learn.decide(cfg, hist, random.Random(1), ["que_harias", "mito"])
+    assert d2["opening"] == "reaccion"
+
+
+def test_puntaje_premia_que_se_queden():
+    from factory import analytics
+    base = {"views": 1000, "averageViewPercentage": 60, "subscribersGained": 2, "likes": 10,
+            "comments": 1, "shares": 0}
+    assert analytics.score({**base, "engagedViews": 700}) > analytics.score({**base, "engagedViews": 200})
+
+
+def test_primer_cuadro_en_accion():
+    cfg = C.load()
+    s = mock._script_for("top")
+    s["scenes"][0]["character_action"] = "none"
+    s["_opening"] = "accion"
+    out = S.normalize(cfg, s, "top")
+    assert out["opening"] == "accion"
+    assert out["scenes"][0]["character_action"] != "none"
+    assert out["character"]["use_mascot"] is True

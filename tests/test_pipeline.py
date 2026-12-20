@@ -214,6 +214,7 @@ def test_fuera_de_ventana_no_produce(aislado, monkeypatch):
 def test_ventana_elige_horario(aislado):
     from datetime import datetime, timezone
     cfg = C.load()
+    cfg["publish"]["publish_times_local"] = ["14:30", "19:30"]
     # 11:00 CDMX: faltan 3.5 h para las 14:30 → todavía no toca.
     assert pipeline.choose_slot(cfg, datetime(2026, 12, 21, 17, 0, tzinfo=timezone.utc)) is None
     # 12:30 CDMX: faltan 2 h → toca el de las 14:30.

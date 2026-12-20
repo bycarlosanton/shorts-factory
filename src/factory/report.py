@@ -81,6 +81,22 @@ def build(cfg: dict, days: int = 7) -> str:
             lines.append(f"| {fmt} | {p['n']} | {p['score']:.3f} | {p['avg_views']} | {p['avg_view_pct']} |")
         lines.append("")
 
+    from . import learn
+    learned = learn.summary(cfg, hist)
+    names = {"game": "Juego", "format": "Formato", "hook_style": "Estilo de gancho",
+             "opening": "Primer cuadro", "slot": "Horario"}
+    if any(learned.values()):
+        lines += ["## Qué está aprendiendo el canal", "",
+                  "Puntaje por video: 35 % se quedó a ver, 20 % retención, 25 % vistas, 15 % "
+                  "suscriptores, 5 % interacción. Pesa más lo reciente.", "",
+                  "| Dimensión | Lo mejor (puntaje · videos) |", "|---|---|"]
+        for dim, label in names.items():
+            top = learned.get(dim) or []
+            if top:
+                cells = ", ".join(f"{t['value']} ({t['mean']:.2f} · {t['n']})" for t in top)
+                lines.append(f"| {label} | {cells} |")
+        lines.append("")
+
     health = defaultdict(lambda: [0, 0])
     for r in runs:
         for stage, items in r.get("providers", {}).items():
