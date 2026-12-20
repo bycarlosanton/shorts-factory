@@ -62,7 +62,9 @@ def test_dry_run_y_apagado(aislado, monkeypatch):
 def test_tope_diario(aislado, monkeypatch):
     monkeypatch.setattr(pipeline, "uploads_today", lambda cfg: 2)
     monkeypatch.setattr(pipeline, "choose_slot", lambda cfg: pipeline.slot_for(cfg))
-    res = pipeline.run(C.load())
+    cfg = C.load()
+    cfg["publish"]["window_mode"] = False
+    res = pipeline.run(cfg)
     assert res == {"status": "skipped", "run_id": res["run_id"], "reason": "tope diario"}
 
 
@@ -215,6 +217,7 @@ def test_ventana_elige_horario(aislado):
     from datetime import datetime, timezone
     cfg = C.load()
     cfg["publish"]["publish_times_local"] = ["14:30", "19:30"]
+    cfg["publish"]["lead_hours"] = 2.5
     # 11:00 CDMX: faltan 3.5 h para las 14:30 → todavía no toca.
     assert pipeline.choose_slot(cfg, datetime(2026, 12, 21, 17, 0, tzinfo=timezone.utc)) is None
     # 12:30 CDMX: faltan 2 h → toca el de las 14:30.
@@ -232,3 +235,62 @@ def test_ventana_elige_horario(aislado):
     # (14:30 de mañana) está lejos → nada.
     state.upsert_run({"run_id": "2026-12-21_1930", "status": "error"})
     assert pipeline.choose_slot(cfg, datetime(2026, 12, 22, 5, 50, tzinfo=timezone.utc)) is None
+
+
+def test_manual_fuera_de_ventana_hace_el_siguiente(aislado, monkeypatch):
+    monkeypatch.setattr(pipeline, "choose_slot", lambda cfg: None)
+    res = pipeline.run(C.load(), dry_run=False, manual=True)
+    assert res["status"] != "skipped"
+
+
+def _fake_upload(monkeypatch, seen, privacy_after="private"):
+    from factory import youtube
+
+    def upload(path, meta):
+        seen.append(meta)
+        return {"id": "vid123", "status": {"privacyStatus": meta["status"]["privacyStatus"]}}
+    monkeypatch.setattr(youtube, "upload", upload)
+    monkeypatch.setattr(youtube, "video_status",
+                        lambda ids: {i: {"status": {"privacyStatus": privacy_after}} for i in ids})
+
+
+class _Log:
+    def warn(self, msg):
+        pass
+
+
+def test_programa_a_la_hora_del_horario(aislado, monkeypatch, tmp_path):
+    from datetime import datetime, timedelta, timezone
+    from factory import state
+    cfg = C.load()
+    seen = []
+    _fake_upload(monkeypatch, seen)
+    slot = datetime.now(timezone.utc) + timedelta(hours=5)
+    entry = pipeline._do_upload(cfg, {"title": "t", "description": "d", "tags": []},
+                                tmp_path / "v.mp4", "public", _Log(), state.Quota(), slot_time=slot)
+    assert entry["status"] == "programado"
+    assert seen[0]["status"]["privacyStatus"] == "private" and "publishAt" in seen[0]["status"]
+    # Si el horario ya pasó, se publica al momento.
+    seen.clear()
+    _fake_upload(monkeypatch, seen, privacy_after="public")
+    late = datetime.now(timezone.utc) - timedelta(hours=1)
+    entry = pipeline._do_upload(cfg, {"title": "t", "description": "d", "tags": []},
+                                tmp_path / "v.mp4", "public", _Log(), state.Quota(), slot_time=late)
+    assert entry["status"] == "publicado" and "publishAt" not in seen[0]["status"]
+
+
+def test_si_youtube_no_publica_lo_programado_vuelve_a_publicar_al_subir(aislado, monkeypatch, tmp_path):
+    from datetime import datetime, timedelta, timezone
+    from factory import state
+    past = (datetime.now(timezone.utc) - timedelta(hours=2)).isoformat()
+    state.upsert_run({"run_id": "2026-12-21_1300", "status": "programado", "video_id": "v1",
+                      "publish_at": past})
+    seen = []
+    _fake_upload(monkeypatch, seen, privacy_after="private")
+    pipeline.check_scheduled(C.load())
+    assert state.find_run("2026-12-21_1300")["status"] == "programado_bloqueado"
+    assert pipeline.publish_at_blocked()
+    slot = datetime.now(timezone.utc) + timedelta(hours=5)
+    pipeline._do_upload(C.load(), {"title": "t", "description": "d", "tags": []},
+                        tmp_path / "v.mp4", "public", _Log(), state.Quota(), slot_time=slot)
+    assert "publishAt" not in seen[0]["status"]

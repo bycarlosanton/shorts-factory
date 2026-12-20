@@ -1,11 +1,12 @@
 name: Producción de Shorts
-# Hora de México (UTC-6 todo el año). GitHub suele arrancar los cron con horas de retraso,
-# así que corre cada hora de 10:23 a 00:23 (CDMX) y el código decide si toca producir
-# (publish.window_mode en config.yaml). Las corridas que no tienen nada que hacer
-# terminan en ~1 minuto y no guardan nada.
+# Hora de México (UTC-6 todo el año). GitHub arranca los cron de este repo con horas de
+# retraso (mediana de ~8 h en dic 2026), así que corre cada hora y el código decide si toca
+# producir (publish.window_mode). Con publish.schedule_publish_at el video sube privado y
+# YouTube lo publica a la hora exacta del horario. Las corridas sin nada que hacer terminan
+# en ~1 minuto y no guardan nada.
 on:
   schedule:
-    - cron: "23 16-23,0-6 * * *"
+    - cron: "23 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -69,8 +70,10 @@ jobs:
           FORCE: ${{ inputs.force }}
           TEMA: ${{ inputs.tema }}
           FORMATO: ${{ inputs.formato }}
+          EVENTO: ${{ github.event_name }}
         run: |
           ARGS=()
+          if [ "$EVENTO" = "workflow_dispatch" ]; then ARGS+=(--manual); fi
           if [ "$DRY_RUN" = "true" ]; then ARGS+=(--dry-run); fi
           if [ "$FORCE" = "true" ]; then ARGS+=(--force); fi
           if [ -n "$TEMA" ]; then ARGS+=(--tema "$TEMA" --formato "${FORMATO:-auto}"); fi

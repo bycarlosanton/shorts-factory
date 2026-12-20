@@ -59,3 +59,18 @@ Con `learning.enabled: false` vuelve al reparto fijo.
    Settings → Secrets and variables → Actions → New repository secret.
 3. Después de unir, una corrida manual con `dry_run` en Actions confirma que todo arranca bien
    sin publicar nada.
+
+## Horario robusto (rama `horario-robusto`, 20 dic 2026)
+
+El 20 dic, después del merge, no arrancó ninguna corrida programada en horas. No es un error
+del archivo: GitHub arranca los cron de este repo con mucho retraso (mediana de ~8 h en las 39
+corridas programadas de diciembre, hasta 17 h).
+
+- **El cron corre cada hora, todo el día.** Las corridas sin nada que hacer terminan en ~1 minuto.
+- **Publicación programada (`publish.schedule_publish_at: true`):** el video se produce hasta
+  10 h antes (`publish.lead_hours`) y se sube privado con la hora del horario; YouTube lo hace
+  público justo a las 13:00 o 21:00, llegue cuando llegue la corrida.
+- **Respaldo automático:** si un video programado sigue privado 30 min después de su hora,
+  el pipeline lo marca (`programado_bloqueado`), deja de programar y vuelve a publicar al subir.
+  Ese video se publica a mano en YouTube Studio.
+- **Run workflow a mano:** si no hay horario en la ventana, hace el siguiente en vez de no hacer nada.

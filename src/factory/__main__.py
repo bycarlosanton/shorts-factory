@@ -27,6 +27,8 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("--slot")
     r.add_argument("--dry-run", action="store_true")
     r.add_argument("--force", action="store_true")
+    r.add_argument("--manual", action="store_true",
+                   help="corrida lanzada a mano: si no hay horario en ventana, hace el siguiente")
     r.add_argument("--tema", default="", help="pedido libre: de qué quieres el video")
     r.add_argument("--formato", default="auto", help="auto, top, historia, mito, que_harias, tier, pov")
     an = sub.add_parser("analytics")
@@ -52,7 +54,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.cmd == "run":
         from . import pipeline
         res = pipeline.run(cfg, slot=args.slot, dry_run=args.dry_run, force=args.force,
-                           tema=args.tema, formato=args.formato)
+                           tema=args.tema, formato=args.formato, manual=args.manual)
         print(json.dumps(res, ensure_ascii=False, indent=2))
         return 0
     if args.cmd == "analytics":
