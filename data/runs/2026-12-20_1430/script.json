@@ -1,0 +1,133 @@
+{
+  "title": "Tier list de asesinos y detectives en Murder Mystery 2",
+  "description": "Clasifico a los mejores asesinos y a los peores detectives de Murder Mystery 2. ¿Quién mata con estilo y quién solo grita? #MurderMystery2 #TierList #GamingMX\n\nVideo hecho con ayuda de herramientas de inteligencia artificial.\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Murder Mystery 2",
+    "tier list",
+    "asesinos",
+    "detectives",
+    "gaming MX"
+  ],
+  "hook_text": "MISTERIO MX",
+  "opinion": "En mi opinión, los detectives que gritan son puro ruido, mejor corre y mata sin preguntar.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A cute blocky mascot with a blue hat and orange scarf, cartoon style",
+    "visual_prompt": "A cute blocky mascot with a blue hat and orange scarf, cartoon style, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¡Descubre quién mata con estilo y quién se pierde en pistas!",
+      "background": "A colorful blocky city alley at night, neon signs flickering, no characters, no text.",
+      "character_action": "Bloky points at the alley",
+      "emotion": "cool",
+      "emphasis": [
+        "Descubre"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "A colorful blocky city alley at night, neon signs flickering, no characters, no ., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "S – El Sombra, mata rápido y desaparece como un fantasma, deja solo polvo.",
+      "background": "Blocky rooftop with moonlight, silhouettes of buildings, empty.",
+      "character_action": "Bloky points at the rooftop",
+      "emotion": "cool",
+      "emphasis": [
+        "Sombra"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "S"
+      },
+      "motion": "pan_right",
+      "background_prompt": "Blocky rooftop with moonlight, silhouettes of buildings, empty., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "A – Cuchillito, siempre con su hoja de juguete, mata pero se le ve la mano temblorosa.",
+      "background": "Blocky park with cartoon trees, no characters.",
+      "character_action": "Bloky shrugs",
+      "emotion": "shocked",
+      "emphasis": [
+        "Cuchillito"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "A"
+      },
+      "motion": "push_in",
+      "background_prompt": "Blocky park with cartoon trees, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "B – Detective Loco, corre detrás del asesino con su lupa gigante, siempre llega tarde.",
+      "background": "Blocky street with street lamps, empty.",
+      "character_action": "Bloky rolls eyes",
+      "emotion": "sad",
+      "emphasis": [],
+      "overlay": {
+        "type": "tier",
+        "value": "B"
+      },
+      "motion": "drift",
+      "background_prompt": "Blocky street with street lamps, empty., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "C – Detective Gritón, grita '¡Yo te vi!' mientras apunta a cualquier sombra, nadie lo entiende.",
+      "background": "Blocky alley with graffiti walls, empty.",
+      "character_action": "Bloky covers ears",
+      "emotion": "angry",
+      "emphasis": [
+        "Gritón"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "C"
+      },
+      "motion": "shake",
+      "background_prompt": "Blocky alley with graffiti walls, empty., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "En mi opinión, los detectives que gritan son puro ruido, mejor corre y mata sin hacer preguntas.",
+      "background": "Blocky rooftop at sunrise, empty.",
+      "character_action": "Bloky smirks",
+      "emotion": "thinking",
+      "emphasis": [
+        "opinión"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "Blocky rooftop at sunrise, empty., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    },
+    {
+      "narration": "Así que, ¿quién será el próximo en desaparecer bajo la sombra?",
+      "background": "Blocky cityscape dusk, silhouettes, empty.",
+      "character_action": "none",
+      "emotion": "cool",
+      "emphasis": [
+        "sombra"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_left",
+      "background_prompt": "Blocky cityscape dusk, silhouettes, empty., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 6
+    }
+  ],
+  "loop_line": "Así que, ¿quién será el próximo en desaparecer bajo la sombra?",
+  "format": "tier"
+}
