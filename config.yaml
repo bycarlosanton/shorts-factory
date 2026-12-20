@@ -203,16 +203,43 @@ publish:
   max_uploads_per_day: 2
   timezone: "America/Mexico_City"
   # Horas objetivo de publicación (hora local). Cada corrida produce para el siguiente horario.
-  # 8 horas entre videos para que el segundo no le quite empuje al primero en el feed.
-  publish_times_local: ["13:00", "21:00"]
+  # Solo se usa si slots_by_weekday está vacío.
+  publish_times_local: ["13:00", "19:00"]
+  # Horarios por día (hora de CDMX; Colombia +1 h, Argentina +3 h). Valores iniciales:
+  # - Entre semana 12:00 (13:00 COL, 15:00 ARG): en vacaciones de diciembre los niños están
+  #   en casa desde media mañana y el video llega con tiempo a la tarde.
+  # - Entre semana 18:00 (19:00 COL, 21:00 ARG): tarde-noche en familia y TV en México, horario
+  #   estelar en Argentina. Evita las 21:00 de CDMX (medianoche en Argentina).
+  # - Viernes una hora más tarde: la gente se desvela más.
+  # - Fin de semana 11:00 y 17:00: mañanas y tardes con la TV prendida en casa.
+  # El aprendizaje ajusta cada turno dentro de slot_options según los resultados de ese día.
+  slots_by_weekday:
+    lun: {mediodia: "12:00", tarde: "18:00"}
+    mar: {mediodia: "12:00", tarde: "18:00"}
+    mie: {mediodia: "12:00", tarde: "18:00"}
+    jue: {mediodia: "12:00", tarde: "18:00"}
+    vie: {mediodia: "13:00", tarde: "19:00"}
+    sab: {mediodia: "11:00", tarde: "17:00"}
+    dom: {mediodia: "11:00", tarde: "17:00"}
+  slot_options:
+    mediodia: ["11:00", "12:00", "13:00", "14:00"]
+    tarde: ["17:00", "18:00", "19:00", "20:00"]
+  learn_slots: true          # false = siempre la hora inicial de cada día
+  slot_explore_rate: 0.15    # 15 % de los turnos prueba una hora poco usada ese día
+  default_slot_bonus: 0.05   # ventaja de la hora inicial mientras hay pocos datos
+  min_gap_hours: 4           # separación mínima entre los dos videos del día
   # Ventana de producción (el workflow corre cada hora y solo produce cuando toca).
   # Así los retrasos del cron de GitHub ya no hacen perder horarios.
   window_mode: true
-  lead_hours: 2.5            # produce el próximo horario si faltan menos de estas horas
+  lead_hours: 10             # produce el próximo horario si faltan menos de estas horas
   late_grace_hours: 4        # si un horario ya pasó y quedó sin video, se hace aunque salga tarde
   max_attempts_per_slot: 3   # intentos fallidos máximos por horario (evita alertas en cadena)
-  # Programar con publishAt (el video sube privado y YouTube lo publica a la hora).
-  schedule_publish_at: false
+  # Programar con publishAt: el video se sube privado en cuanto GitHub arranca la corrida
+  # (que suele llegar horas tarde) y YouTube lo hace público justo a la hora del horario.
+  # Si YouTube no lo publica (proyecto sin auditar), el pipeline lo detecta en la siguiente
+  # corrida y vuelve solo a subir públicos al momento (data/publish_state.json).
+  schedule_publish_at: true
+  min_schedule_minutes: 20   # si falta menos que esto para el horario, se publica al subir
   # Bandeja de salida (Releases en borrador del repo): siempre | si_no_auditado | nunca
   # Los videos sí quedan públicos aunque el proyecto no esté auditado, así que la copia en
   # Releases ya no hace falta. Si una subida falla, el video igual se guarda en la bandeja.

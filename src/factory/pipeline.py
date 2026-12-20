@@ -12,17 +12,34 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from . import config as C
-from . import github, planner, render, review, state, trends, visuals, voice, youtube
+from . import github, planner, render, review, schedule, state, trends, visuals, voice, youtube
 from . import script as scriptmod
 from .log import RunLog, now_iso
 
 LOG = logging.getLogger("factory.pipeline")
 
-DONE = {"publicado", "programado", "subido_privado", "subido_privado_bloqueado", "en_bandeja",
-        "esperando_aprobacion"}
+DONE = {"publicado", "programado", "programado_bloqueado", "subido_privado",
+        "subido_privado_bloqueado", "en_bandeja", "esperando_aprobacion"}
+
+
+def _slot_candidates(cfg: dict, now: datetime) -> list[datetime]:
+    """Horarios de ayer, hoy y mañana (por día de la semana si publish.slots_by_weekday)."""
+    cands = []
+    for day in (-1, 0, 1, 2):
+        base = now + timedelta(days=day)
+        for s in schedule.times_for(cfg, base.date()):
+            hh, mm = map(int, str(s).split(":"))
+            cands.append(base.replace(hour=hh, minute=mm, second=0, microsecond=0))
+    return sorted(cands)
 
 
 def slot_for(cfg: dict, when: datetime | None = None) -> tuple[str, datetime]:
+    """Siguiente horario (al menos 20 minutos en el futuro)."""
+    tz = ZoneInfo(C.get(cfg, "publish.timezone", "America/Mexico_City"))
+    now = (when or datetime.now(timezone.utc)).astimezone(tz)
+    for t in _slot_candidates(cfg, now):
+        if t > now + timedelta(minutes=20):
+            return t.strftime("%Y-%m-%d_%H%M"), t
     t = youtube.next_publish_time(cfg, when)
     return t.strftime("%Y-%m-%d_%H%M"), t
 
@@ -41,6 +58,15 @@ def _slot_attempts(run_id: str) -> int:
     return int(data.get("previous_attempts", 0)) + 1
 
 
+def _slot_time(cfg: dict, run_id: str) -> datetime | None:
+    """Hora de publicación de un id de horario como 2026-12-21_1300 (None si no lo es)."""
+    m = re.fullmatch(r"(\d{4}-\d{2}-\d{2})_(\d{2})(\d{2})", run_id or "")
+    if not m:
+        return None
+    tz = ZoneInfo(C.get(cfg, "publish.timezone", "America/Mexico_City"))
+    return datetime.fromisoformat(f"{m.group(1)}T{m.group(2)}:{m.group(3)}:00").replace(tzinfo=tz)
+
+
 def choose_slot(cfg: dict, now: datetime | None = None) -> tuple[str, datetime] | None:
     """Elige qué horario producir ahora, tolerando los retrasos del cron de GitHub.
 
@@ -55,13 +81,7 @@ def choose_slot(cfg: dict, now: datetime | None = None) -> tuple[str, datetime] 
     lead = timedelta(hours=float(C.get(cfg, "publish.lead_hours", 2.5)))
     grace = timedelta(hours=float(C.get(cfg, "publish.late_grace_hours", 4)))
     max_attempts = int(C.get(cfg, "publish.max_attempts_per_slot", 3))
-    cands = []
-    for day in (-1, 0, 1):
-        base = now + timedelta(days=day)
-        for s in C.get(cfg, "publish.publish_times_local", ["19:30"]):
-            hh, mm = map(int, str(s).split(":"))
-            cands.append(base.replace(hour=hh, minute=mm, second=0, microsecond=0))
-    cands.sort()
+    cands = _slot_candidates(cfg, now)
 
     def pending(t: datetime) -> bool:
         rid = t.strftime("%Y-%m-%d_%H%M")
@@ -132,10 +152,55 @@ pega título y descripción → en "Contenido alterado o sintético" marca **Sí
 """
 
 
-def _do_upload(cfg: dict, script: dict, video: Path, privacy: str, runlog, quota) -> dict:
+def publish_at_blocked() -> bool:
+    """True si YouTube ya dejó en privado un video programado: se vuelve a publicar al subir."""
+    return bool(state.load_json("publish_state.json", {}).get("publish_at_blocked"))
+
+
+def check_scheduled(cfg: dict, runlog=None) -> list[dict]:
+    """Revisa los videos programados cuya hora ya pasó: ¿YouTube los hizo públicos?
+
+    Si alguno sigue privado, YouTube no respeta la programación para este proyecto de API:
+    se marca y las siguientes subidas vuelven a ser públicas al momento (como antes)."""
+    now = datetime.now(timezone.utc)
+    hist = state.history()
+    due = [h for h in hist if h.get("status") == "programado" and h.get("publish_at") and h.get("video_id")
+           and datetime.fromisoformat(h["publish_at"]) < now - timedelta(minutes=30)]
+    if not due:
+        return []
+    try:
+        st = youtube.video_status([h["video_id"] for h in due])
+    except Exception as exc:  # noqa: BLE001
+        LOG.warning("no pude revisar los videos programados: %s", exc)
+        return []
+    changed = []
+    for h in due:
+        priv = (st.get(h["video_id"], {}).get("status") or {}).get("privacyStatus")
+        if priv in ("public", "unlisted"):
+            state.upsert_run({"run_id": h["run_id"], "status": "publicado", "privacy": priv})
+        elif priv == "private":
+            state.upsert_run({"run_id": h["run_id"], "status": "programado_bloqueado", "privacy": priv})
+            state.save_json("publish_state.json", {
+                "publish_at_blocked": True, "since": now.isoformat(timespec="seconds"),
+                "video_id": h["video_id"]})
+            msg = (f"YouTube dejó en privado el video programado {h['video_id']}: publícalo a mano en "
+                   "YouTube Studio. Las siguientes subidas serán públicas al momento.")
+            LOG.warning(msg)
+            if runlog:
+                runlog.warn(msg)
+        changed.append({"run_id": h["run_id"], "privacy": priv})
+    return changed
+
+
+def _do_upload(cfg: dict, script: dict, video: Path, privacy: str, runlog, quota,
+               slot_time: datetime | None = None) -> dict:
     publish_at = None
-    if C.get(cfg, "publish.schedule_publish_at") and privacy == "public":
-        publish_at = youtube.next_publish_time(cfg)
+    min_ahead = timedelta(minutes=float(C.get(cfg, "publish.min_schedule_minutes", 20)))
+    if (C.get(cfg, "publish.schedule_publish_at") and privacy == "public" and not publish_at_blocked()
+            and slot_time is not None and slot_time > datetime.now(timezone.utc) + min_ahead):
+        # Se sube ya, privado, y YouTube lo hace público justo a la hora del horario: así los
+        # retrasos del cron de GitHub no cambian la hora de publicación.
+        publish_at = slot_time
     meta = youtube.build_metadata(cfg, script, privacy, publish_at)
     res = youtube.upload(video, meta)
     quota.add("youtube_insert", 1)
@@ -161,7 +226,7 @@ def _do_upload(cfg: dict, script: dict, video: Path, privacy: str, runlog, quota
 
 
 def run(cfg: dict, slot: str | None = None, dry_run: bool = False, force: bool = False,
-        tema: str | None = None, formato: str | None = None) -> dict:
+        tema: str | None = None, formato: str | None = None, manual: bool = False) -> dict:
     if not cfg.get("enabled", True):
         LOG.info("pipeline apagado (enabled: false o FACTORY_DISABLED=1)")
         return {"status": "disabled"}
@@ -172,10 +237,13 @@ def run(cfg: dict, slot: str | None = None, dry_run: bool = False, force: bool =
         run_id, publish_time = slot or "manual-" + datetime.now(tz).strftime("%Y-%m-%d_%H%M%S"), None
     else:
         if slot:
-            run_id, publish_time = slot, None
+            run_id, publish_time = slot, _slot_time(cfg, slot)
         elif C.get(cfg, "publish.window_mode", True):
+            if not C.is_mock() and all(os.environ.get(v) for v in
+                                       ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")):
+                check_scheduled(cfg)
             chosen = choose_slot(cfg)
-            if chosen is None and not (force or dry_run):
+            if chosen is None and not (force or dry_run or manual):
                 LOG.info("ningún horario dentro de la ventana; nada que hacer")
                 return {"status": "skipped", "reason": "fuera de ventana"}
             run_id, publish_time = chosen or slot_for(cfg)
@@ -185,7 +253,9 @@ def run(cfg: dict, slot: str | None = None, dry_run: bool = False, force: bool =
     if prev and prev.get("status") in DONE and not force:
         LOG.info("la corrida %s ya terminó (%s); nada que hacer", run_id, prev["status"])
         return {"status": "skipped", "run_id": run_id, "reason": "ya hecho"}
-    if not tema and not force and not dry_run and uploads_today(cfg) >= int(C.get(cfg, "publish.max_uploads_per_day", 2)):
+    # En modo ventana los horarios ya limitan a 2 videos por día; el tope solo aplica sin ella.
+    if (not tema and not force and not dry_run and not C.get(cfg, "publish.window_mode", True)
+            and uploads_today(cfg) >= int(C.get(cfg, "publish.max_uploads_per_day", 2))):
         LOG.info("tope diario de videos alcanzado")
         return {"status": "skipped", "run_id": run_id, "reason": "tope diario"}
 
@@ -255,7 +325,8 @@ def run(cfg: dict, slot: str | None = None, dry_run: bool = False, force: bool =
                 if quota.used("youtube_insert") >= int(C.get(cfg, "youtube.max_insert_per_day", 100)):
                     raise RuntimeError("cupo diario de videos.insert agotado")
                 privacy = "private" if mode == "private" else C.get(cfg, "publish.privacy", "public")
-                entry.update(_do_upload(cfg, script, video, privacy, runlog, quota))
+                entry.update(_do_upload(cfg, script, video, privacy, runlog, quota,
+                                        slot_time=publish_time))
             elif mode in ("auto", "private"):
                 runlog.warn("faltan credenciales de YouTube (YT_*): el video queda en la bandeja")
             uploaded = bool(entry.get("video_id"))
