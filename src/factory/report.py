@@ -45,10 +45,12 @@ def build(cfg: dict, days: int = 7) -> str:
               f"{sum(1 for r in runs if r['status'] == 'skipped')} omitidas)",
               f"- Videos producidos: {len(recent)} · estados: " +
               (", ".join(f"{k}: {v}" for k, v in st.items()) or "ninguno"), ""]
-    if not C.get(cfg, "youtube.audited"):
-        lines += ["> ⚠️ El proyecto de API no está auditado: lo subido por API queda **privado "
-                  "bloqueado**. Publica a mano los videos de la bandeja (abajo) o solicita la "
-                  "auditoría (docs/CONFIGURACION.md).", ""]
+    locked = [h for h in recent if h.get("privacy_now") == "private"
+              or h.get("status") == "subido_privado_bloqueado"]
+    if not C.get(cfg, "youtube.audited") and locked:
+        lines += [f"> ⚠️ {len(locked)} video(s) de esta semana quedaron **privados**: YouTube "
+                  "bloquea lo subido por API en proyectos no auditados. Publícalos a mano desde "
+                  "la bandeja (abajo) o solicita la auditoría (docs/CONFIGURACION.md).", ""]
 
     lines += ["## Pendientes de publicar (bandeja)", ""]
     try:
@@ -77,6 +79,22 @@ def build(cfg: dict, days: int = 7) -> str:
                   "|---|---|---|---|---|"]
         for fmt, p in sorted(perf.items(), key=lambda kv: kv[1]["score"], reverse=True):
             lines.append(f"| {fmt} | {p['n']} | {p['score']:.3f} | {p['avg_views']} | {p['avg_view_pct']} |")
+        lines.append("")
+
+    from . import learn
+    learned = learn.summary(cfg, hist)
+    names = {"game": "Juego", "format": "Formato", "hook_style": "Estilo de gancho",
+             "opening": "Primer cuadro", "slot": "Horario"}
+    if any(learned.values()):
+        lines += ["## Qué está aprendiendo el canal", "",
+                  "Puntaje por video: 35 % se quedó a ver, 20 % retención, 25 % vistas, 15 % "
+                  "suscriptores, 5 % interacción. Pesa más lo reciente.", "",
+                  "| Dimensión | Lo mejor (puntaje · videos) |", "|---|---|"]
+        for dim, label in names.items():
+            top = learned.get(dim) or []
+            if top:
+                cells = ", ".join(f"{t['value']} ({t['mean']:.2f} · {t['n']})" for t in top)
+                lines.append(f"| {label} | {cells} |")
         lines.append("")
 
     health = defaultdict(lambda: [0, 0])

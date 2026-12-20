@@ -181,6 +181,7 @@ def test_cuota_se_reinicia_por_dia(monkeypatch):
 
 def test_horario_y_metadatos():
     cfg = C.load()
+    cfg["publish"]["publish_times_local"] = ["14:30", "19:30"]
     now = datetime(2026, 11, 29, 18, 0, tzinfo=timezone.utc)  # 12:00 CDMX
     t = youtube.next_publish_time(cfg, now)
     assert (t.hour, t.minute) == (14, 30)
@@ -211,3 +212,107 @@ def test_disyuntor_salta_llm_caido_en_la_misma_corrida(monkeypatch):
     with __import__("pytest").raises(Exception):
         run_chain("imagen:scene", ["a"], {"a": lento})
     assert llamadas["a"] == 6
+
+
+def test_juegos_prioritarios_y_series():
+    from factory import planner
+    cfg = C.load()
+    assert planner.game_of(cfg, "Top 3 bichos de Dandy's World") == "Dandy's World"
+    assert planner.game_of(cfg, "tipos de jugador en mm2") == "Murder Mystery 2"
+    assert planner.game_of(cfg, "Tier list de Brookhaven") is None
+    hist = [{"title": "Top 3 bichos de Dandy's World", "status": "publicado"},
+            {"title": "¿Salvar al random en Dandys World?", "status": "publicado"},
+            {"title": "Otro de Dandy's World", "status": "error"}]
+    assert planner.series_part(cfg, "Dandy's World", hist) == 3
+
+
+def test_planner_no_falla_si_todo_se_parece(monkeypatch):
+    from factory import llm, planner
+    cfg = C.load()
+    hist = [{"title": f"Top 3 obbys imposibles {i}", "topic": "obbys"} for i in range(3)]
+    ideas = {"ideas": [{"topic": "obbys", "title_idea": "Top 3 obbys imposibles 9",
+                        "format": "top"},
+                       {"topic": "obbys", "title_idea": "Los 3 obbys más difíciles de Roblox",
+                        "format": "top"}]}
+    calls = []
+    monkeypatch.setattr(llm, "complete_json", lambda *a, **k: calls.append(1) or ideas)
+    monkeypatch.setitem(cfg["market"], "enabled", False)
+    best = planner.plan(cfg, [], hist, {}, seed=1)
+    assert len(calls) == 2              # pidió una segunda tanda antes de rendirse
+    assert best["title_idea"]           # y aun así eligió una idea
+
+
+def test_planner_marca_serie(monkeypatch):
+    from factory import llm, planner
+    cfg = C.load()
+    hist = [{"title": "Tipos de jugador en Murder Mystery 2", "status": "publicado"}]
+    ideas = {"ideas": [{"topic": "Murder Mystery 2", "title_idea": "El sheriff que nunca dispara",
+                        "format": "top"}]}
+    monkeypatch.setattr(llm, "complete_json", lambda *a, **k: ideas)
+    monkeypatch.setitem(cfg["market"], "enabled", False)
+    best = planner.plan(cfg, [], hist, {}, seed=3)
+    assert best["series"] == {"name": "Murder Mystery 2", "part": 2}
+
+
+def test_guion_gancho_y_reparacion():
+    from factory import script as sm
+    cfg = C.load()
+    s = {"title": "Tier list de MM2", "description": "x", "opinion": "el sheriff es el peor rol del juego",
+         "scenes": [{"narration": "Hola amigos, hoy te voy a contar algo muy loco sobre el juego que "
+                                  "todos aman jugar", "background": "b"},
+                    {"narration": "Segunda escena con texto suficiente para contar.", "background": "b"},
+                    {"narration": "Tercera escena final del video.", "background": "b"}]}
+    errs = sm.validate(cfg, s, "historia")
+    assert any(e.startswith("la escena 1 tiene") for e in errs)
+    assert any(e.startswith("la primera frase") for e in errs)
+    fixed = sm.repair(cfg, s)
+    assert sm.word_count(fixed["scenes"][0]["narration"]) <= 12
+    assert "sheriff" in fixed["scenes"][1]["narration"] or "sheriff" in fixed["scenes"][-1]["narration"]
+    t = sm.ensure_series_title({"title": "Tier list de asesinos", "series": {"name": "MM2", "part": 4}})
+    assert t["title"].endswith("| Parte 4")
+
+
+def test_aprendizaje_explota_y_explora():
+    from datetime import timedelta
+    from factory import analytics, learn
+    cfg = C.load()
+    cfg["learning"]["explore_rate"] = 0.0
+    now = datetime.now(timezone.utc)
+    hist = []
+    for i in range(6):
+        good = i % 2 == 0
+        m = {"views": 1000 if good else 50, "engagedViews": 600 if good else 10,
+             "averageViewPercentage": 80 if good else 20, "subscribersGained": 5 if good else 0,
+             "likes": 10, "comments": 1, "shares": 0}
+        m["score"] = analytics.score(m)
+        hist.append({"run_id": f"r{i}", "format": "que_harias" if good else "mito",
+                     "game": "Dandy's World" if good else "Brookhaven",
+                     "hook_style": "pregunta" if good else "secreto", "opening": "accion" if good else "escena",
+                     "uploaded_at": (now - timedelta(days=i)).isoformat(), "metrics": m})
+    st = learn.stats(cfg, hist, "hook_style")
+    assert st["pregunta"]["mean"] > st["secreto"]["mean"]
+    d = learn.decide(cfg, hist, random.Random(0), ["que_harias", "mito"], last_format="mito")
+    assert d["format"] == "que_harias"
+    assert d["hook_style"] in ("pregunta", "giro", "reto", "peligro")   # nunca el peor probado
+    # Con exploración total prueba lo que nunca se ha usado.
+    cfg["learning"]["explore_rate"] = 1.0
+    d2 = learn.decide(cfg, hist, random.Random(1), ["que_harias", "mito"])
+    assert d2["opening"] == "reaccion"
+
+
+def test_puntaje_premia_que_se_queden():
+    from factory import analytics
+    base = {"views": 1000, "averageViewPercentage": 60, "subscribersGained": 2, "likes": 10,
+            "comments": 1, "shares": 0}
+    assert analytics.score({**base, "engagedViews": 700}) > analytics.score({**base, "engagedViews": 200})
+
+
+def test_primer_cuadro_en_accion():
+    cfg = C.load()
+    s = mock._script_for("top")
+    s["scenes"][0]["character_action"] = "none"
+    s["_opening"] = "accion"
+    out = S.normalize(cfg, s, "top")
+    assert out["opening"] == "accion"
+    assert out["scenes"][0]["character_action"] != "none"
+    assert out["character"]["use_mascot"] is True

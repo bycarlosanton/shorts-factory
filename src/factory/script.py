@@ -6,8 +6,8 @@ import logging
 import re
 
 from . import config as C
-from . import llm
-from .safety import find_banned, find_sensitive, sanitize_prompt, tokens_overlap
+from . import learn, llm
+from .safety import find_banned, find_sensitive, norm, sanitize_prompt, tokens_overlap
 
 LOG = logging.getLogger("factory.script")
 
@@ -18,6 +18,13 @@ EMOTIONS = {"happy", "shocked", "angry", "sad", "cool", "scared", "thinking"}
 SYSTEM = ("Eres guionista de YouTube Shorts en español de México con voz propia. "
           "Escribes para ser narrado en voz alta: frases cortas, ritmo rápido, cero relleno. "
           "Respondes SOLO con JSON válido.")
+
+
+# Errores que, si son lo único que queda tras los reintentos, se arreglan solos en vez de tirar
+# toda la corrida (antes un solo "la opinión no aparece" dejaba un horario sin video).
+SOFT_PREFIXES = ("la opinión no aparece", "la escena 1 tiene", "la primera frase")
+BAD_OPENERS = ("hola", "hoy te", "hoy les", "en este video", "en este short", "bienvenid",
+               "qué onda", "que onda", "hey", "sabías que hoy")
 
 
 def word_count(text: str) -> int:
@@ -31,19 +38,36 @@ def _prompt(cfg: dict, idea: dict, errors: list[str] | None) -> str:
     mascot = C.get(cfg, "channel.mascot", {})
     mascot_txt = (f"Puedes usar a la mascota del canal, {mascot.get('name')}, como protagonista "
                   f"(pon use_mascot=true)." if mascot.get("enabled") else "")
+    series = idea.get("series") or {}
+    series_txt = ""
+    if series.get("name") and series.get("part"):
+        series_txt = (f"\n- Es la PARTE {series['part']} de la serie de {series['name']}: el título termina "
+                      f"con \" | Parte {series['part']}\" y la última escena invita en pocas palabras a "
+                      f"seguir el canal para la parte {int(series['part']) + 1}, sin romper el bucle.")
+    hook_words = int(C.get(cfg, "script.max_hook_words", 12))
+    style = idea.get("hook_style")
+    if style in learn.HOOK_STYLES:
+        series_txt += f"\n- Estilo del gancho: {learn.HOOK_STYLES[style]}."
+    opening = idea.get("opening")
+    if opening in learn.OPENINGS:
+        series_txt += (f"\n- Primer cuadro (escena 1): {learn.OPENINGS[opening]}. Es lo que se ve "
+                       f"antes de que alguien decida deslizar.")
     fix = ""
     if errors:
         fix = "\nTU INTENTO ANTERIOR FALLÓ ESTAS VALIDACIONES, CORRÍGELAS:\n- " + "\n- ".join(errors)
     return f"""FORMATO: {fmt}
 ESTRUCTURA: {spec.get('instructions', '').strip()}
-IDEA: {json.dumps({k: v for k, v in idea.items() if not k.startswith('_')}, ensure_ascii=False)}
+IDEA: {json.dumps({k: v for k, v in idea.items() if not k.startswith('_') and k != 'decision'}, ensure_ascii=False)}
 PERSONALIDAD: {C.get(cfg, 'channel.persona', '').strip()}
 {mascot_txt}
 
 Escribe el guion de un Short vertical de 35 a 55 segundos.
 - Entre {lo} y {hi} escenas. Total de {C.get(cfg, 'script.min_words')} a {C.get(cfg, 'script.max_words')} palabras
   de narración; máximo {C.get(cfg, 'script.max_words_per_scene')} palabras por escena.
-- La primera frase es el gancho: debe crear curiosidad en menos de 2 segundos.
+- GANCHO (lo más importante: la mayoría desliza en el primer segundo): la escena 1 tiene
+  máximo {hook_words} palabras y su primera frase (máximo 7 palabras) entra directo al conflicto,
+  la pregunta o el giro. Prohibido saludar, presentarte o decir "hoy te voy a", "en este video".
+  Ejemplos del tono: "Este asesino te gana siempre.", "¿Lo salvas o huyes?".{series_txt}
 - Incluye la OPINIÓN propia del narrador de forma explícita en alguna escena.
 - Termina con una frase que conecte con el inicio para que el video se vea en bucle.
 - Español de México natural, sin groserías, apto para todo público adolescente.
@@ -103,6 +127,15 @@ def validate(cfg: dict, s: dict, fmt: str) -> list[str]:
         errs.append("falta una opinión propia concreta (campo opinion)")
     elif not any(tokens_overlap(opinion, sc.get("narration", "")) >= 0.35 for sc in scenes):
         errs.append("la opinión no aparece en la narración")
+    if scenes:
+        first = (scenes[0].get("narration") or "").strip()
+        n1 = word_count(first)
+        mx_hook = int(C.get(cfg, "script.max_hook_words", 12))
+        if n1 > mx_hook:
+            errs.append(f"la escena 1 tiene {n1} palabras (máximo {mx_hook} para el gancho)")
+        low = norm(first)
+        if any(low.startswith(norm(b)) for b in BAD_OPENERS):
+            errs.append("la primera frase saluda o presenta en vez de entrar directo al gancho")
     want = spec.get("overlay", "none")
     if want != "none" and not any((sc.get("overlay") or {}).get("type") == want for sc in scenes):
         errs.append(f"el formato {fmt} requiere overlays de tipo {want}")
@@ -141,6 +174,9 @@ def normalize(cfg: dict, s: dict, fmt: str) -> dict:
     hook = re.sub(r"\s+", " ", s.get("hook_text", "")).strip().upper()
     s["hook_text"] = " ".join(hook.split()[:6])
     s["title"] = s["title"].strip()[:95]
+    s["series"] = s.pop("_series", None) or None
+    ensure_series_title(s)
+    apply_opening(cfg, s, s.pop("_opening", None))
     desc = s.get("description", "").strip()
     if "IA" not in desc:
         desc += "\n\nVideo hecho con ayuda de herramientas de IA."
@@ -167,6 +203,7 @@ def write(cfg: dict, idea: dict, runlog=None, quota=None) -> dict:
     fmt = idea["format"]
     errors: list[str] | None = None
     last_errors: list[str] = []
+    best_soft: dict | None = None
     for attempt in range(int(C.get(cfg, "script.max_retries", 3))):
         data = llm.complete_json(cfg, SYSTEM, _prompt(cfg, idea, errors), "script",
                                  runlog=runlog, quota=quota)
@@ -174,9 +211,83 @@ def write(cfg: dict, idea: dict, runlog=None, quota=None) -> dict:
             errors = ["la respuesta no tiene la forma pedida (falta scenes)"]
             continue
         data["scenes"] = [sc for sc in data["scenes"] if isinstance(sc, dict)]
+        data["_series"] = idea.get("series")
+        data["_opening"] = idea.get("opening")
         errors = validate(cfg, data, fmt)
         if not errors:
             return normalize(cfg, data, fmt)
+        if all(e.startswith(SOFT_PREFIXES) for e in errors):
+            best_soft = data
         last_errors = errors
         LOG.warning("guion inválido (intento %d): %s", attempt + 1, errors)
+    if best_soft is not None:
+        LOG.warning("acepto el guion con detalles menores corregidos: %s", last_errors)
+        if runlog:
+            runlog.warn(f"guion aceptado con ajustes: {last_errors}")
+        return normalize(cfg, repair(cfg, best_soft), fmt)
     raise RuntimeError(f"no se obtuvo un guion válido: {last_errors}")
+
+
+OPENING_ACTION = "running toward the camera escaping from danger, dynamic action pose, motion blur"
+OPENING_REACTION = "close-up of the face with a shocked scared expression, leaning toward the camera"
+
+
+def apply_opening(cfg: dict, s: dict, opening: str | None) -> dict:
+    """Ajusta la escena 1 según el primer cuadro elegido (para medir cuál retiene más)."""
+    if not opening or not s.get("scenes"):
+        return s
+    first = s["scenes"][0]
+    mascot_on = bool(C.get(cfg, "channel.mascot.enabled"))
+    if opening in ("accion", "reaccion") and mascot_on:
+        act = (first.get("character_action") or "none").strip()
+        if opening == "reaccion":
+            first["character_action"] = OPENING_REACTION
+            first["emotion"] = first.get("emotion") if first.get("emotion") in ("shocked", "scared") else "shocked"
+            first["motion"] = "push_in"
+        else:
+            if act == "none" or any(w in act.lower() for w in ("standing", "front view", "posing")):
+                first["character_action"] = OPENING_ACTION
+            first["motion"] = "shake"
+        s.setdefault("character", {})["use_mascot"] = True
+    elif opening == "escena":
+        first["character_action"] = "none"
+        first["motion"] = "push_in"
+    s["opening"] = opening
+    return s
+
+
+def ensure_series_title(s: dict) -> dict:
+    """Si el video es parte de una serie, el título termina en " | Parte N"."""
+    series = s.get("series") or {}
+    part = series.get("part")
+    if part and f"parte {part}" not in (s.get("title") or "").lower():
+        tag = f" | Parte {part}"
+        s["title"] = (s.get("title") or "").strip()[:95 - len(tag)].rstrip(" |-–") + tag
+    return s
+
+
+def repair(cfg: dict, s: dict) -> dict:
+    """Arregla los errores menores: mete la opinión en la narración y recorta el gancho."""
+    scenes = s["scenes"]
+    opinion = (s.get("opinion") or "").strip()
+    if opinion and not any(tokens_overlap(opinion, sc.get("narration", "")) >= 0.35 for sc in scenes):
+        target = scenes[-2] if len(scenes) > 2 else scenes[-1]
+        target["narration"] = (target.get("narration", "").rstrip() + " " + opinion).strip()
+    first = scenes[0]
+    words = (first.get("narration") or "").split()
+    mx = int(C.get(cfg, "script.max_hook_words", 12))
+    if len(words) > mx:
+        # Lo que sobra del gancho pasa a la escena 2 para no perder información.
+        cut = " ".join(words[:mx]).rstrip(",;") + "."
+        rest = " ".join(words[mx:])
+        first["narration"] = cut
+        if len(scenes) > 1:
+            scenes[1]["narration"] = (rest + " " + scenes[1].get("narration", "")).strip()
+    low = norm(first.get("narration", ""))
+    for b in BAD_OPENERS:
+        if low.startswith(norm(b)):
+            parts = re.split(r"(?<=[.!?¡¿])\s+", first["narration"], maxsplit=1)
+            if len(parts) == 2 and parts[1].strip():
+                first["narration"] = parts[1].strip()
+            break
+    return s

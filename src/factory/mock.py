@@ -37,12 +37,11 @@ SCRIPT_TOP = {
                   "visual": "original cute blocky toy character, orange hoodie"},
     "opinion": "Para mí el obby de hielo es el más injusto porque no depende de tu habilidad",
     "scenes": [
-        {"narration": "Hay obbys tan difíciles que casi nadie ha llegado al final. "
-                      "Y el número uno me hizo apagar la compu.",
+        {"narration": "Casi nadie termina estos obbys. El número uno me rompió.",
          "background": "giant floating obstacle course in the sky above clouds, colorful "
                        "platforms, dramatic sunset",
          "character_action": "looking shocked with hands on head", "emotion": "shocked",
-         "emphasis": ["difíciles", "número", "uno"],
+         "emphasis": ["nadie", "número", "uno"],
          "overlay": {"type": "none", "value": ""}, "motion": "push_in"},
         {"narration": "Número tres: la torre de lava. Cada piso sube la lava más rápido "
                       "y un error te regresa al inicio.",

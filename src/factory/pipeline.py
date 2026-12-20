@@ -7,7 +7,7 @@ import json
 import logging
 import os
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -24,6 +24,60 @@ DONE = {"publicado", "programado", "subido_privado", "subido_privado_bloqueado",
 
 def slot_for(cfg: dict, when: datetime | None = None) -> tuple[str, datetime]:
     t = youtube.next_publish_time(cfg, when)
+    return t.strftime("%Y-%m-%d_%H%M"), t
+
+
+def _slot_attempts(run_id: str) -> int:
+    """Intentos fallidos registrados para un horario (0 si nunca se intentó)."""
+    f = C.data_dir() / "runs" / run_id / "run.json"
+    if not f.exists():
+        return 0
+    try:
+        data = json.loads(f.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return 0
+    if data.get("status") != "error":
+        return 0
+    return int(data.get("previous_attempts", 0)) + 1
+
+
+def choose_slot(cfg: dict, now: datetime | None = None) -> tuple[str, datetime] | None:
+    """Elige qué horario producir ahora, tolerando los retrasos del cron de GitHub.
+
+    1. Un horario que ya pasó hace menos de publish.late_grace_hours y quedó pendiente
+       (sin video o con error) se hace ya, aunque salga tarde.
+    2. Si no, el próximo horario si faltan menos de publish.lead_hours.
+    3. Si no, nada (None): la corrida termina sin gastar nada.
+    Así el workflow puede correr cada hora sin duplicar videos ni publicar a deshoras.
+    """
+    tz = ZoneInfo(C.get(cfg, "publish.timezone", "America/Mexico_City"))
+    now = (now or datetime.now(timezone.utc)).astimezone(tz)
+    lead = timedelta(hours=float(C.get(cfg, "publish.lead_hours", 2.5)))
+    grace = timedelta(hours=float(C.get(cfg, "publish.late_grace_hours", 4)))
+    max_attempts = int(C.get(cfg, "publish.max_attempts_per_slot", 3))
+    cands = []
+    for day in (-1, 0, 1):
+        base = now + timedelta(days=day)
+        for s in C.get(cfg, "publish.publish_times_local", ["19:30"]):
+            hh, mm = map(int, str(s).split(":"))
+            cands.append(base.replace(hour=hh, minute=mm, second=0, microsecond=0))
+    cands.sort()
+
+    def pending(t: datetime) -> bool:
+        rid = t.strftime("%Y-%m-%d_%H%M")
+        prev = state.find_run(rid)
+        if prev and prev.get("status") in DONE:
+            return False
+        return _slot_attempts(rid) < max_attempts
+
+    late = [t for t in cands if now - grace <= t <= now and pending(t)]
+    if late:
+        t = late[-1]
+    else:
+        soon = [t for t in cands if now < t <= now + lead and pending(t)]
+        if not soon:
+            return None
+        t = soon[0]
     return t.strftime("%Y-%m-%d_%H%M"), t
 
 
@@ -117,7 +171,16 @@ def run(cfg: dict, slot: str | None = None, dry_run: bool = False, force: bool =
         tz = ZoneInfo(C.get(cfg, "publish.timezone", "America/Mexico_City"))
         run_id, publish_time = slot or "manual-" + datetime.now(tz).strftime("%Y-%m-%d_%H%M%S"), None
     else:
-        run_id, publish_time = (slot, None) if slot else slot_for(cfg)
+        if slot:
+            run_id, publish_time = slot, None
+        elif C.get(cfg, "publish.window_mode", True):
+            chosen = choose_slot(cfg)
+            if chosen is None and not (force or dry_run):
+                LOG.info("ningún horario dentro de la ventana; nada que hacer")
+                return {"status": "skipped", "reason": "fuera de ventana"}
+            run_id, publish_time = chosen or slot_for(cfg)
+        else:
+            run_id, publish_time = slot_for(cfg)
     prev = state.find_run(run_id)
     if prev and prev.get("status") in DONE and not force:
         LOG.info("la corrida %s ya terminó (%s); nada que hacer", run_id, prev["status"])
@@ -156,10 +219,15 @@ def run(cfg: dict, slot: str | None = None, dry_run: bool = False, force: bool =
             with runlog.step("guion"):
                 script = scriptmod.write(cfg, idea, runlog, quota)
                 script = review.review(cfg, script, idea, runlog, quota)
+                scriptmod.ensure_series_title(script)
                 script_file.write_text(json.dumps(script, ensure_ascii=False, indent=2), encoding="utf-8")
         runlog.data["title"] = script["title"]
         state.upsert_run({"run_id": run_id, "title": script["title"], "topic": idea.get("topic", ""),
-                          "format": script["format"], "status": "guion", "created_at": now_iso()})
+                          "format": script["format"], "status": "guion", "created_at": now_iso(),
+                          "series": idea.get("series"), "game": idea.get("game"),
+                          "hook_style": idea.get("hook_style"),
+                          "opening": script.get("opening") or idea.get("opening"),
+                          "decision": idea.get("decision")})
         with runlog.step("voz"):
             vres = voice.synthesize(cfg, script["scenes"], work / "voz", runlog)
         with runlog.step("visuales"):
