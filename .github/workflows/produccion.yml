@@ -1,10 +1,11 @@
 name: Producción de Shorts
-# Hora de México (UTC-6 todo el año). Cada corrida produce el video del SIGUIENTE horario
-# de publish.publish_times_local (por defecto 14:30 y 19:30).
+# Hora de México (UTC-6 todo el año). GitHub suele arrancar los cron con horas de retraso,
+# así que corre cada hora de 12:23 a 23:23 (CDMX) y el código decide si toca producir
+# (publish.window_mode en config.yaml). Las corridas que no tienen nada que hacer
+# terminan en ~1 minuto y no guardan nada.
 on:
   schedule:
-    - cron: "7 18 * * *"    # 12:07 CDMX → video de las 14:30
-    - cron: "37 23 * * *"   # 17:37 CDMX → video de las 19:30
+    - cron: "23 18-23,0-5 * * *"
   workflow_dispatch:
     inputs:
       dry_run:

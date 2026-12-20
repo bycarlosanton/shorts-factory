@@ -45,10 +45,12 @@ def build(cfg: dict, days: int = 7) -> str:
               f"{sum(1 for r in runs if r['status'] == 'skipped')} omitidas)",
               f"- Videos producidos: {len(recent)} · estados: " +
               (", ".join(f"{k}: {v}" for k, v in st.items()) or "ninguno"), ""]
-    if not C.get(cfg, "youtube.audited"):
-        lines += ["> ⚠️ El proyecto de API no está auditado: lo subido por API queda **privado "
-                  "bloqueado**. Publica a mano los videos de la bandeja (abajo) o solicita la "
-                  "auditoría (docs/CONFIGURACION.md).", ""]
+    locked = [h for h in recent if h.get("privacy_now") == "private"
+              or h.get("status") == "subido_privado_bloqueado"]
+    if not C.get(cfg, "youtube.audited") and locked:
+        lines += [f"> ⚠️ {len(locked)} video(s) de esta semana quedaron **privados**: YouTube "
+                  "bloquea lo subido por API en proyectos no auditados. Publícalos a mano desde "
+                  "la bandeja (abajo) o solicita la auditoría (docs/CONFIGURACION.md).", ""]
 
     lines += ["## Pendientes de publicar (bandeja)", ""]
     try:

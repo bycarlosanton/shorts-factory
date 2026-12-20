@@ -61,6 +61,7 @@ def test_dry_run_y_apagado(aislado, monkeypatch):
 
 def test_tope_diario(aislado, monkeypatch):
     monkeypatch.setattr(pipeline, "uploads_today", lambda cfg: 2)
+    monkeypatch.setattr(pipeline, "choose_slot", lambda cfg: pipeline.slot_for(cfg))
     res = pipeline.run(C.load())
     assert res == {"status": "skipped", "run_id": res["run_id"], "reason": "tope diario"}
 
@@ -203,3 +204,30 @@ def test_revisor_nunca_detiene_la_produccion(aislado, monkeypatch):
     assert review.review(cfg, s, {"topic": "t"}) is s
     cfg["review"]["enabled"] = False
     assert review.review(cfg, s, {"topic": "t"}) is s
+
+
+def test_fuera_de_ventana_no_produce(aislado, monkeypatch):
+    monkeypatch.setattr(pipeline, "choose_slot", lambda cfg: None)
+    assert pipeline.run(C.load()) == {"status": "skipped", "reason": "fuera de ventana"}
+
+
+def test_ventana_elige_horario(aislado):
+    from datetime import datetime, timezone
+    cfg = C.load()
+    # 11:00 CDMX: faltan 3.5 h para las 14:30 → todavía no toca.
+    assert pipeline.choose_slot(cfg, datetime(2026, 12, 21, 17, 0, tzinfo=timezone.utc)) is None
+    # 12:30 CDMX: faltan 2 h → toca el de las 14:30.
+    rid, _ = pipeline.choose_slot(cfg, datetime(2026, 12, 21, 18, 30, tzinfo=timezone.utc))
+    assert rid == "2026-12-21_1430"
+    # 17:00 CDMX con el de las 14:30 pendiente → se hace tarde en vez de perderse.
+    rid, _ = pipeline.choose_slot(cfg, datetime(2026, 12, 21, 23, 0, tzinfo=timezone.utc))
+    assert rid == "2026-12-21_1430"
+    # Si ya está publicado, pasa al de las 19:30 (faltan 2.5 h).
+    from factory import state
+    state.upsert_run({"run_id": "2026-12-21_1430", "status": "publicado"})
+    rid, _ = pipeline.choose_slot(cfg, datetime(2026, 12, 21, 23, 0, tzinfo=timezone.utc))
+    assert rid == "2026-12-21_1930"
+    # 23:50 CDMX: el de las 19:30 pasó hace más de 4 h (fuera de gracia) y el siguiente
+    # (14:30 de mañana) está lejos → nada.
+    state.upsert_run({"run_id": "2026-12-21_1930", "status": "error"})
+    assert pipeline.choose_slot(cfg, datetime(2026, 12, 22, 5, 50, tzinfo=timezone.utc)) is None

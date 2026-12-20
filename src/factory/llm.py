@@ -16,10 +16,12 @@ import os
 import re
 from typing import Any
 
+import requests
+
 from . import config as C
 from . import mock
-from .providers import (AuthError, BadOutput, ProviderError, QuotaExceeded, env, raise_for,
-                        run_chain, session)
+from .providers import (AuthError, BadOutput, ProviderError, QuotaExceeded, TransientError, env,
+                        raise_for, run_chain, session)
 
 LOG = logging.getLogger("factory.llm")
 
@@ -29,6 +31,10 @@ OPENAI_COMPAT = {
     "mistral": ("https://api.mistral.ai/v1", "MISTRAL_API_KEY"),
     "openrouter": ("https://openrouter.ai/api/v1", "OPENROUTER_API_KEY"),
 }
+
+# Espera máxima por llamada (llm.timeout_seconds). Antes era fija en 60 s y Gemini saturado
+# hacía perder minutos en cada corrida.
+_TIMEOUT = {"value": 35.0}
 
 # Si GITHUB_MODELS_TOKEN existe (PAT con models:read) se usa en vez del GITHUB_TOKEN.
 GITHUB_TOKEN_VARS = ("GITHUB_MODELS_TOKEN", "GITHUB_TOKEN")
@@ -90,7 +96,8 @@ def _gemini(messages: list[dict], model: str, temperature: float) -> str:
         else:
             body["systemInstruction"] = {"parts": [{"text": system}]}
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-    r = session().post(url, json=body, headers={"x-goog-api-key": key}, timeout=60)
+    r = session().post(url, json=body, headers={"x-goog-api-key": key},
+                         timeout=_TIMEOUT["value"])
     raise_for(r, "gemini")
     try:
         data = r.json()
@@ -117,10 +124,10 @@ def _openai_compat(provider: str, messages: list[dict], model: str, temperature:
     body = {"model": model, "messages": messages, "temperature": temperature,
             "response_format": {"type": "json_object"}}
     s = session()
-    r = s.post(f"{base}/chat/completions", json=body, headers=headers, timeout=60)
+    r = s.post(f"{base}/chat/completions", json=body, headers=headers, timeout=_TIMEOUT["value"])
     if r.status_code == 400 and "response_format" in r.text:
         body = {k: v for k, v in body.items() if k != "response_format"}
-        r = s.post(f"{base}/chat/completions", json=body, headers=headers, timeout=60)
+        r = s.post(f"{base}/chat/completions", json=body, headers=headers, timeout=_TIMEOUT["value"])
     raise_for(r, provider)
     try:
         data = r.json()
@@ -169,6 +176,15 @@ def _call_provider(provider: str, models: list[str], messages: list[dict], tempe
                 else:
                     text = _openai_compat(provider, fix, model, temperature)
                 return {"model": model, "json": extract_json(text)}
+        except (TransientError, requests.Timeout, requests.ConnectionError) as exc:
+            # Gemini saturado (503 / sin respuesta): la capacidad es por modelo, así que se
+            # prueba el siguiente modelo antes de rendirse con el proveedor.
+            if provider == "gemini" and model != models[-1]:
+                LOG.warning("gemini: %s saturado (%s), pruebo el siguiente modelo", model,
+                            str(exc)[:80])
+                last = exc
+                continue
+            raise
         except QuotaExceeded as exc:
             # El cupo suele ser por modelo (p. ej. Gemini): probar el siguiente modelo.
             LOG.warning("%s: cupo agotado en %s, pruebo el siguiente modelo", provider, model)
@@ -198,6 +214,7 @@ def complete_json(cfg: dict, system: str, user: str, purpose: str, runlog=None,
     names = C.get(cfg, "llm.providers", [])
     models = C.get(cfg, "llm.models", {})
     temperature = float(C.get(cfg, "llm.temperature", 0.9))
+    _TIMEOUT["value"] = float(C.get(cfg, "llm.timeout_seconds", 35))
     impls = {n: (lambda n=n: _call_provider(n, models.get(n, []), messages, temperature))
              for n in names}
     name, result = run_chain(f"llm:{purpose}", names, impls, quota=quota, runlog=runlog,

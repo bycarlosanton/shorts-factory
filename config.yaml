@@ -107,6 +107,7 @@ script:
   min_words: 85
   max_words: 150
   max_words_per_scene: 32
+  max_hook_words: 12         # la escena 1 (el gancho) es corta: 61.9 % desliza al inicio
   max_retries: 3
   # Palabras que jamás deben aparecer en narración ni títulos.
   banned_words: ["gratis robux", "robux gratis", "hack", "exploit", "estafa", "free robux"]
@@ -203,10 +204,18 @@ publish:
   timezone: "America/Mexico_City"
   # Horas objetivo de publicación (hora local). Cada corrida produce para el siguiente horario.
   publish_times_local: ["14:30", "19:30"]
+  # Ventana de producción (el workflow corre cada hora y solo produce cuando toca).
+  # Así los retrasos del cron de GitHub ya no hacen perder horarios.
+  window_mode: true
+  lead_hours: 2.5            # produce el próximo horario si faltan menos de estas horas
+  late_grace_hours: 4        # si un horario ya pasó y quedó sin video, se hace aunque salga tarde
+  max_attempts_per_slot: 3   # intentos fallidos máximos por horario (evita alertas en cadena)
   # Programar con publishAt (el video sube privado y YouTube lo publica a la hora).
   schedule_publish_at: false
   # Bandeja de salida (Releases en borrador del repo): siempre | si_no_auditado | nunca
-  outbox: "si_no_auditado"
+  # Los videos sí quedan públicos aunque el proyecto no esté auditado, así que la copia en
+  # Releases ya no hace falta. Si una subida falla, el video igual se guarda en la bandeja.
+  outbox: "nunca"
 
 youtube:
   # Cambia a true cuando Google apruebe la auditoría de tu proyecto de API.
@@ -217,8 +226,10 @@ youtube:
   daily_units_budget: 9000    # resto de llamadas (10,000 por defecto; dejamos margen)
 
 llm:
-  providers: ["gemini", "groq", "mistral", "openrouter", "cloudflare"]
+  # github = GitHub Models con el GITHUB_TOKEN del workflow: respaldo gratis sin clave nueva.
+  providers: ["gemini", "groq", "github", "mistral", "openrouter", "cloudflare"]
   temperature: 0.9
+  timeout_seconds: 35
   models:
     gemini: ["gemini-flash-latest", "gemini-flash-lite-latest", "gemma-4-31b-it"]
     groq: ["openai/gpt-oss-120b", "llama-3.3-70b-versatile"]
@@ -239,9 +250,24 @@ market:
   lookback_days: 7
 
 planner:
-  ideas_per_run: 6
+  ideas_per_run: 8
   similarity_threshold: 0.55
   explore_rate: 0.3
+  # Solo compara contra los últimos N videos (antes era todo el historial y fallaba cada vez más).
+  history_window: 40
+  # No repetir el mismo tema exacto en los últimos N videos (las series sí repiten juego).
+  topic_cooldown: 2
+  # Si ninguna idea pasa, usa la menos parecida mientras no sea casi un duplicado.
+  duplicate_threshold: 0.85
+  # Juegos que más rinden según YouTube Studio (dic 2026): más vistas y suscriptores.
+  priority_games:
+    - name: "Dandy's World"
+      aliases: ["Dandys World", "Dandy World"]
+    - name: "Murder Mystery 2"
+      aliases: ["MM2", "Murder Mystery"]
+  priority_share: 0.6        # 6 de cada 10 videos se enfocan en uno de esos juegos
+  priority_bonus: 0.2        # ventaja al elegir entre ideas cuando mencionan uno de esos juegos
+  series_enabled: true       # "| Parte N" en el título para que la gente vuelva por la siguiente
 
 quotas:
   cloudflare_neurons_per_day: 9500   # de 10,000 gratis (reinicio 00:00 UTC)

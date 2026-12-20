@@ -211,3 +211,61 @@ def test_disyuntor_salta_llm_caido_en_la_misma_corrida(monkeypatch):
     with __import__("pytest").raises(Exception):
         run_chain("imagen:scene", ["a"], {"a": lento})
     assert llamadas["a"] == 6
+
+
+def test_juegos_prioritarios_y_series():
+    from factory import planner
+    cfg = C.load()
+    assert planner.game_of(cfg, "Top 3 bichos de Dandy's World") == "Dandy's World"
+    assert planner.game_of(cfg, "tipos de jugador en mm2") == "Murder Mystery 2"
+    assert planner.game_of(cfg, "Tier list de Brookhaven") is None
+    hist = [{"title": "Top 3 bichos de Dandy's World", "status": "publicado"},
+            {"title": "¿Salvar al random en Dandys World?", "status": "publicado"},
+            {"title": "Otro de Dandy's World", "status": "error"}]
+    assert planner.series_part(cfg, "Dandy's World", hist) == 3
+
+
+def test_planner_no_falla_si_todo_se_parece(monkeypatch):
+    from factory import llm, planner
+    cfg = C.load()
+    hist = [{"title": f"Top 3 obbys imposibles {i}", "topic": "obbys"} for i in range(3)]
+    ideas = {"ideas": [{"topic": "obbys", "title_idea": "Top 3 obbys imposibles 9",
+                        "format": "top"},
+                       {"topic": "obbys", "title_idea": "Los 3 obbys más difíciles de Roblox",
+                        "format": "top"}]}
+    calls = []
+    monkeypatch.setattr(llm, "complete_json", lambda *a, **k: calls.append(1) or ideas)
+    monkeypatch.setitem(cfg["market"], "enabled", False)
+    best = planner.plan(cfg, [], hist, {}, seed=1)
+    assert len(calls) == 2              # pidió una segunda tanda antes de rendirse
+    assert best["title_idea"]           # y aun así eligió una idea
+
+
+def test_planner_marca_serie(monkeypatch):
+    from factory import llm, planner
+    cfg = C.load()
+    hist = [{"title": "Tipos de jugador en Murder Mystery 2", "status": "publicado"}]
+    ideas = {"ideas": [{"topic": "Murder Mystery 2", "title_idea": "El sheriff que nunca dispara",
+                        "format": "top"}]}
+    monkeypatch.setattr(llm, "complete_json", lambda *a, **k: ideas)
+    monkeypatch.setitem(cfg["market"], "enabled", False)
+    best = planner.plan(cfg, [], hist, {}, seed=3)
+    assert best["series"] == {"name": "Murder Mystery 2", "part": 2}
+
+
+def test_guion_gancho_y_reparacion():
+    from factory import script as sm
+    cfg = C.load()
+    s = {"title": "Tier list de MM2", "description": "x", "opinion": "el sheriff es el peor rol del juego",
+         "scenes": [{"narration": "Hola amigos, hoy te voy a contar algo muy loco sobre el juego que "
+                                  "todos aman jugar", "background": "b"},
+                    {"narration": "Segunda escena con texto suficiente para contar.", "background": "b"},
+                    {"narration": "Tercera escena final del video.", "background": "b"}]}
+    errs = sm.validate(cfg, s, "historia")
+    assert any(e.startswith("la escena 1 tiene") for e in errs)
+    assert any(e.startswith("la primera frase") for e in errs)
+    fixed = sm.repair(cfg, s)
+    assert sm.word_count(fixed["scenes"][0]["narration"]) <= 12
+    assert "sheriff" in fixed["scenes"][1]["narration"] or "sheriff" in fixed["scenes"][-1]["narration"]
+    t = sm.ensure_series_title({"title": "Tier list de asesinos", "series": {"name": "MM2", "part": 4}})
+    assert t["title"].endswith("| Parte 4")

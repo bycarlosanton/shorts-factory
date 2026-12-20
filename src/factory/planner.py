@@ -35,6 +35,57 @@ def too_similar(text: str, previous: list[str], threshold: float) -> bool:
     return any(similarity(text, p) >= threshold for p in previous if p)
 
 
+def _clean(s: str) -> str:
+    return " " + " ".join(re.findall(r"[a-z0-9ñ]+", norm(s or "").replace("'", ""))) + " "
+
+
+def priority_games(cfg: dict) -> list[dict]:
+    """Juegos que más rinden en el canal (config planner.priority_games)."""
+    out = []
+    for g in C.get(cfg, "planner.priority_games", []) or []:
+        if isinstance(g, str):
+            g = {"name": g}
+        if isinstance(g, dict) and g.get("name"):
+            aliases = [g["name"]] + list(g.get("aliases", []))
+            out.append({"name": g["name"], "aliases": [a for a in aliases if a]})
+    return out
+
+
+def game_of(cfg: dict, text: str) -> str | None:
+    """Nombre del juego prioritario que menciona el texto, o None."""
+    t = _clean(text)
+    for g in priority_games(cfg):
+        if any(_clean(a) in t for a in g["aliases"]):
+            return g["name"]
+    return None
+
+
+def series_part(cfg: dict, game: str, history: list[dict]) -> int:
+    """Número de la siguiente parte de la serie de un juego (videos previos + 1)."""
+    done = 0
+    for h in history:
+        if h.get("status") not in ("publicado", "programado", "subido_privado", "en_bandeja",
+                                   "esperando_aprobacion"):
+            continue
+        ser = h.get("series") or {}
+        if ser.get("name") == game or game_of(cfg, f"{h.get('title', '')} {h.get('topic', '')}") == game:
+            done += 1
+    return done + 1
+
+
+def focus_game(cfg: dict, history: list[dict], rng: random.Random) -> str | None:
+    """Con probabilidad planner.priority_share elige un juego prioritario (el menos reciente)."""
+    games = priority_games(cfg)
+    if not games or rng.random() >= float(C.get(cfg, "planner.priority_share", 0.6)):
+        return None
+    last_seen = {g["name"]: -1 for g in games}
+    for i, h in enumerate(history):
+        g = (h.get("series") or {}).get("name") or game_of(cfg, f"{h.get('title', '')} {h.get('topic', '')}")
+        if g in last_seen:
+            last_seen[g] = i
+    return min(games, key=lambda g: (last_seen[g["name"]], rng.random()))["name"]
+
+
 def choose_format(cfg: dict, history: list[dict], perf: dict, rng: random.Random) -> str:
     fmts = C.get(cfg, "formats", {})
     enabled = [f for f, spec in fmts.items() if spec.get("enabled", True)]
@@ -61,7 +112,8 @@ SYSTEM = ("Eres estratega de contenido de YouTube Shorts en español de México.
           "SIEMPRE con JSON válido y nada más.")
 
 
-def _prompt(cfg: dict, fmt: str, trends: list[dict], history: list[dict], perf: dict) -> str:
+def _prompt(cfg: dict, fmt: str, trends: list[dict], history: list[dict], perf: dict,
+            focus: str | None = None, rejected: list[str] | None = None) -> str:
     spec = C.get(cfg, f"formats.{fmt}", {})
     recent_titles = [h.get("title", "") for h in history[-25:] if h.get("title")]
     with_metrics = [h for h in history if h.get("metrics", {}).get("score") is not None]
@@ -70,6 +122,18 @@ def _prompt(cfg: dict, fmt: str, trends: list[dict], history: list[dict], perf: 
     trend_lines = "\n".join(f"- [{t['source']}/{t.get('region', '')}] {t['title']}"
                             for t in trends[:30]) or "- (sin datos de tendencias hoy)"
     n = int(C.get(cfg, "planner.ideas_per_run", 6))
+    games = [g["name"] for g in priority_games(cfg)]
+    if focus:
+        focus_txt = (f"\nJUEGO OBLIGATORIO: todas las ideas son sobre {focus} (es lo que más vistas y "
+                     f"suscriptores da al canal). Busca ángulos nuevos dentro de ese juego.\n")
+    elif games:
+        focus_txt = (f"\nJUEGOS QUE MÁS RINDEN EN EL CANAL: {', '.join(games)}. Si encajan con las "
+                     f"tendencias, prefiérelos; si no, usa otro juego popular.\n")
+    else:
+        focus_txt = ""
+    if rejected:
+        focus_txt += ("\nESTAS IDEAS SE DESCARTARON POR PARECERSE A VIDEOS ANTERIORES; propone "
+                      f"otras claramente distintas: {json.dumps(rejected[:12], ensure_ascii=False)}\n")
     return f"""NICHO: {C.get(cfg, 'niche.name')}
 AUDIENCIA: {C.get(cfg, 'niche.audience')}
 PERSONALIDAD DEL CANAL: {C.get(cfg, 'channel.persona', '').strip()}
@@ -79,7 +143,7 @@ TENDENCIAS DE HOY:
 {trend_lines}
 
 TEMAS SEMILLA: {', '.join(C.get(cfg, 'niche.seed_topics', []))}
-
+{focus_txt}
 TÍTULOS YA PUBLICADOS (NO repetir ni hacer variaciones cercanas):
 {json.dumps(recent_titles, ensure_ascii=False)}
 
@@ -95,35 +159,70 @@ Reglas:
 - Nombrar el juego en el título está bien; no prometas contenido oficial.
 Responde con este JSON:
 {{"ideas": [{{"topic": "...", "format": "{fmt}", "title_idea": "...", "angle": "...",
-  "opinion": "...", "hook": "frase de 2 a 5 palabras", "keywords": ["búsqueda 1", "búsqueda 2"]}}]}}"""
+  "opinion": "...", "hook": "frase de 2 a 5 palabras", "keywords": ["búsqueda 1", "búsqueda 2"]}}]}}
+El "hook" es lo primero que se oye: una pregunta o un giro que obligue a quedarse en el primer
+segundo (nada de saludos ni "en este video")."""
 
 
 def plan(cfg: dict, trends: list[dict], history: list[dict], perf: dict, seed: int,
          runlog=None, quota=None) -> dict:
     rng = random.Random(seed)
     fmt = choose_format(cfg, history, perf, rng)
-    LOG.info("formato elegido: %s", fmt)
-    data = llm.complete_json(cfg, SYSTEM, _prompt(cfg, fmt, trends, history, perf), "ideas",
-                             runlog=runlog, quota=quota)
-    ideas = data.get("ideas", data if isinstance(data, list) else [])
-    previous = [h.get("title", "") for h in history] + [h.get("topic", "") for h in history]
+    focus = focus_game(cfg, history, rng)
+    LOG.info("formato elegido: %s · juego foco: %s", fmt, focus or "libre")
+    # Solo se compara contra lo reciente: con todo el historial, tarde o temprano ninguna idea pasa.
+    window = int(C.get(cfg, "planner.history_window", 40))
+    recent = history[-window:] if window > 0 else history
+    previous = [h.get("title", "") for h in recent]
+    cooldown = int(C.get(cfg, "planner.topic_cooldown", 2))
+    recent_topics = [h.get("topic", "") for h in history[-cooldown:]] if cooldown > 0 else []
     thr = float(C.get(cfg, "planner.similarity_threshold", 0.55))
     banned = C.get(cfg, "script.banned_words", [])
     sensitive = C.get(cfg, "script.sensitive_topics", [])
-    kept = []
-    for idea in ideas:
-        if not isinstance(idea, dict) or not idea.get("title_idea"):
-            continue
-        text = f"{idea.get('title_idea', '')} {idea.get('topic', '')}"
-        if find_banned(text, banned) or find_sensitive(text, sensitive):
-            continue
-        if too_similar(idea["title_idea"], previous, thr) or too_similar(
-                idea.get("topic", ""), previous, thr + 0.1):
-            continue
-        if any(too_similar(idea["title_idea"], [k["title_idea"]], thr) for k in kept):
-            continue
-        idea["format"] = fmt
-        kept.append(idea)
+
+    def filtrar(ideas: list) -> tuple[list[dict], list[dict]]:
+        kept, valid = [], []
+        for idea in ideas:
+            if not isinstance(idea, dict) or not idea.get("title_idea"):
+                continue
+            text = f"{idea.get('title_idea', '')} {idea.get('topic', '')}"
+            if find_banned(text, banned) or find_sensitive(text, sensitive):
+                continue
+            idea["format"] = fmt
+            valid.append(idea)
+            if too_similar(idea["title_idea"], previous, thr) or too_similar(
+                    idea.get("topic", ""), recent_topics, thr + 0.25):
+                continue
+            if any(too_similar(idea["title_idea"], [k["title_idea"]], thr) for k in kept):
+                continue
+            kept.append(idea)
+        return kept, valid
+
+    data = llm.complete_json(cfg, SYSTEM, _prompt(cfg, fmt, trends, history, perf, focus), "ideas",
+                             runlog=runlog, quota=quota)
+    ideas = data.get("ideas", data if isinstance(data, list) else [])
+    kept, valid = filtrar(ideas)
+    if not kept:
+        LOG.warning("todas las ideas se parecían a videos previos; pido otra tanda")
+        rejected = [i.get("title_idea", "") for i in valid]
+        try:
+            data = llm.complete_json(cfg, SYSTEM, _prompt(cfg, fmt, trends, history, perf, focus,
+                                                          rejected), "ideas",
+                                     runlog=runlog, quota=quota)
+            more = data.get("ideas", data if isinstance(data, list) else [])
+            kept, more_valid = filtrar(more)
+            valid += more_valid
+        except Exception as exc:  # noqa: BLE001
+            LOG.warning("la segunda tanda de ideas falló: %s", exc)
+    if not kept and valid:
+        # Último recurso: la idea válida menos parecida, si no es casi un duplicado.
+        best = min(valid, key=lambda i: max([similarity(i["title_idea"], p) for p in previous] or [0]))
+        if max([similarity(best["title_idea"], p) for p in previous] or [0]) < float(
+                C.get(cfg, "planner.duplicate_threshold", 0.85)):
+            LOG.warning("uso la idea menos repetida: %s", best["title_idea"])
+            if runlog:
+                runlog.warn("planeación: uso la idea menos parecida a videos previos")
+            kept = [best]
     if not kept:
         raise RuntimeError("todas las ideas eran repetidas o inválidas")
 
@@ -151,8 +250,12 @@ def plan(cfg: dict, trends: list[dict], history: list[dict], perf: dict, seed: i
     opp = [i["_market"]["opportunity"] for i in kept if i.get("_market")]
     lo, hi = (min(opp), max(opp)) if opp else (0, 1)
 
+    bonus = float(C.get(cfg, "planner.priority_bonus", 0.2))
+
     def score(idea: dict) -> float:
         s = 0.45 * idea["_novelty"] + 0.2 * idea["_trend"]
+        if game_of(cfg, f"{idea.get('title_idea', '')} {idea.get('topic', '')}"):
+            s += bonus
         if idea.get("_market"):
             s += 0.35 * ((idea["_market"]["opportunity"] - lo) / ((hi - lo) or 1))
         else:
@@ -163,6 +266,9 @@ def plan(cfg: dict, trends: list[dict], history: list[dict], perf: dict, seed: i
     best = kept[0]
     best["_score"] = round(score(best), 3)
     best["_alternatives"] = [k["title_idea"] for k in kept[1:4]]
+    game = game_of(cfg, f"{best.get('title_idea', '')} {best.get('topic', '')}")
+    if game and C.get(cfg, "planner.series_enabled", True):
+        best["series"] = {"name": game, "part": series_part(cfg, game, history)}
     return best
 
 
