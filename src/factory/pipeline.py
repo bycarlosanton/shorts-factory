@@ -12,7 +12,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from . import config as C
-from . import github, planner, render, review, state, trends, visuals, voice, youtube
+from . import github, planner, render, review, schedule, state, trends, visuals, voice, youtube
 from . import script as scriptmod
 from .log import RunLog, now_iso
 
@@ -22,7 +22,24 @@ DONE = {"publicado", "programado", "programado_bloqueado", "subido_privado",
         "subido_privado_bloqueado", "en_bandeja", "esperando_aprobacion"}
 
 
+def _slot_candidates(cfg: dict, now: datetime) -> list[datetime]:
+    """Horarios de ayer, hoy y mañana (por día de la semana si publish.slots_by_weekday)."""
+    cands = []
+    for day in (-1, 0, 1, 2):
+        base = now + timedelta(days=day)
+        for s in schedule.times_for(cfg, base.date()):
+            hh, mm = map(int, str(s).split(":"))
+            cands.append(base.replace(hour=hh, minute=mm, second=0, microsecond=0))
+    return sorted(cands)
+
+
 def slot_for(cfg: dict, when: datetime | None = None) -> tuple[str, datetime]:
+    """Siguiente horario (al menos 20 minutos en el futuro)."""
+    tz = ZoneInfo(C.get(cfg, "publish.timezone", "America/Mexico_City"))
+    now = (when or datetime.now(timezone.utc)).astimezone(tz)
+    for t in _slot_candidates(cfg, now):
+        if t > now + timedelta(minutes=20):
+            return t.strftime("%Y-%m-%d_%H%M"), t
     t = youtube.next_publish_time(cfg, when)
     return t.strftime("%Y-%m-%d_%H%M"), t
 
@@ -64,13 +81,7 @@ def choose_slot(cfg: dict, now: datetime | None = None) -> tuple[str, datetime] 
     lead = timedelta(hours=float(C.get(cfg, "publish.lead_hours", 2.5)))
     grace = timedelta(hours=float(C.get(cfg, "publish.late_grace_hours", 4)))
     max_attempts = int(C.get(cfg, "publish.max_attempts_per_slot", 3))
-    cands = []
-    for day in (-1, 0, 1):
-        base = now + timedelta(days=day)
-        for s in C.get(cfg, "publish.publish_times_local", ["19:30"]):
-            hh, mm = map(int, str(s).split(":"))
-            cands.append(base.replace(hour=hh, minute=mm, second=0, microsecond=0))
-    cands.sort()
+    cands = _slot_candidates(cfg, now)
 
     def pending(t: datetime) -> bool:
         rid = t.strftime("%Y-%m-%d_%H%M")

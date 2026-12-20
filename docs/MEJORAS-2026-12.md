@@ -74,3 +74,21 @@ corridas programadas de diciembre, hasta 17 h).
   el pipeline lo marca (`programado_bloqueado`), deja de programar y vuelve a publicar al subir.
   Ese video se publica a mano en YouTube Studio.
 - **Run workflow a mano:** si no hay horario en la ventana, hace el siguiente en vez de no hacer nada.
+
+### Horarios por día de la semana
+
+Hora de CDMX (Colombia +1 h, Argentina +3 h). Valores iniciales en `publish.slots_by_weekday`:
+
+| Día | Mediodía | Tarde |
+|---|---|---|
+| Lunes a jueves | 12:00 | 18:00 |
+| Viernes | 13:00 | 19:00 |
+| Sábado y domingo | 11:00 | 17:00 |
+
+`schedule.py` elige cada día la hora de cada turno entre `publish.slot_options`
+(mediodía 11:00 a 14:00, tarde 17:00 a 20:00) según el puntaje de los videos publicados ese día
+de la semana a esa hora, con 15 % de exploración y al menos 4 h entre los dos videos. Mientras un
+día no tenga videos medidos, usa la hora inicial. El plan de cada fecha se guarda en
+`data/schedule_plan.json` y el reporte semanal muestra las mejores horas por día.
+YouTube Analytics no da vistas por hora, así que la gráfica de Studio "Cuándo están tus
+espectadores en YouTube" (pestaña Audiencia) es la mejor guía para cambiar la tabla inicial.

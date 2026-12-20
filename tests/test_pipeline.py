@@ -217,6 +217,7 @@ def test_ventana_elige_horario(aislado):
     from datetime import datetime, timezone
     cfg = C.load()
     cfg["publish"]["publish_times_local"] = ["14:30", "19:30"]
+    cfg["publish"]["slots_by_weekday"] = {}
     cfg["publish"]["lead_hours"] = 2.5
     # 11:00 CDMX: faltan 3.5 h para las 14:30 → todavía no toca.
     assert pipeline.choose_slot(cfg, datetime(2026, 12, 21, 17, 0, tzinfo=timezone.utc)) is None

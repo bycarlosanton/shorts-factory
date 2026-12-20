@@ -97,6 +97,15 @@ def build(cfg: dict, days: int = 7) -> str:
                 lines.append(f"| {label} | {cells} |")
         lines.append("")
 
+    from . import schedule
+    rows = schedule.summary(cfg, hist)
+    if rows:
+        lines += ["## Mejores horas por día (hora de CDMX)", "",
+                  "| Día | Mejores horas probadas (puntaje · videos) |", "|---|---|"]
+        for r in rows:
+            lines.append(f"| {r['day']} | " + ", ".join(f"{hh} ({sc:.2f} · {n})" for hh, sc, n in r["best"]) + " |")
+        lines.append("")
+
     health = defaultdict(lambda: [0, 0])
     for r in runs:
         for stage, items in r.get("providers", {}).items():

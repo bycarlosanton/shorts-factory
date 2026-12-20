@@ -182,6 +182,7 @@ def test_cuota_se_reinicia_por_dia(monkeypatch):
 def test_horario_y_metadatos():
     cfg = C.load()
     cfg["publish"]["publish_times_local"] = ["14:30", "19:30"]
+    cfg["publish"]["slots_by_weekday"] = {}
     now = datetime(2026, 11, 29, 18, 0, tzinfo=timezone.utc)  # 12:00 CDMX
     t = youtube.next_publish_time(cfg, now)
     assert (t.hour, t.minute) == (14, 30)
@@ -316,3 +317,25 @@ def test_primer_cuadro_en_accion():
     assert out["opening"] == "accion"
     assert out["scenes"][0]["character_action"] != "none"
     assert out["character"]["use_mascot"] is True
+
+
+def test_horarios_por_dia_y_aprendizaje():
+    from datetime import date, timedelta
+    from factory import schedule
+    cfg = C.load()
+    cfg["publish"]["slot_explore_rate"] = 0.0
+    # Sin datos: la hora inicial de cada día.
+    assert schedule.times_for(cfg, date(2026, 12, 21)) == ["12:00", "18:00"]   # lunes
+    assert schedule.times_for(cfg, date(2026, 12, 26)) == ["11:00", "17:00"]   # sábado
+    # El plan del día queda fijo aunque cambie el historial.
+    assert schedule.times_for(cfg, date(2026, 12, 21)) == ["12:00", "18:00"]
+    # Con resultados claros, el sábado se mueve a la hora que mejor funcionó.
+    now = datetime.now(timezone.utc)
+    hist = []
+    for i, d in enumerate([date(2026, 11, 28), date(2026, 12, 5), date(2026, 12, 12)]):
+        for hh, sc in (("1100", 0.1), ("1400", 0.9), ("1900", 0.5)):
+            hist.append({"run_id": f"{d.isoformat()}_{hh}", "metrics": {"score": sc},
+                         "uploaded_at": (now - timedelta(days=3 + i)).isoformat()})
+    p = schedule.plan_for(cfg, date(2027, 1, 2), history=hist, save=False)
+    assert p["mediodia"] == "14:00"
+    assert "puntaje" in p["why"]["mediodia"]
