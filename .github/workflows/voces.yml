@@ -1,0 +1,27 @@
+name: Prueba de voces
+# Solo para comparar voces de oído. No usa secretos y no publica nada.
+on:
+  workflow_dispatch:
+  push:
+    branches: [dilema-abierto]
+    paths: [tools/probar_voces.py, .github/workflows/voces.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install edge-tts
+      - run: python tools/probar_voces.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voces
+          path: out/voces/
+          retention-days: 7
