@@ -915,8 +915,8 @@
     "title": "¿Tirar tu objeto o sacrificar al amigo? | Parte 3",
     "topic": "Distracciones contra jefes en Dandy's World",
     "format": "que_harias",
-    "status": "renderizado",
-    "created_at": "2026-12-21T00:07:47+00:00",
+    "status": "publicado",
+    "created_at": "2026-12-21T00:12:16+00:00",
     "series": {
       "name": "Dandy's World",
       "part": 3
@@ -931,6 +931,11 @@
       "opening": "todavía sin datos: toca probarlo"
     },
     "duration": 37.786,
-    "voice": "edge"
+    "voice": "edge",
+    "video_id": "6y9af33wSME",
+    "video_url": "https://youtube.com/shorts/6y9af33wSME",
+    "privacy": "public",
+    "uploaded_at": "2026-12-21T00:13:53+00:00",
+    "publish_at": null
   }
 ]

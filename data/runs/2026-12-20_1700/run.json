@@ -1,128 +1,36 @@
 {
   "run_id": "2026-12-20_1700",
-  "started": "2026-12-21T00:05:48+00:00",
+  "started": "2026-12-21T00:12:16+00:00",
   "status": "ok",
   "steps": [
     {
-      "step": "tendencias",
-      "status": "ok",
-      "seconds": 2.05
-    },
-    {
-      "step": "planeación",
-      "status": "ok",
-      "seconds": 40.72
-    },
-    {
-      "step": "guion",
-      "status": "ok",
-      "seconds": 75.91
-    },
-    {
       "step": "voz",
       "status": "ok",
-      "seconds": 10.45
+      "seconds": 6.04
     },
     {
       "step": "visuales",
       "status": "ok",
-      "seconds": 35.54
+      "seconds": 24.08
     },
     {
       "step": "render",
       "status": "ok",
-      "seconds": 56.53
+      "seconds": 65.84
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 1.49
     }
   ],
   "providers": {
-    "tendencias": [
-      {
-        "provider": "youtube_popular",
-        "ok": true,
-        "detail": "49 elementos",
-        "at": "2026-12-21T00:05:49+00:00"
-      },
-      {
-        "provider": "google_trends_rss",
-        "ok": true,
-        "detail": "20 elementos",
-        "at": "2026-12-21T00:05:49+00:00"
-      },
-      {
-        "provider": "roblox_explore",
-        "ok": true,
-        "detail": "50 elementos",
-        "at": "2026-12-21T00:05:50+00:00"
-      },
-      {
-        "provider": "steam_top",
-        "ok": true,
-        "detail": "20 elementos",
-        "at": "2026-12-21T00:05:50+00:00"
-      }
-    ],
-    "llm:ideas": [
-      {
-        "provider": "gemini",
-        "ok": true,
-        "detail": "",
-        "at": "2026-12-21T00:06:29+00:00"
-      }
-    ],
-    "mercado": [
-      {
-        "provider": "youtube_search",
-        "ok": true,
-        "detail": "Dandy's World Roblox Roblox: 173375 recientes, mediana 1661081",
-        "at": "2026-12-21T00:06:30+00:00"
-      },
-      {
-        "provider": "youtube_search",
-        "ok": true,
-        "detail": "Dandy's World trucos Roblox: 47 recientes, mediana 52723",
-        "at": "2026-12-21T00:06:30+00:00"
-      },
-      {
-        "provider": "youtube_search",
-        "ok": true,
-        "detail": "Dandy's World secretos Roblox: 163 recientes, mediana 21577",
-        "at": "2026-12-21T00:06:31+00:00"
-      }
-    ],
-    "llm:script": [
-      {
-        "provider": "gemini",
-        "ok": true,
-        "detail": "",
-        "at": "2026-12-21T00:06:43+00:00"
-      },
-      {
-        "provider": "gemini",
-        "ok": true,
-        "detail": "",
-        "at": "2026-12-21T00:07:21+00:00"
-      },
-      {
-        "provider": "gemini",
-        "ok": true,
-        "detail": "",
-        "at": "2026-12-21T00:07:43+00:00"
-      }
-    ],
-    "llm:review": [
-      {
-        "provider": "gemini",
-        "ok": true,
-        "detail": "",
-        "at": "2026-12-21T00:07:47+00:00"
-      }
-    ],
     "voz": [
       {
         "provider": "edge",
         "ok": true,
         "detail": "",
-        "at": "2026-12-21T00:07:57+00:00"
+        "at": "2026-12-21T00:12:22+00:00"
       }
     ],
     "imagen:background": [
@@ -130,31 +38,31 @@
         "provider": "cf_flux2",
         "ok": true,
         "detail": "",
-        "at": "2026-12-21T00:08:04+00:00"
+        "at": "2026-12-21T00:12:25+00:00"
       },
       {
         "provider": "cf_flux2",
         "ok": true,
         "detail": "",
-        "at": "2026-12-21T00:08:14+00:00"
+        "at": "2026-12-21T00:12:32+00:00"
       },
       {
         "provider": "cf_flux2",
         "ok": true,
         "detail": "",
-        "at": "2026-12-21T00:08:21+00:00"
+        "at": "2026-12-21T00:12:37+00:00"
       },
       {
         "provider": "cf_flux2",
         "ok": true,
         "detail": "",
-        "at": "2026-12-21T00:08:27+00:00"
+        "at": "2026-12-21T00:12:42+00:00"
       },
       {
         "provider": "cf_flux2",
         "ok": true,
         "detail": "",
-        "at": "2026-12-21T00:08:32+00:00"
+        "at": "2026-12-21T00:12:45+00:00"
       }
     ],
     "imagen:scene": [
@@ -162,14 +70,15 @@
         "provider": "cf_flux2",
         "ok": true,
         "detail": "",
-        "at": "2026-12-21T00:08:11+00:00"
+        "at": "2026-12-21T00:12:28+00:00"
       }
     ]
   },
-  "warnings": [],
+  "warnings": [
+    "reintento: reutilizo el guion guardado de este horario"
+  ],
   "errors": [],
-  "trends_count": 40,
-  "review_changes": [],
+  "previous_attempts": 1,
   "title": "¿Tirar tu objeto o sacrificar al amigo? | Parte 3",
   "duration": 37.786,
   "voice": "edge",
@@ -198,6 +107,8 @@
       "character": "mascota_guardada"
     }
   ],
-  "finished": "2026-12-21T00:09:29+00:00",
-  "dry_run": true
+  "finished": "2026-12-21T00:13:53+00:00",
+  "video_url": "https://youtube.com/shorts/6y9af33wSME",
+  "outbox_url": null,
+  "final_status": "publicado"
 }
