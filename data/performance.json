@@ -1,8 +1,8 @@
 {
   "top": {
     "n": 6,
-    "score": 0.3818,
-    "avg_views": 447.5,
+    "score": 0.3817,
+    "avg_views": 447.7,
     "avg_view_pct": 39.9
   },
   "historia": {
@@ -12,27 +12,27 @@
     "avg_view_pct": 27.5
   },
   "pov": {
-    "n": 2,
-    "score": 0.2955,
-    "avg_views": 523.5,
-    "avg_view_pct": 26.8
+    "n": 3,
+    "score": 0.3042,
+    "avg_views": 632.3,
+    "avg_view_pct": 30.7
   },
   "que_harias": {
-    "n": 4,
-    "score": 0.3968,
-    "avg_views": 704.8,
-    "avg_view_pct": 40.2
+    "n": 5,
+    "score": 0.3982,
+    "avg_views": 751.4,
+    "avg_view_pct": 43.6
   },
   "mito": {
     "n": 2,
-    "score": 0.1266,
-    "avg_views": 18.5,
+    "score": 0.1447,
+    "avg_views": 19.0,
     "avg_view_pct": 22.8
   },
   "tier": {
     "n": 5,
-    "score": 0.3277,
-    "avg_views": 235.8,
-    "avg_view_pct": 42.7
+    "score": 0.3264,
+    "avg_views": 256.8,
+    "avg_view_pct": 42.0
   }
 }
