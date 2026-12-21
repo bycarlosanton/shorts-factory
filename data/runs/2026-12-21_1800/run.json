@@ -1,0 +1,211 @@
+{
+  "run_id": "2026-12-21_1800",
+  "started": "2026-12-21T23:07:52+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 0.87
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 29.49
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 46.95
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 9.83
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 16.51
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 78.11
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 1.94
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "49 elementos",
+        "at": "2026-12-21T23:07:52+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-21T23:07:52+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2026-12-21T23:07:52+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-21T23:07:52+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-21T23:08:21+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Dandys World tienda Roblox: 304 recientes, mediana 75056",
+        "at": "2026-12-21T23:08:21+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Dandys World linterna Roblox: 2 recientes, mediana 0",
+        "at": "2026-12-21T23:08:21+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Twisted Pebbles Roblox: 8236 recientes, mediana 1429",
+        "at": "2026-12-21T23:08:22+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Dandys World Rodger Roblox: 23275 recientes, mediana 119705",
+        "at": "2026-12-21T23:08:22+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-21T23:08:45+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-21T23:09:09+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-21T23:09:19+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-21T23:09:21+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-21T23:09:27+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-21T23:09:29+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-21T23:09:32+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-21T23:09:35+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-21T23:09:24+00:00"
+      }
+    ]
+  },
+  "warnings": [
+    "revisor: 4 corrección(es)"
+  ],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [
+    "escena 1: '¿Comprar a Dandy enfurece monstruos? Muchos le temen.' → '¿Comprarle a Dandy enfurece a los monstruos? Muchos le temen.'",
+    "escena 4: 'Pero esto es falso. Dandy solo quiere tu dinero. Las criaturas patrullan exactamente igual, compres golosinas o te quedes pobre.' → 'Pero esto es falso. Dandy solo quiere tu dinero. Las criaturas patrullan exactamente igual, compres golosinas o ahorres.'",
+    "title: '¿Comprar a Dandy enfurece monstruos? | Parte 4' → '¿Comprarle a Dandy enfurece a los monstruos? | Parte 4'",
+    "hook_text: '¿COMPRAR ENFURECE MONSTRUOS?' → '¿COMPRARLE ENFURECE MONSTRUOS?'"
+  ],
+  "title": "¿Comprarle a Dandy enfurece a los monstruos? | Parte 4",
+  "duration": 39.8,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    }
+  ],
+  "finished": "2026-12-21T23:10:55+00:00",
+  "video_url": "https://youtube.com/shorts/tc-x7D6v_6M",
+  "outbox_url": null,
+  "final_status": "programado"
+}

@@ -1,0 +1,112 @@
+{
+  "title": "¿Comprarle a Dandy enfurece a los monstruos? | Parte 4",
+  "description": "Desmentimos el mito de la tienda de Dandy y sus consecuencias en los siguientes pisos. ¿Tú compras o ahorras? #DandysWorld #Roblox #Gamer\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Dandys World",
+    "Dandys World tienda",
+    "Dandys World Dandy",
+    "Dandys World mitos",
+    "Roblox espanol"
+  ],
+  "hook_text": "¿COMPRARLE ENFURECE MONSTRUOS?",
+  "opinion": "Comprarle a Dandy no cambia nada del peligro; la gente solo busca excusas cuando entra en pánico y no sabe esquivar.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "Small friendly blocky avatar with a bright blue cube body, expressive cartoon eyes, and a confident smile",
+    "visual_prompt": "Small friendly blocky avatar with a bright blue cube body, expressive cartoon eyes, and a confident smile, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¿Comprarle a Dandy enfurece a los monstruos? Muchos le temen.",
+      "background": "Eerie dark cardboard cartoon elevator hallway, dim flickering fluorescent lights, ominous shadows, voxel blocky art style, no characters, no text",
+      "character_action": "none",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "Eerie dark cardboard cartoon elevator hallway, dim flickering fluorescent lights, ominous shadows, voxel blocky art style, no characters, no , empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Medio mundo jura que gastarte las cintas en su tienda vuelve locas a las criaturas del piso que sigue.",
+      "background": "Blocky colorful cartoon shop kiosk with ribbon rolls on shelves, cheerful vintage storefront, blocky style, no characters, no text",
+      "character_action": "Bloky scratching his head looking suspiciously at the shop counter",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "choice",
+        "value": "A: Sí / B: No"
+      },
+      "motion": "pan_left",
+      "background_prompt": "Blocky colorful cartoon shop kiosk with ribbon rolls on shelves, cheerful vintage storefront, blocky style, no characters, no , empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Dicen que entre más gastes con la flor, más rápido te persiguen y menos te dejan respirar en la partida.",
+      "background": "Dark maze corridors made of toy blocks and cartoon posters, creepy long shadows stretching across the floor, no characters, no text",
+      "character_action": "Bloky running in terror looking backward while clutching his ribbons",
+      "emotion": "scared",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "Dark maze corridors made of toy blocks and cartoon posters, creepy long shadows stretching across the floor, no characters, no , empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Pero esto es falso. Dandy solo quiere tu dinero. Las criaturas patrullan exactamente igual, compres golosinas o ahorres.",
+      "background": "Bright elevator doors with soft yellow lights illuminating the hallway, safe zone, blocky aesthetic, no characters, no text",
+      "character_action": "Bloky shaking his head and crossing his arms with a confident grin",
+      "emotion": "cool",
+      "emphasis": [],
+      "overlay": {
+        "type": "verdict",
+        "value": "MITO"
+      },
+      "motion": "pull_out",
+      "background_prompt": "Bright elevator doors with soft yellow lights illuminating the hallway, safe zone, blocky aesthetic, no characters, no , empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Para mí, la gente nomás inventa pretextos porque entra en pánico en los pasillos y no sabe esquivar a nadie.",
+      "background": "Narrow cartoon brick hallway with scattered party streamers and fallen toy obstacles, blocky style, no characters, no text",
+      "character_action": "Bloky laughing and shrugging at the camera",
+      "emotion": "happy",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "Narrow cartoon brick hallway with scattered party streamers and fallen toy obstacles, blocky style, no characters, no , empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Suscríbete para la parte cinco. Y antes de bajar otro piso, piénsalo dos veces:",
+      "background": "Spooky dimly lit elevator entrance waiting to open, cartoon vintage horror vibe, blocky aesthetic, no characters, no text",
+      "character_action": "Bloky pointing forward at the viewer invitingly",
+      "emotion": "cool",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "Spooky dimly lit elevator entrance waiting to open, cartoon vintage horror vibe, blocky aesthetic, no characters, no , empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "Y antes de bajar otro piso, piénsalo dos veces:",
+  "series": {
+    "name": "Dandy's World",
+    "part": 4
+  },
+  "opening": "escena",
+  "format": "mito"
+}

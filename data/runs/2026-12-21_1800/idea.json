@@ -1,0 +1,46 @@
+{
+  "topic": "Efecto de comprarle a Dandy",
+  "game": "Dandy's World",
+  "format": "mito",
+  "title_idea": "¿Comprar a Dandy enfurece monstruos?",
+  "angle": "Desmentir la creencia de que gastar cintas en la tienda altera la agresividad de las criaturas en el piso siguiente.",
+  "opinion": "Comprarle a Dandy no cambia nada del peligro; la gente solo busca excusas cuando entra en pánico y no sabe esquivar.",
+  "hook": "¿Comprar o ahorrar cintas?",
+  "keywords": [
+    "Dandys World tienda",
+    "Dandys World Dandy"
+  ],
+  "_novelty": 0.6,
+  "_trend": 1.0,
+  "_market": {
+    "query": "Dandys World tienda Roblox",
+    "recent_shorts": 304,
+    "median_views": 75056,
+    "top_titles": [
+      "CLEARANCE Dandy’s World #shorts #shortfeed #viral #dandysworld #roblox #sale #bundle #figure #set",
+      "waxwell immediately running I'm crine😭 #dandysworld #update #nobatidao",
+      "if HM-001 EX-01 was activated while twisted Bobett was on the floor #dandysworld #update #nobatidao",
+      "Oppa Gangnam Style! Dandy and his friends r dancing!!! #dandysworld #update #nobatidao",
+      "Bobette use box ability glide into ele in Dandy's world new Christmas update #dandysworld #roblox"
+    ],
+    "opportunity": 1.953
+  },
+  "_score": 1.02,
+  "_alternatives": [
+    "¿Cosmo cura más quieto?",
+    "¿Fallar máquina atrae enemigos?",
+    "¿Shrimpo arruina tu partida?"
+  ],
+  "series": {
+    "name": "Dandy's World",
+    "part": 4
+  },
+  "hook_style": "pregunta",
+  "opening": "escena",
+  "decision": {
+    "format": "mejor resultado reciente (puntaje 0.14 en 2 videos)",
+    "game": "mejor resultado reciente (puntaje 0.52 en 2 videos)",
+    "hook_style": "todavía sin datos: toca probarlo",
+    "opening": "todavía sin datos: toca probarlo"
+  }
+}
