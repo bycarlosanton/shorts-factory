@@ -22,7 +22,8 @@ SYSTEM = ("Eres guionista de YouTube Shorts en español de México con voz propi
 
 # Errores que, si son lo único que queda tras los reintentos, se arreglan solos en vez de tirar
 # toda la corrida (antes un solo "la opinión no aparece" dejaba un horario sin video).
-SOFT_PREFIXES = ("la opinión no aparece", "la escena 1 tiene", "la primera frase")
+SOFT_PREFIXES = ("la opinión no aparece", "la escena 1 tiene", "la primera frase",
+                 "la narración se queda un poco corta")
 BAD_OPENERS = ("hola", "hoy te", "hoy les", "en este video", "en este short", "bienvenid",
                "qué onda", "que onda", "hey", "sabías que hoy")
 
@@ -98,7 +99,12 @@ def validate(cfg: dict, s: dict, fmt: str) -> list[str]:
     if not (lo <= len(scenes) <= hi):
         errs.append(f"debe tener entre {lo} y {hi} escenas (tiene {len(scenes)})")
     total = sum(word_count(sc.get("narration", "")) for sc in scenes)
-    if not (C.get(cfg, "script.min_words", 85) <= total <= C.get(cfg, "script.max_words", 150)):
+    lo_w = int(C.get(cfg, "script.min_words", 85))
+    slack = int(C.get(cfg, "script.short_words_slack", 15))
+    if lo_w - slack <= total < lo_w:
+        # Un Short de 30-35 s también sirve: si es lo único que falla, se acepta.
+        errs.append(f"la narración se queda un poco corta ({total} palabras; ideal {lo_w}+)")
+    elif not (lo_w <= total <= C.get(cfg, "script.max_words", 150)):
         errs.append(f"la narración total debe tener {C.get(cfg, 'script.min_words')}-"
                     f"{C.get(cfg, 'script.max_words')} palabras (tiene {total})")
     mx = C.get(cfg, "script.max_words_per_scene", 32)
