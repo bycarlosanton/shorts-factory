@@ -9,7 +9,7 @@ permissions:
   issues: write
 
 concurrency:
-  group: shorts-factory
+  group: shorts-factory-v2   # nombre nuevo: el grupo anterior quedó atorado el 20 dic 2026
   cancel-in-progress: false
 
 jobs:

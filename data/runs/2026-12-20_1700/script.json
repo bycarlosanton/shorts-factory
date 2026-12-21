@@ -1,0 +1,114 @@
+{
+  "title": "¿Tirar tu objeto o sacrificar al amigo? | Parte 3",
+  "description": "¿A quién salvarías en una persecución de Dandy's World? Cuéntame tu decisión en los comentarios. #DandysWorld #RobloxEspanol #GamerMexicano\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Dandy's World trucos",
+    "Roblox español",
+    "Dandy's World dilemas",
+    "gaming shorts",
+    "Roblox momentos"
+  ],
+  "hook_text": "¿A QUIÉN SACRIFICAS?",
+  "opinion": "Los amigos van y vienen en cada partida, pero los objetos valiosos tardan media hora en aparecer.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A small yellow blocky mascot with big expressive eyes and cute tiny limbs",
+    "visual_prompt": "A small yellow blocky mascot with big expressive eyes and cute tiny limbs, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "El monstruo viene directo a ti. Ya no alcanzas a correr.",
+      "background": "A dimly lit eerie cartoon daycare corridor made of colorful toy blocks with flickering ceiling lights and dark shadows ahead",
+      "character_action": "none",
+      "emotion": "scared",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A dimly lit eerie cartoon daycare corridor made of colorful toy blocks with flickering ceiling lights and dark shadows ahead, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Opción A: tiras tu mejor objeto al piso para despistarlo. Te quedas sin nada, pero salvas el pellejo.",
+      "background": "A colorful playroom corridor with scattered wooden blocks and a glowing vintage radio dropped on the tiled floor",
+      "character_action": "Bloky frantically throws a shiny glowing toolbox backward while sprinting forward",
+      "emotion": "scared",
+      "emphasis": [],
+      "overlay": {
+        "type": "choice",
+        "value": "A: Tirar objeto"
+      },
+      "motion": "pan_right",
+      "background_prompt": "A colorful playroom corridor with scattered wooden blocks and a glowing vintage radio dropped on the tiled floor, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Opción B: empujas a tu amigo hacia el bicho. Tu compa rueda al piso y tú te escapas riendo.",
+      "background": "A long hallway of an underground toy facility with checkerboard floor and dark creeping monster shadows",
+      "character_action": "Bloky mischievously shoves another blue blocky friend toward the shadows to make his escape",
+      "emotion": "cool",
+      "emphasis": [
+        "empujas"
+      ],
+      "overlay": {
+        "type": "choice",
+        "value": "B: Empujar compa"
+      },
+      "motion": "push_in",
+      "background_prompt": "A long hallway of an underground toy facility with checkerboard floor and dark creeping monster shadows, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "La neta, yo vendo a mi compa. Amigos sobran en cada sala, pero los objetos buenos tardan media hora en salir.",
+      "background": "A safe elevator area with metallic doors and soft green lights inside a cartoon block facility",
+      "character_action": "Bloky shrugs casually while hugging his valuable shiny item with a smirk",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "verdict",
+        "value": "OPINIÓN"
+      },
+      "motion": "pull_out",
+      "background_prompt": "A safe elevator area with metallic doors and soft green lights inside a cartoon block facility, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Dime en los comentarios cuál eliges tú, sin pena. ¿Salvas al amigo o tu mochila?",
+      "background": "A bright waiting room made of giant toy blocks with two distinct doors marked with giant question marks",
+      "character_action": "Bloky points his little hand directly at the camera with an inquisitive look",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "choice",
+        "value": "¿A o B?"
+      },
+      "motion": "drift",
+      "background_prompt": "A bright waiting room made of giant toy blocks with two distinct doors marked with giant question marks, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Suscríbete para no perderte la parte cuatro, porque otra vez...",
+      "background": "A dark looming doorway at the end of a toy corridor where dangerous dark ink drips from the ceiling",
+      "character_action": "Bloky turns around quickly looking terrified as giant monster eyes glow behind him",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A dark looming doorway at the end of a toy corridor where dangerous dark ink drips from the ceiling, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "otra vez...",
+  "series": {
+    "name": "Dandy's World",
+    "part": 3
+  },
+  "opening": "escena",
+  "format": "que_harias"
+}
