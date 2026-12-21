@@ -1,0 +1,137 @@
+{
+  "title": "Tier List: Susto o risa en GOOF HORROR",
+  "description": "Clasifico los pasillos y escondites más terroríficos de GOOF HORROR. Descubre cuál te hace reír y cuál te deja temblando. #GOOFHORROR #RobloxMiedo #TierList\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "GOOF HORROR",
+    "Roblox miedo",
+    "terror Roblox",
+    "tier list",
+    "gaming"
+  ],
+  "hook_text": "PUERTA ABIERTO SOLO",
+  "opinion": "Los sustos feos son más patéticos que aterradores.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A small green blocky mascot with big eyes, wearing a gamer cap",
+    "visual_prompt": "A small green blocky mascot with big eyes, wearing a gamer cap, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "Se abre la puerta sola, Bloky corre despavorido.",
+      "background": "A dark blocky corridor with a cracked door",
+      "character_action": "running",
+      "emotion": "scared",
+      "emphasis": [
+        "despavorido"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "A dark blocky corridor with a cracked door, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Pasillo del grito, S: te lanza un susto tan feo que pierdes el control.",
+      "background": "A long block hallway with red flickering lights",
+      "character_action": "dodging a sudden shadow",
+      "emotion": "shocked",
+      "emphasis": [
+        "S"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "S"
+      },
+      "motion": "shake",
+      "background_prompt": "A long block hallway with red flickering lights, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Escondite del susurro, A: el sonido te hace temblar, pero la risa sale antes.",
+      "background": "A cramped block corner with whispering walls",
+      "character_action": "crouching",
+      "emotion": "scared",
+      "emphasis": [
+        "A"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "A"
+      },
+      "motion": "pan_left",
+      "background_prompt": "A cramped block corner with whispering walls, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "En mi opinión, esos sustos feos son más patéticos que terroríficos, puro show.",
+      "background": "A dim block room with broken mannequins",
+      "character_action": "none",
+      "emotion": "thinking",
+      "emphasis": [
+        "patéticos"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "A dim block room with broken mannequins, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Pasillo de la sombra, B: te persigue una figura borrosa, asusta pero sin gracia.",
+      "background": "A narrow block passage with moving dark silhouettes",
+      "character_action": "looking over shoulder",
+      "emotion": "scared",
+      "emphasis": [
+        "B"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "B"
+      },
+      "motion": "pull_out",
+      "background_prompt": "A narrow block passage with moving dark silhouettes, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Escondite del eco, C: el eco repite tu grito, pero suena como karaoke.",
+      "background": "A small block alcove with echoing walls",
+      "character_action": "shouting",
+      "emotion": "happy",
+      "emphasis": [
+        "C"
+      ],
+      "overlay": {
+        "type": "tier",
+        "value": "C"
+      },
+      "motion": "push_in",
+      "background_prompt": "A small block alcove with echoing walls, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    },
+    {
+      "narration": "La puerta se cierra, pero en un segundo vuelve a abrirse.",
+      "background": "The same dark block corridor, door slightly ajar",
+      "character_action": "standing still",
+      "emotion": "cool",
+      "emphasis": [
+        "vuelve"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "The same dark block corridor, door slightly ajar, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 6
+    }
+  ],
+  "loop_line": "La puerta se cierra, pero en un segundo vuelve a abrirse.",
+  "series": null,
+  "opening": "accion",
+  "format": "tier"
+}

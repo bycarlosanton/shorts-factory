@@ -937,5 +937,30 @@
     "privacy": "public",
     "uploaded_at": "2026-12-21T00:13:53+00:00",
     "publish_at": null
+  },
+  {
+    "run_id": "2026-12-21_1100",
+    "title": "Tier List: Susto o risa en GOOF HORROR",
+    "topic": "mapas de GOOF HORROR",
+    "format": "tier",
+    "status": "programado",
+    "created_at": "2026-12-21T15:52:13+00:00",
+    "series": null,
+    "game": "GOOF [HORROR]",
+    "hook_style": "peligro",
+    "opening": "accion",
+    "decision": {
+      "format": "mejor resultado reciente (puntaje 0.33 en 5 videos)",
+      "game": "juego libre según tendencias (exploración)",
+      "hook_style": "todavía sin datos: toca probarlo",
+      "opening": "todavía sin datos: toca probarlo"
+    },
+    "duration": 36.591,
+    "voice": "edge",
+    "video_id": "MNniaLwOa_w",
+    "video_url": "https://youtube.com/shorts/MNniaLwOa_w",
+    "privacy": "private",
+    "uploaded_at": "2026-12-21T15:54:03+00:00",
+    "publish_at": "2026-12-21T11:00:00-06:00"
   }
 ]
