@@ -293,7 +293,8 @@ def run(cfg: dict, slot: str | None = None, dry_run: bool = False, force: bool =
                 script_file.write_text(json.dumps(script, ensure_ascii=False, indent=2), encoding="utf-8")
         runlog.data["title"] = script["title"]
         state.upsert_run({"run_id": run_id, "title": script["title"], "topic": idea.get("topic", ""),
-                          "format": script["format"], "status": "guion", "created_at": now_iso(),
+                          "format": script["format"], "format_version": script.get("format_version", 1),
+                          "status": "guion", "created_at": now_iso(),
                           "series": idea.get("series"), "game": idea.get("game"),
                           "hook_style": idea.get("hook_style"),
                           "opening": script.get("opening") or idea.get("opening"),
