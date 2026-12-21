@@ -1,8 +1,8 @@
 {
   "gemini": {
-    "day": "2026-12-19",
-    "used": 3.0,
-    "calls": 3,
+    "day": "2026-12-20",
+    "used": 4.0,
+    "calls": 4,
     "exhausted": false
   },
   "groq": {
@@ -36,15 +36,15 @@
     "exhausted": false
   },
   "youtube": {
-    "day": "2026-12-19",
-    "used": 6.0,
-    "calls": 6,
+    "day": "2026-12-20",
+    "used": 2.0,
+    "calls": 2,
     "exhausted": false
   },
   "youtube_search": {
-    "day": "2026-12-19",
-    "used": 4.0,
-    "calls": 4,
+    "day": "2026-12-20",
+    "used": 2.0,
+    "calls": 2,
     "exhausted": false
   },
   "mistral": {

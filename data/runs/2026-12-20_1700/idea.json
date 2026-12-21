@@ -1,0 +1,44 @@
+{
+  "topic": "Eventos navideños en Dandy's World",
+  "game": "Dandy's World",
+  "format": "que_harias",
+  "title_idea": "Dandy's World navideño: ¿Regalo trampa o ayuda real?",
+  "angle": "Elegir entre abrir una caja sospechosa en pleno evento de navidad o ignorarla para salvar el pellejo.",
+  "opinion": "Abrir regalos al azar en Dandy's World es de suicidas, mejor correr por los pasillos.",
+  "hook": "Te persigue Dandy enojado.",
+  "keywords": [
+    "Dandy's World Christmas",
+    "Roblox Dandy's World"
+  ],
+  "_novelty": 0.591,
+  "_trend": 1.0,
+  "_market": {
+    "query": "Dandy's World Christmas Roblox",
+    "recent_shorts": 93875,
+    "median_views": 1339858,
+    "top_titles": [
+      "It's Christmas! 🎄 | Dandy's World Music",
+      "lazy post Ft : Bobette Dyle and Twisted Dandy #dandysworld #update #nobatidao",
+      "New Skin Coal use the Power of Friendship in Dandy's world new Christmas update #dandysworld #roblox",
+      "christmas event is so fun❄️⛸️ #dandysworld #dw #bobette #dandy #coal #twisted #shelly #update",
+      "Yatta got bounce off the elevator in Dandy's world new Christmas update #dandysworld #roblox #update"
+    ],
+    "opportunity": 1.232
+  },
+  "_score": 1.016,
+  "_alternatives": [
+    "Dandy's World: ¿Tirar el señuelo o correr tú?"
+  ],
+  "series": {
+    "name": "Dandy's World",
+    "part": 3
+  },
+  "hook_style": "peligro",
+  "opening": "escena",
+  "decision": {
+    "format": "mejor resultado reciente (puntaje 0.40 en 4 videos)",
+    "game": "mejor resultado reciente (puntaje 0.52 en 2 videos)",
+    "hook_style": "todavía sin datos: toca probarlo",
+    "opening": "todavía sin datos: toca probarlo"
+  }
+}
