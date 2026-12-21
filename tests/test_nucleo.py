@@ -1,3 +1,4 @@
+import json
 """Pruebas de lógica pura: configuración, JSON, cadena de respaldo, saneamiento, planeación,
 validación de guion, tiempos de voz, subtítulos, recorte, cuotas y metadatos."""
 import random
@@ -339,3 +340,19 @@ def test_horarios_por_dia_y_aprendizaje():
     p = schedule.plan_for(cfg, date(2027, 1, 2), history=hist, save=False)
     assert p["mediodia"] == "14:00"
     assert "puntaje" in p["why"]["mediodia"]
+
+
+def test_guion_un_poco_corto_se_acepta(monkeypatch):
+    from factory import llm
+    cfg = C.load()
+    corto = mock._script_for("top")
+    total = sum(S.word_count(sc["narration"]) for sc in corto["scenes"])
+    # Quita palabras de la última escena hasta quedar entre 70 y 84.
+    while total >= 80:
+        last = corto["scenes"][-1]
+        last["narration"] = " ".join(last["narration"].split()[:-1])
+        total = sum(S.word_count(sc["narration"]) for sc in corto["scenes"])
+    assert 70 <= total < 85
+    monkeypatch.setattr(llm, "complete_json", lambda *a, **k: json.loads(json.dumps(corto)))
+    out = S.write(cfg, {"format": "top", "title_idea": "x", "topic": "x"})
+    assert out["scenes"]
