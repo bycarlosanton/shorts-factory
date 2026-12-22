@@ -14,3 +14,7 @@ data/*.corrupt.json
 client_secret*.json
 token*.json
 .venv/
+# skills de animación (.claude/): dependencias y renders locales
+.work/
+*.snaps/
+*.sheet.jpg
