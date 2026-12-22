@@ -8,4 +8,7 @@ $env:Path = [Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [Env
 claude plugin marketplace add heygen-com/hyperframes
 claude plugin install hyperframes@hyperframes
 npx -y skills@latest add remotion-dev/skills -g -y
+npx -y skills@latest add greensock/gsap-skills -g -a claude-code -y
+npx -y skills@latest add iart-ai/motion-skills -g -a claude-code -y
+npx -y skills@latest add pbakaus/impeccable --skill impeccable -g -a claude-code -y
 Write-Host "Listo. Reinicia Claude Code."
