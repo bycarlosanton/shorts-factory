@@ -69,6 +69,9 @@ Escribe el guion de un Short vertical de 35 a 55 segundos.
   máximo {hook_words} palabras y su primera frase (máximo 7 palabras) entra directo al conflicto,
   la pregunta o el giro. Prohibido saludar, presentarte o decir "hoy te voy a", "en este video".
   Ejemplos del tono: "Este asesino te gana siempre.", "¿Lo salvas o huyes?".{series_txt}
+- Cuando el formato lo permita, plantea la premisa en segunda persona ("Si tú...", "Trabajas en...").
+- Cada escena cambia algo visible y sube la apuesta; nada de dos escenas iguales seguidas.
+- Personajes y mundos propios: nada de personajes ni marcas de terceros en lo que se ve.
 - Incluye la OPINIÓN propia del narrador de forma explícita en alguna escena.
 - Termina con una frase que conecte con el inicio para que el video se vea en bucle.
 - Español de México natural, sin groserías, apto para todo público adolescente.
