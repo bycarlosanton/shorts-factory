@@ -1,0 +1,46 @@
+{
+  "topic": "secretos y easter eggs de juegos populares",
+  "game": "Dandy's World",
+  "format": "pov",
+  "title_idea": "POV: Intentas descifrar los susurros raros de Dandy's World",
+  "angle": "El jugador que cree que los pasillos navideños guardan secretos ocultos y termina aterrorizado por un muñeco.",
+  "opinion": "Esos eventos de navidad son puro relleno para asustar gente que no aguanta ni un grito.",
+  "hook": "Casi nadie ve este detalle.",
+  "keywords": [
+    "Dandy's World Roblox",
+    "secretos Dandy's World"
+  ],
+  "_novelty": 0.491,
+  "_trend": 1.0,
+  "_market": {
+    "query": "Dandy's World Roblox Roblox",
+    "recent_shorts": 192858,
+    "median_views": 1893734,
+    "top_titles": [
+      "It's Christmas! 🎄 | Official Dandy's World Music Video",
+      "It's Christmas! 🎄 | Dandy's World Music",
+      "Dandy has no food! 😭",
+      "lazy post Ft : Bobette Dyle and Twisted Dandy #dandysworld #update #nobatidao",
+      "Toykit might be a new meta trinket in Dandy's World.. #dandysworld #dandysworldroblox #bobette"
+    ],
+    "opportunity": 1.188
+  },
+  "_score": 0.971,
+  "_alternatives": [
+    "POV: Pruebas la fruta Venom recién salida del horno",
+    "POV: Desafías a un desconocido en 1v1 Minigame Duel",
+    "POV: Sobreviviste al evento de Azure Latch sin morir congelado"
+  ],
+  "series": {
+    "name": "Dandy's World",
+    "part": 5
+  },
+  "hook_style": "secreto",
+  "opening": "accion",
+  "decision": {
+    "format": "exploración (se ha probado poco)",
+    "game": "juego libre según tendencias (exploración)",
+    "hook_style": "todavía sin datos: toca probarlo",
+    "opening": "todavía sin datos: toca probarlo"
+  }
+}

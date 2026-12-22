@@ -1,0 +1,225 @@
+{
+  "run_id": "2026-12-22_1200",
+  "started": "2026-12-22T11:48:07+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 1.45
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 41.43
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 80.11
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 10.81
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 24.11
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 39.58
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 2.66
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "49 elementos",
+        "at": "2026-12-22T11:48:07+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-22T11:48:08+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2026-12-22T11:48:08+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-22T11:48:09+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T11:48:48+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Dandy's World Roblox Roblox: 192858 recientes, mediana 1893734",
+        "at": "2026-12-22T11:48:49+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "GOOF HORROR Roblox Roblox: 112866 recientes, mediana 63015",
+        "at": "2026-12-22T11:48:49+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Blox Fruits Roblox Roblox: 161097 recientes, mediana 841246",
+        "at": "2026-12-22T11:48:50+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "PARKOUR Reborn Roblox Roblox: 6453 recientes, mediana 7345",
+        "at": "2026-12-22T11:48:50+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T11:48:56+00:00"
+      },
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T11:49:34+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T11:50:10+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T11:50:21+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T11:50:25+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T11:50:28+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T11:50:32+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T11:50:34+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T11:50:38+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T11:50:42+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T11:50:45+00:00"
+      }
+    ]
+  },
+  "warnings": [
+    "revisor: 1 corrección(es)"
+  ],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [
+    "escena 4: 'Pero seamos honestos, estos eventos de navidad son puro relleno para asustar gente.' → 'Pero seamos honestos, estos eventos de Navidad son puro relleno para asustar gente.'"
+  ],
+  "title": "POV: Intentas descifrar los susurros raros de Dandy's World | Parte 5",
+  "duration": 32.678,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    }
+  ],
+  "finished": "2026-12-22T11:51:27+00:00",
+  "video_url": "https://youtube.com/shorts/DZl7rrvZDwA",
+  "outbox_url": null,
+  "final_status": "programado"
+}

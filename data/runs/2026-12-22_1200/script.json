@@ -1,0 +1,130 @@
+{
+  "title": "POV: Intentas descifrar los susurros raros de Dandy's World | Parte 5",
+  "description": "Casi nadie nota este detalle de los pasillos navideños en Dandy's World Roblox. ¡Suscríbete para la parte 6! #DandysWorldRoblox #Secretos #Gaming\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Dandy's World Roblox",
+    "secretos Dandy's World",
+    "gaming",
+    "shorts"
+  ],
+  "hook_text": "CASI NADIE VE ESTE DETALLE",
+  "opinion": "Esos eventos de navidad son puro relleno para asustar gente que no aguanta ni un grito.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A playful toy block character with arms and legs, rendered in a simple blocky style.",
+    "visual_prompt": "A playful toy block character with arms and legs, rendered in a simple blocky style., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "Casi nadie ve este detalle en los pasillos navideños.",
+      "background": "Dark snowy hallway with colorful holiday lights and blocky walls",
+      "character_action": "Bloky running away in panic",
+      "emotion": "scared",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "Dark snowy hallway with colorful holiday lights and blocky walls, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Eres el jugador nuevo que cree que los susurros guardan secretos ocultos.",
+      "background": "Spooky room with wrapped gifts and glowing candy canes on shelves",
+      "character_action": "Bloky leaning in to listen closely to a wall",
+      "emotion": "thinking",
+      "emphasis": [
+        "susurros"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "Spooky room with wrapped gifts and glowing candy canes on shelves, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Te la pasas buscando pistas falsas mientras caminas bien confiado por el mapa.",
+      "background": "Labyrinth of frozen corridors with blocky pillars and icicles",
+      "character_action": "Bloky walking proudly while looking around",
+      "emotion": "cool",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "Labyrinth of frozen corridors with blocky pillars and icicles, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Pero seamos honestos, estos eventos de Navidad son puro relleno para asustar gente.",
+      "background": "Holiday themed arena with a giant blocky tree in the center",
+      "character_action": "Bloky shrugging with hands up in disappointment",
+      "emotion": "angry",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "Holiday themed arena with a giant blocky tree in the center, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "De la nada escuchas pasos pesados detrás de ti que no vienen del juego.",
+      "background": "Dark corner with shadows stretching across frozen brick walls",
+      "character_action": "Bloky freezing in place with wide eyes",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "Dark corner with shadows stretching across frozen brick walls, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Terminas aterrorizado por un simple muñeco que te mira fijo desde la esquina...",
+      "background": "Creepy toy shelf with blocky dolls and flickering lights",
+      "character_action": "Bloky shaking in terror and backing away slowly",
+      "emotion": "scared",
+      "emphasis": [
+        "aterrorizado",
+        "muñeco"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "Creepy toy shelf with blocky dolls and flickering lights, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    },
+    {
+      "narration": "Por eso casi nadie ve este detalle que te atrapa al inicio.",
+      "background": "Dark snowy hallway with colorful holiday lights reflecting on ice",
+      "character_action": "Bloky running fast back toward the start",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "Dark snowy hallway with colorful holiday lights reflecting on ice, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 6
+    }
+  ],
+  "loop_line": "Por eso casi nadie ve este detalle que te atrapa al inicio.",
+  "series": {
+    "name": "Dandy's World",
+    "part": 5
+  },
+  "opening": "accion",
+  "format": "pov"
+}
