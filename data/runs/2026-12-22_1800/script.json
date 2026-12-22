@@ -1,0 +1,112 @@
+{
+  "title": "Top 3 duelos donde haces el ridículo en 1v1 Minigame Duel",
+  "description": "Nadie sabe jugar bien estos minijuegos rápidos y aquí está la prueba. ¿Te ha pasado? #1v1MinigameDuel #Roblox #HumorGamer\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "1v1 Minigame Duel Roblox",
+    "minijuegos Roblox",
+    "humor gamer",
+    "retos rapidos"
+  ],
+  "hook_text": "TE QUEDAN TRES SEGUNDOS",
+  "opinion": "Los que se ponen intensos en estos minijuegos rápidos seguro le gritan a la pantalla cuando pierden en el volado.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A classic blocky yellow Roblox avatar with a small blue cap, running fast with wide eyes",
+    "visual_prompt": "A classic blocky yellow blocky toy-like avatar with a small blue cap, running fast with wide eyes, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "Te quedan tres segundos y empieza el duelo.",
+      "background": "A fast-paced neon arcade arena made of colorful blocks with flashing lights",
+      "character_action": "running frantically away from a falling red block",
+      "emotion": "scared",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "A fast-paced neon arcade arena made of colorful blocks with flashing lights, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Número tres, el clásico volado donde tu suerte es peor que tirar una moneda al aire.",
+      "background": "A floating platform high in the sky made of glass blocks with no walls",
+      "character_action": "jumping in panic and missing a platform completely",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "number",
+        "value": "#3"
+      },
+      "motion": "push_in",
+      "background_prompt": "A floating platform high in the sky made of glass blocks with no walls, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Número dos, correr en círculos como gallina sin cabeza mientras esquivas bombas que caen.",
+      "background": "A narrow bridge floating over hot lava made of dark stone blocks",
+      "character_action": "slipping and sliding in circles trying to keep balance",
+      "emotion": "angry",
+      "emphasis": [],
+      "overlay": {
+        "type": "number",
+        "value": "#2"
+      },
+      "motion": "pan_left",
+      "background_prompt": "A narrow bridge floating over hot lava made of dark stone blocks, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Número uno, el duelo de martillos donde todos fallan el golpe y terminan cayendo solos.",
+      "background": "A massive floating arena with giant hammers hanging from chains above",
+      "character_action": "swinging a huge hammer and flying off the edge by accident",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "number",
+        "value": "#1"
+      },
+      "motion": "pan_right",
+      "background_prompt": "A massive floating arena with giant hammers hanging from chains above, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Los que se ponen intensos en estos minijuegos rápidos seguro le gritan a la pantalla cuando pierden en el volado.",
+      "background": "A colorful podium made of shiny blocks surrounded by floating confetti",
+      "character_action": "crossing arms and shaking head in total disbelief",
+      "emotion": "thinking",
+      "emphasis": [
+        "intensos"
+      ],
+      "overlay": {
+        "type": "verdict",
+        "value": "VERDAD"
+      },
+      "motion": "pull_out",
+      "background_prompt": "A colorful podium made of shiny blocks surrounded by floating confetti, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Por eso mejor prepárate porque... Te quedan tres segundos y empieza el duelo.",
+      "background": "A bright starting gate made of glowing pillars with a countdown timer above",
+      "character_action": "getting back into position and stretching arms",
+      "emotion": "cool",
+      "emphasis": [
+        "prepárate"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "A bright starting gate made of glowing pillars with a countdown timer above, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "Te quedan tres segundos y empieza el duelo.",
+  "series": null,
+  "opening": "accion",
+  "format": "top"
+}

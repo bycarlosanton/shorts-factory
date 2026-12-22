@@ -1,0 +1,219 @@
+{
+  "run_id": "2026-12-22_1800",
+  "started": "2026-12-22T19:28:42+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 1.15
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 42.59
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 166.34
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 10.61
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 18.65
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 68.57
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 1.67
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "48 elementos",
+        "at": "2026-12-22T19:28:42+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-22T19:28:42+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2026-12-22T19:28:43+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-22T19:28:43+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T19:29:24+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Blox Fruits Venom Roblox: 60378 recientes, mediana 149003",
+        "at": "2026-12-22T19:29:24+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "GOOF horror Roblox Roblox: 106565 recientes, mediana 56510",
+        "at": "2026-12-22T19:29:25+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "1v1 Minigame Duel Roblox Roblox: 17 recientes, mediana 496",
+        "at": "2026-12-22T19:29:25+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Santa Doesnt Knock Roblox Roblox: 1094 recientes, mediana 14138",
+        "at": "2026-12-22T19:29:26+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T19:30:03+00:00"
+      },
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T19:30:44+00:00"
+      },
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T19:31:24+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T19:32:12+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T19:32:23+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T19:32:25+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T19:32:28+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T19:32:32+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T19:32:34+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T19:32:38+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-22T19:32:41+00:00"
+      }
+    ]
+  },
+  "warnings": [
+    "guion aceptado con ajustes: ['la narración se queda un poco corta (78 palabras; ideal 85+)']"
+  ],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [],
+  "title": "Top 3 duelos donde haces el ridículo en 1v1 Minigame Duel",
+  "duration": 32.7,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    }
+  ],
+  "finished": "2026-12-22T19:33:51+00:00",
+  "video_url": "https://youtube.com/shorts/aia-b1ZuPUQ",
+  "outbox_url": null,
+  "final_status": "programado"
+}
