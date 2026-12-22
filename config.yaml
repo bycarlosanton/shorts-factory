@@ -125,9 +125,16 @@ review:
                 "framerate", "servidor", "código"]
 
 voice:
-  # Orden de respaldo. edge = Microsoft Edge TTS (no oficial, tiempos por palabra exactos),
-  # kokoro = local en CPU (pesos desde GitHub), piper = local en CPU (voces desde Hugging Face).
-  providers: ["edge", "kokoro", "piper"]
+  # Orden de respaldo. gemini = Gemini TTS (API oficial), kokoro = local en CPU (Apache-2.0),
+  # piper = local en CPU. edge y aura siguen disponibles, pero fuera de la cadena:
+  # edge-tts no da derechos de uso comercial y aura gasta las neuronas de las imágenes.
+  providers: ["gemini", "kokoro", "piper"]
+  gemini:
+    model: "gemini-3.8-flash-tts"
+    voice: "Puck"
+    style: "narrador joven mexicano, enérgico y con ritmo rápido"
+  aura:
+    speaker: "javier"
   edge:
     voice: "es-MX-JorgeNeural"     # alternativa: es-MX-DaliaNeural
     rate: "+8%"
@@ -138,9 +145,9 @@ voice:
     lang: "es-419"                 # fonemas de español latinoamericano (seseo)
   piper:
     voice: "es_MX-ald-medium"
-  # Alinear palabras con Whisper local para voces sin tiempos (kokoro/piper).
-  # auto = solo si faster-whisper está instalado.
-  whisper_align: "auto"
+  # Alinear palabras con Whisper local para voces sin tiempos.
+  # on = instala faster-whisper · auto = solo si ya está instalado · off = estimar.
+  whisper_align: "on"
   gap_between_scenes: 0.12
 
 visual:

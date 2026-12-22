@@ -10,7 +10,7 @@ flowchart LR
   T[Tendencias<br/>YouTube · Google Trends · Roblox · Steam] --> P[Planeador<br/>bandido por formato + saturación de mercado]
   H[(Historial y<br/>rendimiento)] --> P
   P --> G[Guion JSON<br/>validado y saneado]
-  G --> V[Voz<br/>edge → Kokoro → Piper]
+  G --> V[Voz<br/>Gemini → Kokoro → Piper]
   G --> I[Visuales por capas<br/>FLUX.2 → Pollinations → FLUX.1 → procedural]
   V --> R[Render<br/>cámara, parallax, subtítulos, música, SFX]
   I --> R
@@ -72,7 +72,7 @@ se sube solo. Cerrar el issue lo descarta.
 |---|---|---|
 | LLM | Gemini → Groq → Mistral → OpenRouter → Cloudflare | GitHub Models se retiró el 30-jul-2026 y ya no se usa (verificado 2026-11-29 en docs.github.com) |
 | Imagen | FLUX.2 klein (Cloudflare) → Pollinations → FLUX.1 schnell → procedural | presupuesto diario de neuronas configurable |
-| Voz | edge-tts → Kokoro (CPU) → Piper (CPU) | la misma voz en todo el video |
+| Voz | Gemini TTS → Kokoro (CPU) → Piper (CPU) | la misma voz en todo el video |
 | Tendencias | YouTube mostPopular, Google Trends RSS, Roblox explore, Steam | cada fuente falla en silencio |
 | Publicación | YouTube API → bandeja (Releases) | nada se pierde |
 

@@ -1,9 +1,11 @@
 """Voz: una pista por escena con duración exacta y tiempos por palabra.
 
-Cadena (config.voice.providers): edge → kokoro → piper. Se usa el MISMO proveedor para
+Cadena (config.voice.providers): gemini → kokoro → piper. Se usa el MISMO proveedor para
 todas las escenas de un video (si uno falla a medias se rehace todo con el siguiente),
 así la voz no cambia a mitad del Short.
 
+- gemini : Gemini TTS (API oficial, cupo gratis bajo).
+- aura   : Deepgram Aura-2 en Cloudflare (opcional, fuera de la cadena por defecto).
 - edge   : Microsoft Edge TTS vía edge-tts (API no oficial; puede dar 403 desde IPs de nube).
            Da tiempos por palabra exactos (WordBoundary).
 - kokoro : Kokoro-82M ONNX en CPU. Pesos desde los releases de GitHub de kokoro-onnx.
@@ -14,6 +16,7 @@ faster-whisper y voice.whisper_align no es "off", se alinean con Whisper.
 from __future__ import annotations
 
 import asyncio
+import base64
 import logging
 import re
 import subprocess
@@ -24,7 +27,7 @@ from pathlib import Path
 import numpy as np
 
 from . import config as C
-from .providers import BadOutput, TransientError, run_chain, session
+from .providers import BadOutput, TransientError, env, raise_for, run_chain, session
 from .safety import norm
 
 LOG = logging.getLogger("factory.voice")
@@ -107,7 +110,8 @@ def align_with_whisper(text: str, wav: Path, model_cache: dict) -> list[dict] | 
     except ImportError:
         return None
     if "m" not in model_cache:
-        model_cache["m"] = WhisperModel("base", device="cpu", compute_type="int8")
+        model_cache["m"] = WhisperModel("base", device="cpu", compute_type="int8",
+                                        download_root=str(C.cache_dir() / "whisper"))
     segments, _ = model_cache["m"].transcribe(str(wav), language="es", word_timestamps=True,
                                               vad_filter=False, beam_size=1)
     heard = [{"w": norm(re.sub(r"[^\w]", "", w.word)), "start": w.start, "end": w.end}
@@ -241,6 +245,64 @@ class KokoroVoice:
         return _local_words(text, out_wav, self.align, self._wm)
 
 
+class GeminiVoice:
+    """Gemini TTS (Interactions API). Cupo gratis bajo: si falla, se rehace con el siguiente."""
+    name = "gemini"
+
+    def __init__(self, cfg: dict):
+        self.key = env("GEMINI_API_KEY")
+        self.cfg = C.get(cfg, "voice.gemini", {})
+        self.align = C.get(cfg, "voice.whisper_align", "auto")
+        self._wm: dict = {}
+
+    def synth(self, text: str, out_wav: Path) -> list[dict]:
+        content = {"type": "text", "text": text}
+        if self.cfg.get("style"):
+            content["annotations"] = [{"type": "speech_metadata", "style": self.cfg["style"]}]
+        body = {"model": self.cfg.get("model", "gemini-3.8-flash-tts"),
+                "input": [{"type": "user_input", "content": [content]}],
+                "response_format": {"type": "audio"},
+                "generation_config": {"speech_config": [{"voice": self.cfg.get("voice", "Puck")}]}}
+        r = session().post("https://generativelanguage.googleapis.com/v1beta/interactions",
+                           json=body, headers={"x-goog-api-key": self.key}, timeout=120)
+        raise_for(r, "gemini-tts")
+        try:
+            data = next(c["data"] for s in r.json()["steps"] for c in s.get("content", [])
+                        if c.get("data"))
+            audio = base64.b64decode(data)
+        except (KeyError, ValueError, StopIteration, TypeError) as exc:
+            raise BadOutput("gemini-tts sin audio en la respuesta") from exc
+        tmp = out_wav.with_suffix(".raw.wav")
+        tmp.write_bytes(audio)
+        to_wav(tmp, out_wav)
+        return _local_words(text, out_wav, self.align, self._wm)
+
+
+class AuraVoice:
+    """Deepgram Aura-2 es en Cloudflare Workers AI. Gasta neuronas (compite con las imágenes)."""
+    name = "aura"
+
+    def __init__(self, cfg: dict):
+        self.acct, self.tok = env("CLOUDFLARE_ACCOUNT_ID"), env("CLOUDFLARE_API_TOKEN")
+        self.cfg = C.get(cfg, "voice.aura", {})
+        self.align = C.get(cfg, "voice.whisper_align", "auto")
+        self._wm: dict = {}
+
+    def synth(self, text: str, out_wav: Path) -> list[dict]:
+        url = (f"https://api.cloudflare.com/client/v4/accounts/{self.acct}"
+               "/ai/run/@cf/deepgram/aura-2-es")
+        body = {"text": text, "speaker": self.cfg.get("speaker", "javier"), "encoding": "mp3"}
+        r = session().post(url, json=body, headers={"Authorization": f"Bearer {self.tok}"},
+                           timeout=120)
+        raise_for(r, "aura")
+        if len(r.content) < 1000 or "json" in r.headers.get("content-type", ""):
+            raise BadOutput("aura no devolvió audio")
+        mp3 = out_wav.with_suffix(".mp3")
+        mp3.write_bytes(r.content)
+        to_wav(mp3, out_wav)
+        return _local_words(text, out_wav, self.align, self._wm)
+
+
 class PiperVoice:
     name = "piper"
 
@@ -290,13 +352,14 @@ def _local_words(text: str, wav: Path, align: str, cache: dict) -> list[dict]:
     return estimate_words(text, read_wav(wav))
 
 
-PROVIDERS = {"edge": EdgeVoice, "kokoro": KokoroVoice, "piper": PiperVoice, "mock": MockVoice}
+PROVIDERS = {"edge": EdgeVoice, "kokoro": KokoroVoice, "piper": PiperVoice,
+             "gemini": GeminiVoice, "aura": AuraVoice, "mock": MockVoice}
 
 
 def synthesize(cfg: dict, scenes: list[dict], workdir: Path, runlog=None) -> dict:
     workdir.mkdir(parents=True, exist_ok=True)
     names = ["mock"] if C.is_mock() and not C.get(cfg, "voice.allow_real_in_mock") else \
-        C.get(cfg, "voice.providers", ["edge", "kokoro"])
+        C.get(cfg, "voice.providers", ["gemini", "kokoro"])
 
     def make(name: str):
         def run():

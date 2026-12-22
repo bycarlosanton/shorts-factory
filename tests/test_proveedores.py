@@ -225,3 +225,33 @@ def test_bandeja_en_github_releases(monkeypatch, tmp_path):
     up = fs.calls[1]
     assert up[1] == "https://uploads.github.com/repos/carlos/shorts/releases/9/assets"
     assert up[2]["params"] == {"name": "short.mp4"} and up[2]["headers"]["Content-Type"] == "video/mp4"
+
+
+def test_voz_gemini_arma_la_peticion_y_lee_el_audio(tmp_path, monkeypatch):
+    import base64
+    import numpy as np
+    from factory import voice
+
+    src = tmp_path / "src.wav"
+    voice.write_wav(src, 0.2 * np.ones(24000, dtype=np.float32), 24000)
+    sent = {}
+
+    class Resp:
+        status_code = 200
+
+        def json(self):
+            data = base64.b64encode(src.read_bytes()).decode()
+            return {"steps": [{"content": [{"type": "audio", "data": data}]}]}
+
+    class Sess:
+        def post(self, url, json=None, **kw):
+            sent.update(url=url, body=json)
+            return Resp()
+
+    monkeypatch.setenv("GEMINI_API_KEY", "x")
+    monkeypatch.setattr(voice, "session", lambda: Sess())
+    cfg = {"voice": {"whisper_align": "off", "gemini": {"voice": "Puck"}}}
+    words = voice.GeminiVoice(cfg).synth("Hola mundo", tmp_path / "out.wav")
+    assert [w["text"] for w in words] == ["Hola", "mundo"]
+    assert sent["url"].endswith("/v1beta/interactions")
+    assert sent["body"]["generation_config"]["speech_config"] == [{"voice": "Puck"}]
