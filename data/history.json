@@ -994,7 +994,7 @@
     "title": "¿Comprarle a Dandy enfurece a los monstruos? | Parte 4",
     "topic": "Efecto de comprarle a Dandy",
     "format": "mito",
-    "status": "programado",
+    "status": "publicado",
     "created_at": "2026-12-21T23:09:09+00:00",
     "series": {
       "name": "Dandy's World",
@@ -1013,7 +1013,7 @@
     "voice": "edge",
     "video_id": "tc-x7D6v_6M",
     "video_url": "https://youtube.com/shorts/tc-x7D6v_6M",
-    "privacy": "private",
+    "privacy": "public",
     "uploaded_at": "2026-12-21T23:10:55+00:00",
     "publish_at": "2026-12-21T18:00:00-06:00"
   }
