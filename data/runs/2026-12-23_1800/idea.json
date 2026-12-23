@@ -1,0 +1,45 @@
+{
+  "topic": "estrategias de escondite en Dandy's World",
+  "game": "Dandy's World",
+  "format": "que_harias",
+  "title_idea": "¿Meterse al casillero o correr al ascensor? | Parte 11",
+  "angle": "Elegir entre la falsa seguridad de un mueble o la huida desesperada",
+  "opinion": "Los casilleros solo sirven para que te encierren con elegancia.",
+  "hook": "Toca correr por tu vida.",
+  "keywords": [
+    "Dandy's World",
+    "Roblox terror",
+    "gameplay gracioso"
+  ],
+  "_novelty": 0.481,
+  "_trend": 1.0,
+  "_market": {
+    "query": "Dandy's World Roblox",
+    "recent_shorts": 677129,
+    "median_views": 1738130,
+    "top_titles": [
+      "Delilah and dessa Dandy's world update #dandysworld #roblox #feedshorts",
+      "It's Christmas! 🎄 | Official Dandy's World Music Video",
+      "Pouring a whole drink into my Dandys World figure 😭 #dandysworld #instalike #roblox",
+      "Delilah and dessa Dandy's world update #dandysworld #roblox #feedshorts",
+      "The Christmas gift that left me speechless in dandys world 😭 #dandysworld #instalike #roblox"
+    ],
+    "opportunity": 1.07
+  },
+  "_score": 0.616,
+  "_alternatives": [
+    "¿Abrir la caja misteriosa o correr de Dandy? | Parte 7"
+  ],
+  "series": {
+    "name": "Dandy's World",
+    "part": 7
+  },
+  "hook_style": "peligro",
+  "opening": "accion",
+  "decision": {
+    "format": "mejor resultado reciente (puntaje 0.44 en 6 videos)",
+    "game": "mejor resultado reciente (puntaje 0.55 en 3 videos)",
+    "hook_style": "mejor resultado reciente (puntaje 0.59 en 1 videos)",
+    "opening": "todavía sin datos: toca probarlo"
+  }
+}

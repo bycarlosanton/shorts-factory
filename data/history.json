@@ -1105,7 +1105,7 @@
     "title": "Tier List: Cosas navideñas inútiles en Dandy's World | Parte 6",
     "topic": "Tier list de objetos navideños",
     "format": "tier",
-    "status": "programado",
+    "status": "publicado",
     "created_at": "2026-12-23T15:55:56+00:00",
     "series": {
       "name": "Dandy's World",
@@ -1124,8 +1124,13 @@
     "voice": "edge",
     "video_id": "40MpG28J86M",
     "video_url": "https://youtube.com/shorts/40MpG28J86M",
-    "privacy": "private",
+    "privacy": "public",
     "uploaded_at": "2026-12-23T15:57:38+00:00",
     "publish_at": "2026-12-23T12:00:00-06:00"
+  },
+  {
+    "run_id": "2026-12-23_1800",
+    "status": "error",
+    "error": "no se obtuvo un guion válido: ['la narración total debe tener 85-150 palabras (tiene 57)']"
   }
 ]
