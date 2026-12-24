@@ -1131,6 +1131,6 @@
   {
     "run_id": "2026-12-23_1800",
     "status": "error",
-    "error": "no se obtuvo un guion válido: ['la narración total debe tener 85-150 palabras (tiene 57)']"
+    "error": "no se obtuvo un guion válido: ['la narración total debe tener 85-150 palabras (tiene 56)']"
   }
 ]

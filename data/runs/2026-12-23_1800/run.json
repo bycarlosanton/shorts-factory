@@ -1,23 +1,23 @@
 {
   "run_id": "2026-12-23_1800",
-  "started": "2026-12-23T21:24:48+00:00",
+  "started": "2026-12-24T02:46:59+00:00",
   "status": "error",
   "steps": [
     {
       "step": "tendencias",
       "status": "ok",
-      "seconds": 1.03
+      "seconds": 1.21
     },
     {
       "step": "planeación",
       "status": "ok",
-      "seconds": 26.42
+      "seconds": 41.52
     },
     {
       "step": "guion",
       "status": "error",
-      "error": "RuntimeError: no se obtuvo un guion válido: ['la narración total debe tener 85-150 palabras (tiene 57)']",
-      "seconds": 83.72
+      "error": "RuntimeError: no se obtuvo un guion válido: ['la narración total debe tener 85-150 palabras (tiene 56)']",
+      "seconds": 13.76
     }
   ],
   "providers": {
@@ -26,25 +26,25 @@
         "provider": "youtube_popular",
         "ok": true,
         "detail": "48 elementos",
-        "at": "2026-12-23T21:24:48+00:00"
+        "at": "2026-12-24T02:47:00+00:00"
       },
       {
         "provider": "google_trends_rss",
         "ok": true,
         "detail": "20 elementos",
-        "at": "2026-12-23T21:24:48+00:00"
+        "at": "2026-12-24T02:47:00+00:00"
       },
       {
         "provider": "roblox_explore",
         "ok": true,
         "detail": "50 elementos",
-        "at": "2026-12-23T21:24:49+00:00"
+        "at": "2026-12-24T02:47:00+00:00"
       },
       {
         "provider": "steam_top",
         "ok": true,
         "detail": "20 elementos",
-        "at": "2026-12-23T21:24:49+00:00"
+        "at": "2026-12-24T02:47:01+00:00"
       }
     ],
     "llm:ideas": [
@@ -52,21 +52,33 @@
         "provider": "gemini",
         "ok": true,
         "detail": "",
-        "at": "2026-12-23T21:25:14+00:00"
+        "at": "2026-12-24T02:47:40+00:00"
       }
     ],
     "mercado": [
       {
         "provider": "youtube_search",
         "ok": true,
-        "detail": "Dandy's World Roblox: 677130 recientes, mediana 1738130",
-        "at": "2026-12-23T21:25:15+00:00"
+        "detail": "Dandy's World Roblox Roblox: 742651 recientes, mediana 2248119",
+        "at": "2026-12-24T02:47:41+00:00"
       },
       {
         "provider": "youtube_search",
         "ok": true,
-        "detail": "Dandy's World Roblox: 677129 recientes, mediana 1738130",
-        "at": "2026-12-23T21:25:15+00:00"
+        "detail": "Dandy's World terror Roblox: 65954 recientes, mediana 38619",
+        "at": "2026-12-24T02:47:41+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Dandy's World escondite Roblox: 717 recientes, mediana 11731",
+        "at": "2026-12-24T02:47:42+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Dandy's World mapas Roblox: 37355 recientes, mediana 865281",
+        "at": "2026-12-24T02:47:42+00:00"
       }
     ],
     "llm:script": [
@@ -74,19 +86,19 @@
         "provider": "gemini",
         "ok": true,
         "detail": "",
-        "at": "2026-12-23T21:25:23+00:00"
+        "at": "2026-12-24T02:47:48+00:00"
       },
       {
         "provider": "gemini",
         "ok": true,
         "detail": "",
-        "at": "2026-12-23T21:26:01+00:00"
+        "at": "2026-12-24T02:47:53+00:00"
       },
       {
         "provider": "gemini",
         "ok": true,
         "detail": "",
-        "at": "2026-12-23T21:26:39+00:00"
+        "at": "2026-12-24T02:47:56+00:00"
       }
     ]
   },
@@ -94,10 +106,11 @@
   "errors": [
     {
       "step": "guion",
-      "error": "RuntimeError: no se obtuvo un guion válido: ['la narración total debe tener 85-150 palabras (tiene 57)']",
-      "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/shorts-factory/shorts-factory/src/factory/log.py\", line 57, in step\n    yield entry\n  File \"/home/runner/work/shorts-factory/shorts-factory/src/factory/pipeline.py\", line 290, in run\n    script = scriptmod.write(cfg, idea, runlog, quota)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/shorts-factory/shorts-factory/src/factory/script.py\", line 234, in write\n    raise RuntimeError(f\"no se obtuvo un guion válido: {last_errors}\")\nRuntimeError: no se obtuvo un guion válido: ['la narración total debe tener 85-150 palabras (tiene 57)']\n"
+      "error": "RuntimeError: no se obtuvo un guion válido: ['la narración total debe tener 85-150 palabras (tiene 56)']",
+      "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/shorts-factory/shorts-factory/src/factory/log.py\", line 57, in step\n    yield entry\n  File \"/home/runner/work/shorts-factory/shorts-factory/src/factory/pipeline.py\", line 290, in run\n    script = scriptmod.write(cfg, idea, runlog, quota)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/shorts-factory/shorts-factory/src/factory/script.py\", line 234, in write\n    raise RuntimeError(f\"no se obtuvo un guion válido: {last_errors}\")\nRuntimeError: no se obtuvo un guion válido: ['la narración total debe tener 85-150 palabras (tiene 56)']\n"
     }
   ],
+  "previous_attempts": 1,
   "trends_count": 40,
-  "finished": "2026-12-23T21:26:39+00:00"
+  "finished": "2026-12-24T02:47:56+00:00"
 }
