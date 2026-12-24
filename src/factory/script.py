@@ -22,8 +22,12 @@ SYSTEM = ("Eres guionista de YouTube Shorts en español de México con voz propi
 
 # Errores que, si son lo único que queda tras los reintentos, se arreglan solos en vez de tirar
 # toda la corrida (antes un solo "la opinión no aparece" dejaba un horario sin video).
-SOFT_PREFIXES = ("la opinión no aparece", "la escena 1 tiene", "la primera frase",
+SOFT_PREFIXES = ("el narrador elige", "la opinión no aparece", "la escena 1 tiene", "la primera frase",
                  "la narración se queda un poco corta")
+# Frases con las que el narrador elige una opción (prohibido en los dilemas v2).
+CHOOSES = re.compile(r"\b(yo (elegir[ií]a|escoger[ií]a|har[ií]a|me quedo|voy con|tomar[ií]a|prefiero|"
+                     r"elijo|escojo)|mi elecci[oó]n|la mejor opci[oó]n es|sin duda (la )?(a|b)\b|"
+                     r"yo (iría|ir[ií]a) por)", re.I)
 BAD_OPENERS = ("hola", "hoy te", "hoy les", "en este video", "en este short", "bienvenid",
                "qué onda", "que onda", "hey", "sabías que hoy")
 
@@ -53,6 +57,12 @@ def _prompt(cfg: dict, idea: dict, errors: list[str] | None) -> str:
     if opening in learn.OPENINGS:
         series_txt += (f"\n- Primer cuadro (escena 1): {learn.OPENINGS[opening]}. Es lo que se ve "
                        f"antes de que alguien decida deslizar.")
+    if spec.get("opinion_mode") == "dilema":
+        opinion_rule = ("- Incluye la OPINIÓN propia del narrador en alguna escena, pero SOBRE LO DIFÍCIL del "
+                        "dilema (por qué es injusto, qué tiene de tramposo cada opción). El narrador NO elige "
+                        "A ni B, no dice qué haría ni cuál es mejor: la decisión es del espectador.")
+    else:
+        opinion_rule = "- Incluye la OPINIÓN propia del narrador de forma explícita en alguna escena."
     fix = ""
     if errors:
         fix = "\nTU INTENTO ANTERIOR FALLÓ ESTAS VALIDACIONES, CORRÍGELAS:\n- " + "\n- ".join(errors)
@@ -69,7 +79,7 @@ Escribe el guion de un Short vertical de 35 a 55 segundos.
   máximo {hook_words} palabras y su primera frase (máximo 7 palabras) entra directo al conflicto,
   la pregunta o el giro. Prohibido saludar, presentarte o decir "hoy te voy a", "en este video".
   Ejemplos del tono: "Este asesino te gana siempre.", "¿Lo salvas o huyes?".{series_txt}
-- Incluye la OPINIÓN propia del narrador de forma explícita en alguna escena.
+{opinion_rule}
 - Termina con una frase que conecte con el inicio para que el video se vea en bucle.
 - Español de México natural, sin groserías, apto para todo público adolescente.
 - No afirmes datos que no sean seguros; si es rumor, dilo como rumor.
@@ -142,6 +152,10 @@ def validate(cfg: dict, s: dict, fmt: str) -> list[str]:
         low = norm(first)
         if any(low.startswith(norm(b)) for b in BAD_OPENERS):
             errs.append("la primera frase saluda o presenta en vez de entrar directo al gancho")
+    if spec.get("opinion_mode") == "dilema":
+        elige = [sc.get("narration", "") for sc in scenes if CHOOSES.search(sc.get("narration", ""))]
+        if elige:
+            errs.append("el narrador elige una opción; en el dilema debe dejar la decisión al espectador")
     want = spec.get("overlay", "none")
     if want != "none" and not any((sc.get("overlay") or {}).get("type") == want for sc in scenes):
         errs.append(f"el formato {fmt} requiere overlays de tipo {want}")
@@ -202,6 +216,10 @@ def normalize(cfg: dict, s: dict, fmt: str) -> dict:
         "no shadow on background", banned_visual, style, suffix)
     s["character"] = ch
     s["format"] = fmt
+    spec = C.get(cfg, f"formats.{fmt}", {})
+    s["format_version"] = spec.get("version", 1)
+    if spec.get("opinion_mode") == "dilema":
+        close_dilemma(s)
     return s
 
 
@@ -281,10 +299,34 @@ def ensure_series_title(s: dict) -> dict:
     return s
 
 
+def close_dilemma(s: dict) -> dict:
+    """Pone las dos opciones juntas (A y B) en la última escena, para votar en comentarios."""
+    opts: dict[str, str] = {}
+    for sc in s["scenes"]:
+        ov = sc.get("overlay") or {}
+        val = str(ov.get("value", "")).strip()
+        if ov.get("type") == "choice" and val[:1].upper() in ("A", "B"):
+            opts.setdefault(val[:1].upper(), val[2:].strip(" :")[:22])
+    if len(opts) == 2:
+        s["scenes"][-1]["overlay"] = {"type": "choice",
+                                      "value": f"A: {opts['A']} | B: {opts['B']}"}
+    return s
+
+
 def repair(cfg: dict, s: dict) -> dict:
     """Arregla los errores menores: mete la opinión en la narración y recorta el gancho."""
     scenes = s["scenes"]
+    # Solo en los dilemas: en los demás formatos elegir ("yo me quedo con…") ES la opinión.
+    dilema = C.get(cfg, f"formats.{s.get('format') or ''}.opinion_mode") == "dilema"
+    if dilema:
+        for sc in scenes:  # quita las frases en las que el narrador elige
+            parts = re.split(r"(?<=[.!?])\s+", sc.get("narration", ""))
+            kept = [x for x in parts if not CHOOSES.search(x)]
+            if kept and len(kept) < len(parts):
+                sc["narration"] = " ".join(kept)
     opinion = (s.get("opinion") or "").strip()
+    if dilema and CHOOSES.search(opinion):
+        opinion = ""  # no volver a meter una elección por la puerta de la opinión
     if opinion and not any(tokens_overlap(opinion, sc.get("narration", "")) >= 0.35 for sc in scenes):
         target = scenes[-2] if len(scenes) > 2 else scenes[-1]
         target["narration"] = (target.get("narration", "").rstrip() + " " + opinion).strip()

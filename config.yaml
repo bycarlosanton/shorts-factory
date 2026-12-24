@@ -83,9 +83,18 @@ formats:
     enabled: true
     scenes: [5, 7]
     overlay: "choice"        # opciones A / B en pantalla
+    version: 2               # v2 (21 dic): el narrador NO elige; se marca en cada video para comparar con v1
+    opinion_mode: "dilema"   # la opinión es sobre lo difícil del dilema, nunca la elección
     instructions: >
-      Dilema de dos opciones (A o B) dentro del juego. Explica cada opción con humor,
-      da tu elección y pide al espectador comentar la suya.
+      Dilema de dos opciones (A o B) dentro del juego, contado en segunda persona ("tú").
+      En la escena 1 pon al espectador en una situación con una REGLA RARA o anomalía que se
+      entienda de un vistazo (un letrero, una pantalla, un número que no cuadra, una norma
+      absurda del mapa) y que cree suspenso suave, nunca terror. Escala la tensión 2 o 3
+      veces (cada escena sube la apuesta) y corta justo en la decisión. El narrador NUNCA
+      elige ni insinúa cuál es mejor: comenta lo difícil que es el dilema y deja la decisión
+      al espectador. Las dos opciones deben ser igual de tentadoras y con consecuencias
+      distintas. La penúltima escena presenta A y B (overlay choice) y la última pide, en
+      pocas palabras, comentar A o B y por qué.
   tier:
     label: "Tier list"
     enabled: true

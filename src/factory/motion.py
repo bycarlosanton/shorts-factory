@@ -76,6 +76,25 @@ def _text_sprite(text: str, font_path: str, size: int, fill: str, stroke: int = 
     return img
 
 
+def _choice_pill(val: str, font_path, k: float) -> Image.Image:
+    letter = val[:1].upper()
+    rest = val[2:].strip(" :") if len(val) > 2 else ""
+    color = "#2E86FF" if letter == "A" else "#FF4D6D"
+    f_txt = _text_sprite(rest.upper()[:22], font_path, int(78 * k), "#FFFFFF", stroke=int(9 * k),
+                         shadow=False) if rest else None
+    circle = int(150 * k)
+    w = circle + (f_txt.width if f_txt else 0) + int(60 * k)
+    img = Image.new("RGBA", (w, circle + 20), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle([0, 10, w - 1, circle + 9], radius=circle // 2, fill=color,
+                        outline="#1A1A1A", width=int(8 * k))
+    lt = _text_sprite(letter, font_path, int(120 * k), "#FFFFFF", stroke=int(9 * k), shadow=False)
+    img.alpha_composite(lt, ((circle - lt.width) // 2 + 10, (circle + 20 - lt.height) // 2))
+    if f_txt:
+        img.alpha_composite(f_txt, (circle, (circle + 20 - f_txt.height) // 2))
+    return img
+
+
 def overlay_sprite(ov: dict, font_path: str, W: int) -> tuple[Image.Image, str] | None:
     """Devuelve (sprite, posición) para el overlay del formato."""
     kind, val = ov.get("type", "none"), (ov.get("value") or "").strip()
@@ -107,21 +126,17 @@ def overlay_sprite(ov: dict, font_path: str, W: int) -> tuple[Image.Image, str] 
         img.alpha_composite(t, (pad, pad))
         return img.rotate(-9, expand=True, resample=Image.BICUBIC), "center_high"
     if kind == "choice" and val:
-        letter = val[:1].upper()
-        rest = val[2:].strip(" :") if len(val) > 2 else ""
-        color = "#2E86FF" if letter == "A" else "#FF4D6D"
-        f_txt = _text_sprite(rest.upper()[:22], font_path, int(78 * k), "#FFFFFF", stroke=int(9 * k),
-                             shadow=False) if rest else None
-        circle = int(150 * k)
-        w = circle + (f_txt.width if f_txt else 0) + int(60 * k)
-        img = Image.new("RGBA", (w, circle + 20), (0, 0, 0, 0))
-        d = ImageDraw.Draw(img)
-        d.rounded_rectangle([0, 10, w - 1, circle + 9], radius=circle // 2, fill=color,
-                            outline="#1A1A1A", width=int(8 * k))
-        lt = _text_sprite(letter, font_path, int(120 * k), "#FFFFFF", stroke=int(9 * k), shadow=False)
-        img.alpha_composite(lt, ((circle - lt.width) // 2 + 10, (circle + 20 - lt.height) // 2))
-        if f_txt:
-            img.alpha_composite(f_txt, (circle, (circle + 20 - f_txt.height) // 2))
+        parts = [x.strip() for x in val.split("|") if x.strip()][:2]
+        pills = [_choice_pill(x, font_path, k) for x in parts]
+        if len(pills) == 1:
+            return pills[0], "top_center"
+        gap = int(18 * k)
+        img = Image.new("RGBA", (max(p.width for p in pills), sum(p.height for p in pills) + gap),
+                        (0, 0, 0, 0))
+        y = 0
+        for p in pills:
+            img.alpha_composite(p, ((img.width - p.width) // 2, y))
+            y += p.height + gap
         return img, "top_center"
     return None
 

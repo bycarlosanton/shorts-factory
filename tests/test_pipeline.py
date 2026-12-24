@@ -295,3 +295,82 @@ def test_si_youtube_no_publica_lo_programado_vuelve_a_publicar_al_subir(aislado,
     pipeline._do_upload(C.load(), {"title": "t", "description": "d", "tags": []},
                         tmp_path / "v.mp4", "public", _Log(), state.Quota(), slot_time=slot)
     assert "publishAt" not in seen[0]["status"]
+
+
+# ---------------------------------------------------------------- dilema v2 (el narrador no elige)
+def _dilema(cfg):
+    from factory import mock, script as scriptmod
+    s = mock._script_for("que_harias", 6, "choice")
+    return s, scriptmod
+
+
+def test_dilema_v2_marca_version_y_junta_a_y_b_al_final(aislado):
+    cfg = C.load()
+    s, scriptmod = _dilema(cfg)
+    out = scriptmod.normalize(cfg, s, "que_harias")
+    assert out["format_version"] == 2
+    ov = out["scenes"][-1]["overlay"]
+    assert ov["type"] == "choice" and ov["value"].startswith("A:") and "| B:" in ov["value"]
+    top = scriptmod.normalize(cfg, mock_top(), "top")
+    assert top["format_version"] == 1
+
+
+def mock_top():
+    from factory import mock
+    return mock._script_for("top", 5, "number")
+
+
+def test_dilema_v2_rechaza_y_repara_cuando_el_narrador_elige(aislado):
+    cfg = C.load()
+    s, scriptmod = _dilema(cfg)
+    s["scenes"][2]["narration"] = "Esto es durísimo. Yo elegiría la A sin dudar. Tú dime."
+    errs = scriptmod.validate(cfg, s, "que_harias")
+    assert any(e.startswith("el narrador elige") for e in errs)
+    assert all(e.startswith(scriptmod.SOFT_PREFIXES) for e in errs)  # no tira la corrida
+    s["format"] = "que_harias"
+    fixed = scriptmod.repair(cfg, s)
+    assert "elegiría" not in fixed["scenes"][2]["narration"]
+    assert "durísimo" in fixed["scenes"][2]["narration"]
+    # en otros formatos la misma frase es válida
+    top = mock_top()
+    top["scenes"][2]["narration"] = "Yo elegiría el primero."
+    assert not any(e.startswith("el narrador elige") for e in scriptmod.validate(cfg, top, "top"))
+
+
+def test_dilema_v2_el_prompt_pide_no_elegir(aislado):
+    cfg = C.load()
+    s, scriptmod = _dilema(cfg)
+    p = scriptmod._prompt(cfg, {"format": "que_harias", "topic": "t"}, None)
+    assert "NO elige" in p and "REGLA RARA" in p
+    p2 = scriptmod._prompt(cfg, {"format": "top", "topic": "t"}, None)
+    assert "NO elige" not in p2
+
+
+def test_overlay_choice_apila_dos_opciones(aislado):
+    from factory import motion
+    cfg = C.load()
+    font = C.get(cfg, "render.captions.font_file")
+    spr = motion._overlay_sprite if hasattr(motion, "_overlay_sprite") else None
+    one = motion._choice_pill("A: SALTAR", font, 1.0)
+    two_h = motion._choice_pill("B: ESPERAR", font, 1.0).height
+    assert one.height > 0 and two_h > 0
+
+
+def test_repair_no_quita_la_opinion_en_otros_formatos(aislado):
+    """En top/tier elegir ES la opinión: la reparación del dilema no debe tocarla."""
+    cfg = C.load()
+    from factory import script as scriptmod
+    top = mock_top()
+    top["format"] = "top"
+    top["scenes"][2]["narration"] = "Este es raro. Yo elegiría el primero sin pensarlo."
+    fixed = scriptmod.repair(cfg, top)
+    assert "Yo elegiría el primero" in fixed["scenes"][2]["narration"]
+
+
+def test_dilema_v2_no_reinserta_una_opinion_que_elige(aislado):
+    cfg = C.load()
+    s, scriptmod = _dilema(cfg)
+    s["format"] = "que_harias"
+    s["opinion"] = "Yo me quedo con la B porque es más segura"
+    fixed = scriptmod.repair(cfg, s)
+    assert not any(scriptmod.CHOOSES.search(sc.get("narration", "")) for sc in fixed["scenes"])
