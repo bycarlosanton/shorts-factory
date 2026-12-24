@@ -393,3 +393,32 @@ def test_llm_filtra_modelos_a_evitar():
     # Si se evitaría todo, no se evita nada.
     n, m = llm._filter_models(names, models, {"gemini/flash", "gemini/flash-lite", "groq/llama"})
     assert n == names and m == models
+
+
+def test_guion_sale_aunque_gemini_este_saturado(monkeypatch):
+    """Caso real del 23 dic: flash saturado y flash-lite da guiones cortos. Debe acabar en otro."""
+    from factory import llm, providers
+    cfg = C.load()
+    monkeypatch.setattr(C, "is_mock", lambda: False)
+    monkeypatch.setattr(providers.time, "sleep", lambda s: None)
+    providers._DOWN.clear()
+    bueno = mock._script_for("top")
+    corto = json.loads(json.dumps(bueno))
+    for sc in corto["scenes"]:
+        sc["narration"] = " ".join(sc["narration"].split()[:6])
+    llamados = []
+
+    def proveedor(provider, models, messages, temperature):
+        llamados.append((provider, tuple(models)))
+        if provider == "gemini":
+            for m in models:
+                if m == "gemini-flash-latest":
+                    continue  # saturado
+                return {"model": m, "json": json.loads(json.dumps(corto))}
+            raise TransientError("gemini 503")
+        return {"model": models[0], "json": json.loads(json.dumps(bueno))}
+
+    monkeypatch.setattr(llm, "_call_provider", proveedor)
+    out = S.write(cfg, {"format": "top", "title_idea": "x", "topic": "x"})
+    assert out["scenes"]
+    assert llm.LAST["used"].split("/")[0] != "gemini"
