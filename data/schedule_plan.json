@@ -54,5 +54,13 @@
     },
     "mediodia": "13:00",
     "tarde": "19:00"
+  },
+  "2026-12-26": {
+    "why": {
+      "mediodia": "hora inicial del día (todavía sin datos)",
+      "tarde": "hora inicial del día (todavía sin datos)"
+    },
+    "mediodia": "11:00",
+    "tarde": "17:00"
   }
 }

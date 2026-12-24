@@ -1,0 +1,44 @@
+{
+  "topic": "actualizaciones y eventos recientes",
+  "game": "Dandy's World",
+  "format": "pov",
+  "title_idea": "POV: Eres el despistado que entra al mapa navideño de Dandy's World sin abrigo",
+  "angle": "Llegar a la zona invernal del juego creyendo que los enemigos tienen espíritu navideño.",
+  "opinion": "Meterse a eventos temáticos solo para terminar corriendo por tu vida como si te debieran dinero.",
+  "hook": "¿Entras a la zona helada?",
+  "keywords": [
+    "evento navidad dandys world",
+    "roblox 2024"
+  ],
+  "_novelty": 0.483,
+  "_trend": 1.0,
+  "_market": {
+    "query": "evento navidad dandys world Roblox",
+    "recent_shorts": 29842,
+    "median_views": 726169,
+    "top_titles": [
+      "It's Christmas! 🎄 | Official Dandy's World Music Video",
+      "It's Christmas! 🎄 | Dandy's World Music",
+      "Deluxe Rudie Plush out now! 🎄| Dandy's World",
+      "Cosmo don’t be greedy you already got one #dandysworld #update #nobatidao",
+      "waxwell immediately running I'm crine😭 #dandysworld #update #nobatidao"
+    ],
+    "opportunity": 1.31
+  },
+  "_score": 0.967,
+  "_alternatives": [
+    "POV: Eres el valiente que abre la puerta prohibida en Dandy's World"
+  ],
+  "series": {
+    "name": "Dandy's World",
+    "part": 7
+  },
+  "hook_style": "pregunta",
+  "opening": "escena",
+  "decision": {
+    "format": "mejor resultado reciente (puntaje 0.30 en 3 videos)",
+    "game": "mejor resultado reciente (puntaje 0.55 en 3 videos)",
+    "hook_style": "todavía sin datos: toca probarlo",
+    "opening": "mejor resultado reciente (puntaje 0.59 en 1 videos)"
+  }
+}
