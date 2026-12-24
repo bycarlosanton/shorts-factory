@@ -354,3 +354,23 @@ def test_overlay_choice_apila_dos_opciones(aislado):
     one = motion._choice_pill("A: SALTAR", font, 1.0)
     two_h = motion._choice_pill("B: ESPERAR", font, 1.0).height
     assert one.height > 0 and two_h > 0
+
+
+def test_repair_no_quita_la_opinion_en_otros_formatos(aislado):
+    """En top/tier elegir ES la opinión: la reparación del dilema no debe tocarla."""
+    cfg = C.load()
+    from factory import script as scriptmod
+    top = mock_top()
+    top["format"] = "top"
+    top["scenes"][2]["narration"] = "Este es raro. Yo elegiría el primero sin pensarlo."
+    fixed = scriptmod.repair(cfg, top)
+    assert "Yo elegiría el primero" in fixed["scenes"][2]["narration"]
+
+
+def test_dilema_v2_no_reinserta_una_opinion_que_elige(aislado):
+    cfg = C.load()
+    s, scriptmod = _dilema(cfg)
+    s["format"] = "que_harias"
+    s["opinion"] = "Yo me quedo con la B porque es más segura"
+    fixed = scriptmod.repair(cfg, s)
+    assert not any(scriptmod.CHOOSES.search(sc.get("narration", "")) for sc in fixed["scenes"])

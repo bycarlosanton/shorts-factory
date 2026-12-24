@@ -316,14 +316,17 @@ def close_dilemma(s: dict) -> dict:
 def repair(cfg: dict, s: dict) -> dict:
     """Arregla los errores menores: mete la opinión en la narración y recorta el gancho."""
     scenes = s["scenes"]
-    if C.get(cfg, f"formats.{s.get('format') or ''}.opinion_mode") == "dilema" or any(
-            CHOOSES.search(sc.get("narration", "")) for sc in scenes):
+    # Solo en los dilemas: en los demás formatos elegir ("yo me quedo con…") ES la opinión.
+    dilema = C.get(cfg, f"formats.{s.get('format') or ''}.opinion_mode") == "dilema"
+    if dilema:
         for sc in scenes:  # quita las frases en las que el narrador elige
             parts = re.split(r"(?<=[.!?])\s+", sc.get("narration", ""))
             kept = [x for x in parts if not CHOOSES.search(x)]
             if kept and len(kept) < len(parts):
                 sc["narration"] = " ".join(kept)
     opinion = (s.get("opinion") or "").strip()
+    if dilema and CHOOSES.search(opinion):
+        opinion = ""  # no volver a meter una elección por la puerta de la opinión
     if opinion and not any(tokens_overlap(opinion, sc.get("narration", "")) >= 0.35 for sc in scenes):
         target = scenes[-2] if len(scenes) > 2 else scenes[-1]
         target["narration"] = (target.get("narration", "").rstrip() + " " + opinion).strip()
