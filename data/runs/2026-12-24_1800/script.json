@@ -1,0 +1,106 @@
+{
+  "title": "¿Esconderse o correr en GOOF [HORROR]? | Parte 2",
+  "description": "El dilema definitivo entre el casillero y la huida desesperada. ¿Qué eliges? #GOOFHORROR #Terror\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "GOOF HORROR miedo",
+    "Roblox terror multijugador"
+  ],
+  "hook_text": "EL ERROR MORTAL",
+  "opinion": "Meterse al casillero es de cobardes con paciencia; yo prefiero correr y ver a quién atrapan primero.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A square block character with big expressive eyes and arms, made of colorful toy bricks.",
+    "visual_prompt": "A square block character with big expressive eyes and arms, made of colorful toy bricks., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "Casi nadie sobrevive a esto en GOOF [HORROR].",
+      "background": "Dark blocky hallway with dim emergency lights and shadows, no characters",
+      "character_action": "close-up of the face with a shocked scared expression, leaning toward the camera",
+      "emotion": "shocked",
+      "emphasis": [
+        "sobrevive"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "Dark blocky hallway with dim emergency lights and shadows, no characters, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Con el monstruo cerca, ¿qué haces? ¿Opción A: te encierras en el casillero a rezar?",
+      "background": "Narrow corridor with metal lockers on both sides, eerie atmosphere",
+      "character_action": "Bloky hiding behind a corner peeking",
+      "emotion": "scared",
+      "emphasis": [
+        "casillero",
+        "rezar"
+      ],
+      "overlay": {
+        "type": "choice",
+        "value": "A: Casillero"
+      },
+      "motion": "pan_left",
+      "background_prompt": "Narrow corridor with metal lockers on both sides, eerie atmosphere, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "¿O prefieres la opción B: corres como alma que lleva el viento por el pasillo?",
+      "background": "Long spooky hallway with colorful block walls and flickering lights",
+      "character_action": "Bloky running fast with arms waving",
+      "emotion": "scared",
+      "emphasis": [
+        "corres"
+      ],
+      "overlay": {
+        "type": "choice",
+        "value": "B: Huir corriendo"
+      },
+      "motion": "shake",
+      "background_prompt": "Long spooky hallway with colorful block walls and flickering lights, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "El casillero es para cobardes con paciencia. Yo mejor corro y cruzo los dedos para no ser el más lento. Meterse al casillero es de cobardes con paciencia; yo prefiero correr y ver a quién atrapan primero.",
+      "background": "Abandoned spooky room with dusty block furniture and cobwebs",
+      "character_action": "Bloky shrugging and pointing forward",
+      "emotion": "cool",
+      "emphasis": [
+        "cobardes"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "Abandoned spooky room with dusty block furniture and cobwebs, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Comenta tu táctica y suscríbete para la parte tres antes de que el monstruo te atrape. Casi nadie sobrevive a esto en GOOF [HORROR].",
+      "background": "End of a dark hallway with a mysterious glowing red door at the end",
+      "character_action": "Bloky waving goodbye nervously",
+      "emotion": "thinking",
+      "emphasis": [
+        "Comenta"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "End of a dark hallway with a mysterious glowing red door at the end, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    }
+  ],
+  "loop_line": "Casi nadie sobrevive a esto en GOOF [HORROR].",
+  "series": {
+    "name": "GOOF [HORROR]",
+    "part": 2
+  },
+  "opening": "reaccion",
+  "format": "que_harias"
+}

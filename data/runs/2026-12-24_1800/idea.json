@@ -1,0 +1,46 @@
+{
+  "topic": "esconderse vs huir desesperado",
+  "game": "GOOF [HORROR]",
+  "format": "que_harias",
+  "title_idea": "¿Te escondes en el casillero o corres por tu vida en GOOF [HORROR]?",
+  "angle": "Quedarse encerrado oyendo pasos cerca o salir corriendo y rezar para no ser el más lento del grupo.",
+  "opinion": "Meterse al casillero es de cobardes con paciencia; yo prefiero correr y ver a quién atrapan primero.",
+  "hook": "El error que todos cometen.",
+  "keywords": [
+    "GOOF HORROR miedo",
+    "Roblox terror multijugador"
+  ],
+  "_novelty": 0.505,
+  "_trend": 1.0,
+  "_market": {
+    "query": "GOOF HORROR miedo Roblox",
+    "recent_shorts": 46133,
+    "median_views": 46735,
+    "top_titles": [
+      "Goofies ankles got took 💀 #roblox #horror #goofy #memes",
+      "The Most Disturbing Roblox Horror Games To Play With Your Friends #roblox #robloxhorror #shorts",
+      "“Goofy isn’t scary bro” #shorts #roblox #funny",
+      "3 ROBLOX HORROR GAMES YOU NEED TO PLAY WITH YOUR FRIENDS! 😱 #roblox #horror #shorts",
+      "The Scariest Roblox Horror Games To Play Tonight 😈 #roblox #robloxgames #horror"
+    ],
+    "opportunity": 1.001
+  },
+  "_score": 0.777,
+  "_alternatives": [
+    "¿Intentas esquivar al monstruo de frente o te metes debajo de una mesa en GOOF [HORROR]?",
+    "¿Abres la puerta con ruidos raros o buscas otra ruta en GOOF [HORROR]?",
+    "¿Le das tu llave al random o te la quedas en GOOF [HORROR]?"
+  ],
+  "series": {
+    "name": "GOOF [HORROR]",
+    "part": 2
+  },
+  "hook_style": "secreto",
+  "opening": "reaccion",
+  "decision": {
+    "format": "mejor resultado reciente (puntaje 0.44 en 6 videos)",
+    "game": "mejor resultado reciente (puntaje 0.31 en 1 videos)",
+    "hook_style": "mejor resultado reciente (puntaje 0.45 en 1 videos)",
+    "opening": "todavía sin datos: toca probarlo"
+  }
+}

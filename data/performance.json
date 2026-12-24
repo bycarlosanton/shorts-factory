@@ -12,27 +12,27 @@
     "avg_view_pct": 27.5
   },
   "pov": {
-    "n": 3,
-    "score": 0.2943,
-    "avg_views": 661.7,
-    "avg_view_pct": 30.4
+    "n": 4,
+    "score": 0.3325,
+    "avg_views": 675.5,
+    "avg_view_pct": 22.7
   },
   "que_harias": {
     "n": 6,
-    "score": 0.433,
-    "avg_views": 785.8,
-    "avg_view_pct": 45.1
+    "score": 0.4314,
+    "avg_views": 806.7,
+    "avg_view_pct": 44.9
   },
   "mito": {
-    "n": 2,
-    "score": 0.1353,
-    "avg_views": 20.0,
-    "avg_view_pct": 22.0
+    "n": 3,
+    "score": 0.2462,
+    "avg_views": 149.7,
+    "avg_view_pct": 27.4
   },
   "tier": {
-    "n": 6,
-    "score": 0.3319,
-    "avg_views": 329.3,
-    "avg_view_pct": 43.1
+    "n": 7,
+    "score": 0.3286,
+    "avg_views": 306.3,
+    "avg_view_pct": 42.4
   }
 }

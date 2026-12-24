@@ -1,0 +1,209 @@
+{
+  "run_id": "2026-12-24_1800",
+  "started": "2026-12-24T17:50:28+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 1.85
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 44.86
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 166.13
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 15.62
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 18.16
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 79.42
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 2.53
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "49 elementos",
+        "at": "2026-12-24T17:50:28+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-24T17:50:29+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2026-12-24T17:50:30+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-24T17:50:30+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-24T17:51:13+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "GOOF HORROR miedo Roblox: 46133 recientes, mediana 46735",
+        "at": "2026-12-24T17:51:13+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "GOOF HORROR tips Roblox: 462740 recientes, mediana 9362",
+        "at": "2026-12-24T17:51:14+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "GOOF HORROR gameplay Roblox: 880490 recientes, mediana 184134",
+        "at": "2026-12-24T17:51:14+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "GOOF HORROR monstruos Roblox: 6118 recientes, mediana 2285",
+        "at": "2026-12-24T17:51:15+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-24T17:52:38+00:00"
+      },
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-24T17:52:46+00:00"
+      },
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-24T17:53:24+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-24T17:54:01+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-24T17:54:16+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-24T17:54:20+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-24T17:54:23+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-24T17:54:26+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-24T17:54:30+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-24T17:54:34+00:00"
+      }
+    ]
+  },
+  "warnings": [
+    "guion aceptado con ajustes: ['la narración total debe tener 85-150 palabras (tiene 62)']"
+  ],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [],
+  "title": "¿Esconderse o correr en GOOF [HORROR]? | Parte 2",
+  "duration": 36.551,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    }
+  ],
+  "finished": "2026-12-24T17:55:56+00:00",
+  "video_url": "https://youtube.com/shorts/-IgVGgtAlaE",
+  "outbox_url": null,
+  "final_status": "programado"
+}
