@@ -205,14 +205,34 @@ def _call_provider(provider: str, models: list[str], messages: list[dict], tempe
     raise last or BadOutput(f"{provider}: sin modelos")
 
 
+# Último proveedor/modelo que respondió ("proveedor/modelo"). El guion lo usa para no
+# volver a pedirle al mismo modelo un guion que ya le salió mal.
+LAST: dict[str, str | None] = {"used": None}
+
+
+def _filter_models(names: list[str], models: dict, avoid: set[str] | None):
+    """Quita los modelos a evitar. Si eso deja la cadena vacía, no evita nada."""
+    if not avoid:
+        return names, models
+    kept = {n: [m for m in models.get(n, []) if f"{n}/{m}" not in avoid] for n in names}
+    left = [n for n in names if kept[n] or not models.get(n)]
+    if not any(kept[n] for n in left):
+        return names, models
+    return left, {**models, **kept}
+
+
 def complete_json(cfg: dict, system: str, user: str, purpose: str, runlog=None,
-                  quota=None) -> Any:
-    """Pide JSON al primer proveedor disponible. purpose sirve para el modo simulado."""
+                  quota=None, avoid: set[str] | None = None) -> Any:
+    """Pide JSON al primer proveedor disponible. purpose sirve para el modo simulado.
+
+    avoid: claves "proveedor/modelo" que no deben usarse en esta llamada."""
     if C.is_mock():
+        LAST["used"] = "mock/mock"
         return mock.llm_response(purpose, user)
     messages = [{"role": "system", "content": system}, {"role": "user", "content": user}]
-    names = C.get(cfg, "llm.providers", [])
+    names = list(C.get(cfg, "llm.providers", []))
     models = C.get(cfg, "llm.models", {})
+    names, models = _filter_models(names, models, avoid)
     temperature = float(C.get(cfg, "llm.temperature", 0.9))
     _TIMEOUT["value"] = float(C.get(cfg, "llm.timeout_seconds", 35))
     impls = {n: (lambda n=n: _call_provider(n, models.get(n, []), messages, temperature))
@@ -221,5 +241,6 @@ def complete_json(cfg: dict, system: str, user: str, purpose: str, runlog=None,
                              retries=1)
     if quota is not None:
         quota.add(name)
+    LAST["used"] = f"{name}/{result['model']}"
     LOG.info("LLM %s → %s / %s", purpose, name, result["model"])
     return result["json"]

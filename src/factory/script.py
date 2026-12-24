@@ -210,11 +210,18 @@ def write(cfg: dict, idea: dict, runlog=None, quota=None) -> dict:
     errors: list[str] | None = None
     last_errors: list[str] = []
     best_soft: dict | None = None
+    # Modelos que ya dieron un guion inválido en esta corrida: el siguiente intento va a otro.
+    # (dic 2026: con gemini-flash-latest saturado, flash-lite dio 3 guiones de ~57 palabras
+    # seguidos y se perdió el Short de la tarde.)
+    avoid: set[str] = set()
     for attempt in range(int(C.get(cfg, "script.max_retries", 3))):
         data = llm.complete_json(cfg, SYSTEM, _prompt(cfg, idea, errors), "script",
-                                 runlog=runlog, quota=quota)
+                                 runlog=runlog, quota=quota, avoid=set(avoid))
+        used = llm.LAST.get("used")
         if not isinstance(data, dict) or not isinstance(data.get("scenes"), list):
             errors = ["la respuesta no tiene la forma pedida (falta scenes)"]
+            if used and not used.startswith("mock/"):
+                avoid.add(used)
             continue
         data["scenes"] = [sc for sc in data["scenes"] if isinstance(sc, dict)]
         data["_series"] = idea.get("series")
@@ -224,8 +231,10 @@ def write(cfg: dict, idea: dict, runlog=None, quota=None) -> dict:
             return normalize(cfg, data, fmt)
         if all(e.startswith(SOFT_PREFIXES) for e in errors):
             best_soft = data
+        elif used and not used.startswith("mock/"):
+            avoid.add(used)
         last_errors = errors
-        LOG.warning("guion inválido (intento %d): %s", attempt + 1, errors)
+        LOG.warning("guion inválido (intento %d, %s): %s", attempt + 1, used, errors)
     if best_soft is not None:
         LOG.warning("acepto el guion con detalles menores corregidos: %s", last_errors)
         if runlog:
