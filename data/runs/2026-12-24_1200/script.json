@@ -1,0 +1,129 @@
+{
+  "title": "POV: Entras al mapa navideño sin abrigo | Parte 7",
+  "description": "Te metes al evento navideño de Dandy's World pensando que será fácil, pero terminas corriendo como si te debieran dinero. No te pierdas la próxima locura. #DandysWorld #EventoNavidad #Roblox2024\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "evento navidad dandys world",
+    "roblox 2024",
+    "dandys world",
+    "polo helado",
+    "bloki"
+  ],
+  "hook_text": "¿ENTRAS AL POLO?",
+  "opinion": "Meterse a eventos temáticos solo sirve para que te persigan como si te debieran dinero.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A cute blue blocky creature wearing a winter scarf, holding a mug of hot chocolate.",
+    "visual_prompt": "A cute blue blocky creature wearing a winter scarf, holding a mug of hot chocolate., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¿Te atreves a entrar al polo helado? Sin abrigo.",
+      "background": "A snowy blocky landscape with festive lights, empty streets.",
+      "character_action": "none",
+      "emotion": "scared",
+      "emphasis": [
+        "polo",
+        "helado"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A snowy blocky landscape with festive lights, empty streets., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Crees que los enemigos van a lanzar regalos, pero aparecen pingüinos armados con sus rifles de hielo.",
+      "background": "Close-up of the icy plaza, sparkling ornaments scattered.",
+      "character_action": "walk forward",
+      "emotion": "shocked",
+      "emphasis": [
+        "pingüinos",
+        "armados"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "Close-up of the icy plaza, sparkling ornaments scattered., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "En mi opinión, meterse a eventos temáticos solo sirve para que te persigan como si te debieran dinero.",
+      "background": "View of the frozen arena, distant torches flicker.",
+      "character_action": "run",
+      "emotion": "angry",
+      "emphasis": [
+        "opinión",
+        "persigan"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "View of the frozen arena, distant torches flicker., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Te agachas bajo la nieve, pero el viento despeja la pista y aparecen más.",
+      "background": "Snow-covered walkway, wind gusts move the flakes.",
+      "character_action": "crouch",
+      "emotion": "scared",
+      "emphasis": [
+        "viento"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "Snow-covered walkway, wind gusts move the flakes., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Bloky llega con chocolate caliente, pero la llama atrae a los pingüinos furiosos.",
+      "background": "Bloky appears beside a glowing fire pit in the snow.",
+      "character_action": "offer mug",
+      "emotion": "cool",
+      "emphasis": [
+        "chocolate",
+        "caliente"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_left",
+      "background_prompt": "Bloky appears beside a glowing fire pit in the snow., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "¿Te atreves a volver al polo helado? Suscríbete y no pierdas la próxima locura. ¿Te atreves a entrar al polo helado?",
+      "background": "Wide shot of the frosty arena, lights blinking ominously.",
+      "character_action": "none",
+      "emotion": "thinking",
+      "emphasis": [
+        "próxima",
+        "locura"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "Wide shot of the frosty arena, lights blinking ominously., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "¿Te atreves a entrar al polo helado?",
+  "series": {
+    "name": "Dandy's World",
+    "part": 7
+  },
+  "opening": "escena",
+  "format": "pov"
+}
