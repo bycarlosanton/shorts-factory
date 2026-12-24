@@ -356,3 +356,69 @@ def test_guion_un_poco_corto_se_acepta(monkeypatch):
     monkeypatch.setattr(llm, "complete_json", lambda *a, **k: json.loads(json.dumps(corto)))
     out = S.write(cfg, {"format": "top", "title_idea": "x", "topic": "x"})
     assert out["scenes"]
+
+
+def test_guion_cambia_de_modelo_tras_guion_corto(monkeypatch):
+    """Si un modelo da un guion demasiado corto, el siguiente intento lo evita."""
+    from factory import llm
+    cfg = C.load()
+    bueno = mock._script_for("top")
+    corto = json.loads(json.dumps(bueno))
+    for sc in corto["scenes"]:
+        sc["narration"] = " ".join(sc["narration"].split()[:6])
+    vistos = []
+
+    def falso(cfg_, system, user, purpose, runlog=None, quota=None, avoid=None):
+        vistos.append(set(avoid or ()))
+        if "gemini/flash-lite" in (avoid or set()):
+            llm.LAST["used"] = "groq/llama"
+            return json.loads(json.dumps(bueno))
+        llm.LAST["used"] = "gemini/flash-lite"
+        return json.loads(json.dumps(corto))
+
+    monkeypatch.setattr(llm, "complete_json", falso)
+    out = S.write(cfg, {"format": "top", "title_idea": "x", "topic": "x"})
+    assert out["scenes"]
+    assert vistos[0] == set() and "gemini/flash-lite" in vistos[1]
+
+
+def test_llm_filtra_modelos_a_evitar():
+    from factory import llm
+    names = ["gemini", "groq"]
+    models = {"gemini": ["flash", "flash-lite"], "groq": ["llama"]}
+    n, m = llm._filter_models(names, models, {"gemini/flash-lite"})
+    assert n == ["gemini", "groq"] and m["gemini"] == ["flash"]
+    n, m = llm._filter_models(names, models, {"gemini/flash", "gemini/flash-lite"})
+    assert n == ["groq"]
+    # Si se evitaría todo, no se evita nada.
+    n, m = llm._filter_models(names, models, {"gemini/flash", "gemini/flash-lite", "groq/llama"})
+    assert n == names and m == models
+
+
+def test_guion_sale_aunque_gemini_este_saturado(monkeypatch):
+    """Caso real del 23 dic: flash saturado y flash-lite da guiones cortos. Debe acabar en otro."""
+    from factory import llm, providers
+    cfg = C.load()
+    monkeypatch.setattr(C, "is_mock", lambda: False)
+    monkeypatch.setattr(providers.time, "sleep", lambda s: None)
+    providers._DOWN.clear()
+    bueno = mock._script_for("top")
+    corto = json.loads(json.dumps(bueno))
+    for sc in corto["scenes"]:
+        sc["narration"] = " ".join(sc["narration"].split()[:6])
+    llamados = []
+
+    def proveedor(provider, models, messages, temperature):
+        llamados.append((provider, tuple(models)))
+        if provider == "gemini":
+            for m in models:
+                if m == "gemini-flash-latest":
+                    continue  # saturado
+                return {"model": m, "json": json.loads(json.dumps(corto))}
+            raise TransientError("gemini 503")
+        return {"model": models[0], "json": json.loads(json.dumps(bueno))}
+
+    monkeypatch.setattr(llm, "_call_provider", proveedor)
+    out = S.write(cfg, {"format": "top", "title_idea": "x", "topic": "x"})
+    assert out["scenes"]
+    assert llm.LAST["used"].split("/")[0] != "gemini"
