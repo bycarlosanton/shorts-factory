@@ -1,0 +1,195 @@
+{
+  "run_id": "2026-12-25_1300",
+  "started": "2026-12-25T10:49:15+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 1.46
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 15.74
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 153.61
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 8.06
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 15.13
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 52.91
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 2.33
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "44 elementos",
+        "at": "2026-12-25T10:49:15+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-25T10:49:16+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2026-12-25T10:49:16+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-25T10:49:16+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-25T10:49:31+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Brookhaven secretos Roblox: 369431 recientes, mediana 188882",
+        "at": "2026-12-25T10:49:31+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Santa Doesn't Knock Roblox Roblox: 26865 recientes, mediana 61373",
+        "at": "2026-12-25T10:49:32+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "The Bleak Roblox Roblox: 37542 recientes, mediana 11748",
+        "at": "2026-12-25T10:49:32+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "gemini",
+        "ok": false,
+        "detail": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35.0)",
+        "at": "2026-12-25T10:52:00+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-25T10:52:04+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-25T10:52:06+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-25T10:52:14+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-25T10:52:16+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-25T10:52:20+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-25T10:52:23+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-25T10:52:25+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-25T10:52:29+00:00"
+      }
+    ]
+  },
+  "warnings": [],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [],
+  "title": "Top 3 sustos más baratos en Santa Doesn't Knock",
+  "duration": 35.119,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    }
+  ],
+  "finished": "2026-12-25T10:53:24+00:00",
+  "video_url": "https://youtube.com/shorts/Dk6K4vx_nLg",
+  "outbox_url": null,
+  "final_status": "programado"
+}

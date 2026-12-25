@@ -1223,5 +1223,31 @@
     "privacy": "public",
     "uploaded_at": "2026-12-24T17:55:56+00:00",
     "publish_at": "2026-12-24T18:00:00-06:00"
+  },
+  {
+    "run_id": "2026-12-25_1300",
+    "title": "Top 3 sustos más baratos en Santa Doesn't Knock",
+    "topic": "juegos de terror de bloques",
+    "format": "top",
+    "format_version": 1,
+    "status": "programado",
+    "created_at": "2026-12-25T10:52:06+00:00",
+    "series": null,
+    "game": "Santa Doesn't Knock [HORROR]",
+    "hook_style": "secreto",
+    "opening": "accion",
+    "decision": {
+      "format": "mejor resultado reciente (puntaje 0.39 en 6 videos)",
+      "game": "juego libre según tendencias (exploración)",
+      "hook_style": "mejor resultado reciente (puntaje 0.45 en 1 videos)",
+      "opening": "mejor resultado reciente (puntaje 0.38 en 2 videos)"
+    },
+    "duration": 35.119,
+    "voice": "edge",
+    "video_id": "Dk6K4vx_nLg",
+    "video_url": "https://youtube.com/shorts/Dk6K4vx_nLg",
+    "privacy": "private",
+    "uploaded_at": "2026-12-25T10:53:24+00:00",
+    "publish_at": "2026-12-25T13:00:00-06:00"
   }
 ]

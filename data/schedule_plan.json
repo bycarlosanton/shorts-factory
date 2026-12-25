@@ -62,5 +62,13 @@
     },
     "mediodia": "11:00",
     "tarde": "17:00"
+  },
+  "2026-12-27": {
+    "why": {
+      "mediodia": "exploración: hora poco probada este día",
+      "tarde": "prometedora en otros días: toca probarla aquí"
+    },
+    "mediodia": "11:00",
+    "tarde": "18:00"
   }
 }
