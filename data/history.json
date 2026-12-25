@@ -1256,7 +1256,7 @@
     "topic": "juegos de terror de bloques",
     "format": "top",
     "format_version": 1,
-    "status": "programado",
+    "status": "publicado",
     "created_at": "2026-12-25T10:52:06+00:00",
     "series": null,
     "game": "Santa Doesn't Knock [HORROR]",
@@ -1272,7 +1272,7 @@
     "voice": "edge",
     "video_id": "Dk6K4vx_nLg",
     "video_url": "https://youtube.com/shorts/Dk6K4vx_nLg",
-    "privacy": "private",
+    "privacy": "public",
     "uploaded_at": "2026-12-25T10:53:24+00:00",
     "publish_at": "2026-12-25T13:00:00-06:00"
   },
