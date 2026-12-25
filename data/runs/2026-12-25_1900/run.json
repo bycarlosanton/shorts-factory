@@ -1,0 +1,187 @@
+{
+  "run_id": "2026-12-25_1900",
+  "started": "2026-12-25T17:52:01+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 1.07
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 40.23
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 42.06
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 11.54
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 17.35
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 53.19
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 2.59
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "45 elementos",
+        "at": "2026-12-25T17:52:01+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-25T17:52:02+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2026-12-25T17:52:02+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-25T17:52:02+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-25T17:52:42+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "dandy's world Roblox: 726171 recientes, mediana 2199900",
+        "at": "2026-12-25T17:52:43+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-25T17:52:47+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-25T17:53:25+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-25T17:53:36+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-25T17:53:39+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-25T17:53:41+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-25T17:53:43+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-25T17:53:46+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-25T17:53:50+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-25T17:53:53+00:00"
+      }
+    ]
+  },
+  "warnings": [],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [],
+  "title": "El objeto prohibido que nadie debe tocar en Dandy's World | Parte 8",
+  "duration": 36.033008,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    }
+  ],
+  "finished": "2026-12-25T17:54:49+00:00",
+  "video_url": "https://youtube.com/shorts/_rtjT3tRVyA",
+  "outbox_url": null,
+  "final_status": "programado"
+}

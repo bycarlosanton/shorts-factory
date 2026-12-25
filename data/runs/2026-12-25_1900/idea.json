@@ -1,0 +1,42 @@
+{
+  "topic": "secretos y easter eggs de juegos populares",
+  "game": "Dandy's World",
+  "format": "historia",
+  "title_idea": "El objeto prohibido que nadie debe tocar en Dandy's World",
+  "angle": "Un jugador novato decidió agarrar la cinta misteriosa del estante más alto sin avisarle a nadie.",
+  "opinion": "Si agarras puras tonterías por desesperación, te mereces que te persiga hasta el fin del mapa.",
+  "hook": "Viene el monstruo.",
+  "keywords": [
+    "dandy's world",
+    "roblox"
+  ],
+  "_novelty": 0.51,
+  "_trend": 1.0,
+  "_market": {
+    "query": "dandy's world Roblox",
+    "recent_shorts": 726171,
+    "median_views": 2199900,
+    "top_titles": [
+      "Delilah and dessa Dandy's world update #dandysworld #roblox #feedshorts",
+      "It's Christmas! 🎄 | Official Dandy's World Music Video",
+      "Dandy makes a NEW friend! ❤️",
+      "Sonic Loves Dandy!",
+      "Dandy and Astro get in trouble! 😭"
+    ],
+    "opportunity": 1.082
+  },
+  "_score": 0.629,
+  "_alternatives": [],
+  "series": {
+    "name": "Dandy's World",
+    "part": 8
+  },
+  "hook_style": "peligro",
+  "opening": "accion",
+  "decision": {
+    "format": "mejor resultado reciente (puntaje 0.27 en 5 videos)",
+    "game": "mejor resultado reciente (puntaje 0.49 en 6 videos)",
+    "hook_style": "mejor resultado reciente (puntaje 0.42 en 3 videos)",
+    "opening": "mejor resultado reciente (puntaje 0.36 en 3 videos)"
+  }
+}

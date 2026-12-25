@@ -20,16 +20,16 @@
       810739025
     ],
     "metrics": {
-      "views": 311,
+      "views": 312,
       "likes": 7,
       "comments": 2,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
-      "averageViewPercentage": 37.27,
+      "checked_at": "2026-12-25T17:52:00+00:00",
+      "averageViewPercentage": 37.03,
       "averageViewDuration": 12,
-      "engagedViews": 131,
+      "engagedViews": 132,
       "subscribersGained": 1,
-      "score": 0.399
+      "score": 0.3992
     },
     "privacy_now": "public"
   },
@@ -68,7 +68,7 @@
       "likes": 4,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
+      "checked_at": "2026-12-25T17:52:00+00:00",
       "averageViewPercentage": 42.28,
       "averageViewDuration": 17,
       "engagedViews": 25,
@@ -102,7 +102,7 @@
       "likes": 7,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
+      "checked_at": "2026-12-25T17:52:00+00:00",
       "averageViewPercentage": 41.41,
       "averageViewDuration": 17,
       "engagedViews": 39,
@@ -136,7 +136,7 @@
       "likes": 37,
       "comments": 1,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
+      "checked_at": "2026-12-25T17:52:00+00:00",
       "averageViewPercentage": 43.5,
       "averageViewDuration": 19,
       "engagedViews": 664,
@@ -180,7 +180,7 @@
       "likes": 5,
       "comments": 1,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
+      "checked_at": "2026-12-25T17:52:00+00:00",
       "averageViewPercentage": 44.05,
       "averageViewDuration": 15,
       "engagedViews": 298,
@@ -214,7 +214,7 @@
       "likes": 15,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
+      "checked_at": "2026-12-25T17:52:00+00:00",
       "averageViewPercentage": 36.39,
       "averageViewDuration": 12,
       "engagedViews": 372,
@@ -248,7 +248,7 @@
       "likes": 0,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
+      "checked_at": "2026-12-25T17:52:00+00:00",
       "averageViewPercentage": 44.01,
       "averageViewDuration": 19,
       "engagedViews": 13,
@@ -282,7 +282,7 @@
       "likes": 0,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
+      "checked_at": "2026-12-25T17:52:00+00:00",
       "averageViewPercentage": 49.36,
       "averageViewDuration": 17,
       "engagedViews": 11,
@@ -316,7 +316,7 @@
       "likes": 0,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
+      "checked_at": "2026-12-25T17:52:00+00:00",
       "averageViewPercentage": 9.49,
       "averageViewDuration": 3,
       "engagedViews": 3,
@@ -350,7 +350,7 @@
       "likes": 0,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
+      "checked_at": "2026-12-25T17:52:00+00:00",
       "averageViewPercentage": 0,
       "averageViewDuration": 0,
       "engagedViews": 0,
@@ -384,7 +384,7 @@
       "likes": 0,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
+      "checked_at": "2026-12-25T17:52:00+00:00",
       "averageViewPercentage": 44.35,
       "averageViewDuration": 15,
       "engagedViews": 3,
@@ -418,7 +418,7 @@
       "likes": 0,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
+      "checked_at": "2026-12-25T17:52:00+00:00",
       "averageViewPercentage": 65.2,
       "averageViewDuration": 26,
       "engagedViews": 3,
@@ -452,7 +452,7 @@
       "likes": 0,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
+      "checked_at": "2026-12-25T17:52:00+00:00",
       "averageViewPercentage": 8.74,
       "averageViewDuration": 3,
       "engagedViews": 1,
@@ -491,7 +491,7 @@
       "likes": 0,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
+      "checked_at": "2026-12-25T17:52:00+00:00",
       "averageViewPercentage": 21.28,
       "averageViewDuration": 8,
       "engagedViews": 4,
@@ -525,7 +525,7 @@
       "likes": 0,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
+      "checked_at": "2026-12-25T17:52:00+00:00",
       "averageViewPercentage": 16.5,
       "averageViewDuration": 6,
       "engagedViews": 3,
@@ -559,7 +559,7 @@
       "likes": 1,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
+      "checked_at": "2026-12-25T17:52:00+00:00",
       "averageViewPercentage": 45.13,
       "averageViewDuration": 21,
       "engagedViews": 9,
@@ -593,7 +593,7 @@
       "likes": 5,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
+      "checked_at": "2026-12-25T17:52:00+00:00",
       "averageViewPercentage": 31.71,
       "averageViewDuration": 13,
       "engagedViews": 40,
@@ -628,16 +628,16 @@
       873583050
     ],
     "metrics": {
-      "views": 1064,
+      "views": 1066,
       "likes": 26,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
+      "checked_at": "2026-12-25T17:52:00+00:00",
       "averageViewPercentage": 43.34,
       "averageViewDuration": 18,
       "engagedViews": 549,
       "subscribersGained": 10,
-      "score": 0.5552
+      "score": 0.5546
     },
     "privacy_now": "public"
   },
@@ -662,16 +662,16 @@
       878479710
     ],
     "metrics": {
-      "views": 28,
+      "views": 31,
       "likes": 0,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
-      "averageViewPercentage": 39.31,
-      "averageViewDuration": 16,
-      "engagedViews": 9,
+      "checked_at": "2026-12-25T17:52:00+00:00",
+      "averageViewPercentage": 36.34,
+      "averageViewDuration": 15,
+      "engagedViews": 10,
       "subscribersGained": 0,
-      "score": 0.238
+      "score": 0.2366
     },
     "privacy_now": "public"
   },
@@ -697,16 +697,16 @@
       886259669
     ],
     "metrics": {
-      "views": 290,
+      "views": 291,
       "likes": 6,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
+      "checked_at": "2026-12-25T17:52:00+00:00",
       "averageViewPercentage": 32.01,
       "averageViewDuration": 13,
       "engagedViews": 45,
       "subscribersGained": 2,
-      "score": 0.3443
+      "score": 0.3438
     },
     "privacy_now": "public"
   },
@@ -731,16 +731,16 @@
       889476728
     ],
     "metrics": {
-      "views": 796,
+      "views": 797,
       "likes": 8,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
-      "averageViewPercentage": 39.47,
+      "checked_at": "2026-12-25T17:52:00+00:00",
+      "averageViewPercentage": 39.42,
       "averageViewDuration": 16,
-      "engagedViews": 279,
+      "engagedViews": 280,
       "subscribersGained": 0,
-      "score": 0.3304
+      "score": 0.3307
     },
     "privacy_now": "public"
   },
@@ -765,16 +765,16 @@
       893085517
     ],
     "metrics": {
-      "views": 819,
+      "views": 823,
       "likes": 5,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
-      "averageViewPercentage": 35.78,
+      "checked_at": "2026-12-25T17:52:00+00:00",
+      "averageViewPercentage": 36.34,
       "averageViewDuration": 15,
-      "engagedViews": 331,
+      "engagedViews": 333,
       "subscribersGained": 1,
-      "score": 0.3593
+      "score": 0.3602
     },
     "privacy_now": "public"
   },
@@ -799,16 +799,16 @@
       898043334
     ],
     "metrics": {
-      "views": 963,
+      "views": 965,
       "likes": 30,
       "comments": 3,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
-      "averageViewPercentage": 50.2,
+      "checked_at": "2026-12-25T17:52:00+00:00",
+      "averageViewPercentage": 50.49,
       "averageViewDuration": 18,
-      "engagedViews": 485,
+      "engagedViews": 486,
       "subscribersGained": 4,
-      "score": 0.489
+      "score": 0.4892
     },
     "privacy_now": "public"
   },
@@ -838,16 +838,16 @@
       903198342
     ],
     "metrics": {
-      "views": 202,
+      "views": 206,
       "likes": 3,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
-      "averageViewPercentage": 36.04,
+      "checked_at": "2026-12-25T17:52:00+00:00",
+      "averageViewPercentage": 35.92,
       "averageViewDuration": 16,
-      "engagedViews": 82,
+      "engagedViews": 85,
       "subscribersGained": 0,
-      "score": 0.3204
+      "score": 0.3227
     },
     "privacy_now": "public"
   },
@@ -872,16 +872,16 @@
       904090900
     ],
     "metrics": {
-      "views": 910,
+      "views": 911,
       "likes": 6,
       "comments": 2,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
-      "averageViewPercentage": 56.830000000000005,
-      "averageViewDuration": 21,
-      "engagedViews": 445,
+      "checked_at": "2026-12-25T17:52:00+00:00",
+      "averageViewPercentage": 56.72999999999999,
+      "averageViewDuration": 20,
+      "engagedViews": 446,
       "subscribersGained": 0,
-      "score": 0.4037
+      "score": 0.4038
     },
     "privacy_now": "public"
   },
@@ -906,16 +906,16 @@
       907739966
     ],
     "metrics": {
-      "views": 984,
+      "views": 985,
       "likes": 6,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
+      "checked_at": "2026-12-25T17:52:00+00:00",
       "averageViewPercentage": 37.18,
       "averageViewDuration": 17,
       "engagedViews": 332,
       "subscribersGained": 0,
-      "score": 0.3234
+      "score": 0.3233
     },
     "privacy_now": "public"
   },
@@ -940,16 +940,16 @@
       908674327
     ],
     "metrics": {
-      "views": 729,
+      "views": 728,
       "likes": 12,
       "comments": 2,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
+      "checked_at": "2026-12-25T17:52:00+00:00",
       "averageViewPercentage": 40.53,
       "averageViewDuration": 16,
       "engagedViews": 307,
       "subscribersGained": 1,
-      "score": 0.3844
+      "score": 0.3846
     },
     "privacy_now": "public"
   },
@@ -981,16 +981,16 @@
     "uploaded_at": "2026-12-21T00:13:53+00:00",
     "publish_at": null,
     "metrics": {
-      "views": 1048,
+      "views": 1031,
       "likes": 35,
       "comments": 1,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
-      "averageViewPercentage": 41.98,
+      "checked_at": "2026-12-25T17:52:00+00:00",
+      "averageViewPercentage": 41.99,
       "averageViewDuration": 15,
-      "engagedViews": 571,
+      "engagedViews": 565,
       "subscribersGained": 13,
-      "score": 0.5821
+      "score": 0.5834
     },
     "privacy_now": "public"
   },
@@ -1019,16 +1019,16 @@
     "uploaded_at": "2026-12-21T15:54:03+00:00",
     "publish_at": "2026-12-21T11:00:00-06:00",
     "metrics": {
-      "views": 70,
+      "views": 128,
       "likes": 3,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
-      "averageViewPercentage": 37.97,
+      "checked_at": "2026-12-25T17:52:00+00:00",
+      "averageViewPercentage": 39.22,
       "averageViewDuration": 14,
-      "engagedViews": 25,
+      "engagedViews": 44,
       "subscribersGained": 0,
-      "score": 0.311
+      "score": 0.3016
     },
     "privacy_now": "public"
   },
@@ -1060,16 +1060,16 @@
     "uploaded_at": "2026-12-21T23:10:55+00:00",
     "publish_at": "2026-12-21T18:00:00-06:00",
     "metrics": {
-      "views": 409,
+      "views": 793,
       "likes": 17,
       "comments": 1,
       "shares": 1,
-      "checked_at": "2026-12-24T17:50:26+00:00",
-      "averageViewPercentage": 38.17,
-      "averageViewDuration": 15,
-      "engagedViews": 192,
-      "subscribersGained": 2,
-      "score": 0.4681
+      "checked_at": "2026-12-25T17:52:00+00:00",
+      "averageViewPercentage": 79.37,
+      "averageViewDuration": 31,
+      "engagedViews": 367,
+      "subscribersGained": 4,
+      "score": 0.5137
     },
     "privacy_now": "public"
   },
@@ -1101,12 +1101,16 @@
     "uploaded_at": "2026-12-22T11:51:27+00:00",
     "publish_at": "2026-12-22T12:00:00-06:00",
     "metrics": {
-      "views": 668,
+      "views": 489,
       "likes": 9,
       "comments": 0,
       "shares": 0,
-      "checked_at": "2026-12-24T17:50:26+00:00",
-      "score": 0.4468
+      "checked_at": "2026-12-25T17:52:00+00:00",
+      "averageViewPercentage": 49.82,
+      "averageViewDuration": 16,
+      "engagedViews": 203,
+      "subscribersGained": 1,
+      "score": 0.3953
     },
     "privacy_now": "public"
   },
@@ -1133,7 +1137,20 @@
     "video_url": "https://youtube.com/shorts/aia-b1ZuPUQ",
     "privacy": "public",
     "uploaded_at": "2026-12-22T19:33:51+00:00",
-    "publish_at": "2026-12-22T18:00:00-06:00"
+    "publish_at": "2026-12-22T18:00:00-06:00",
+    "metrics": {
+      "views": 941,
+      "likes": 11,
+      "comments": 0,
+      "shares": 1,
+      "checked_at": "2026-12-25T17:52:00+00:00",
+      "averageViewPercentage": 49.93,
+      "averageViewDuration": 16,
+      "engagedViews": 357,
+      "subscribersGained": 2,
+      "score": 0.3938
+    },
+    "privacy_now": "public"
   },
   {
     "run_id": "2026-12-23_1200",
@@ -1161,7 +1178,16 @@
     "video_url": "https://youtube.com/shorts/40MpG28J86M",
     "privacy": "public",
     "uploaded_at": "2026-12-23T15:57:38+00:00",
-    "publish_at": "2026-12-23T12:00:00-06:00"
+    "publish_at": "2026-12-23T12:00:00-06:00",
+    "metrics": {
+      "views": 86,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0,
+      "checked_at": "2026-12-25T17:52:00+00:00",
+      "score": 0.4188
+    },
+    "privacy_now": "public"
   },
   {
     "run_id": "2026-12-23_1800",
@@ -1249,5 +1275,34 @@
     "privacy": "private",
     "uploaded_at": "2026-12-25T10:53:24+00:00",
     "publish_at": "2026-12-25T13:00:00-06:00"
+  },
+  {
+    "run_id": "2026-12-25_1900",
+    "title": "El objeto prohibido que nadie debe tocar en Dandy's World | Parte 8",
+    "topic": "secretos y easter eggs de juegos populares",
+    "format": "historia",
+    "format_version": 1,
+    "status": "programado",
+    "created_at": "2026-12-25T17:53:25+00:00",
+    "series": {
+      "name": "Dandy's World",
+      "part": 8
+    },
+    "game": "Dandy's World",
+    "hook_style": "peligro",
+    "opening": "accion",
+    "decision": {
+      "format": "mejor resultado reciente (puntaje 0.27 en 5 videos)",
+      "game": "mejor resultado reciente (puntaje 0.49 en 6 videos)",
+      "hook_style": "mejor resultado reciente (puntaje 0.42 en 3 videos)",
+      "opening": "mejor resultado reciente (puntaje 0.36 en 3 videos)"
+    },
+    "duration": 36.033008,
+    "voice": "edge",
+    "video_id": "_rtjT3tRVyA",
+    "video_url": "https://youtube.com/shorts/_rtjT3tRVyA",
+    "privacy": "private",
+    "uploaded_at": "2026-12-25T17:54:49+00:00",
+    "publish_at": "2026-12-25T19:00:00-06:00"
   }
 ]
