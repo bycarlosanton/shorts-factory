@@ -1,0 +1,125 @@
+{
+  "title": "¿Correr con estilo o aceptar tu final? | Murder Mystery 2 | Parte 3",
+  "description": "Bloky se lanza al caos de Murder Mystery 2, esquivando al asesino con acrobacias locas. ¿Logrará ser leyenda o caerá? #MurderMystery2 #ÚltimoSobreviviente #Gaming\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Murder Mystery 2",
+    "Bloky",
+    "último sobreviviente",
+    "gaming",
+    "shorts"
+  ],
+  "hook_text": "¿TE SALVAS?",
+  "opinion": "Nadie sobrevive por habilidad pura, solo por puro pánico y suerte.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A cute blocky dog wearing a red bandana, standing alert",
+    "visual_prompt": "A cute blocky dog wearing a red bandana, standing alert, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¿Te salvas corriendo? El asesino está a la vuelta, no hay tiempo.",
+      "background": "A dark hallway of blocks, dim lights, empty floor",
+      "character_action": "none",
+      "emotion": "scared",
+      "emphasis": [
+        "salvas"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A dark hallway of blocks, dim lights, empty floor, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Bloky ve al asesino al final del pasillo, la música sube y el corazón late fuerte.",
+      "background": "Long block corridor with flickering lights, no other characters",
+      "character_action": "runs forward",
+      "emotion": "scared",
+      "emphasis": [
+        "asesino"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "Long block corridor with flickering lights, no other characters, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Salta sobre una caja, rueda, se cuela entre los escombros, el asesino grita y la adrenalina explota.",
+      "background": "Stack of block crates scattered, low ceiling",
+      "character_action": "jumps over crate",
+      "emotion": "cool",
+      "emphasis": [
+        "rueda"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "Stack of block crates scattered, low ceiling, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Opino que nadie sobrevive por habilidad, solo por puro pánico y suerte; eso es la verdad del juego.",
+      "background": "Open arena with neon signs, empty",
+      "character_action": "none",
+      "emotion": "thinking",
+      "emphasis": [
+        "pánico"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "Open arena with neon signs, empty, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "De repente, el asesino tropieza con una pared invisible y cae; Bloky ríe, la victoria se siente surreal.",
+      "background": "A dead end of blocks, a hidden wall",
+      "character_action": "laughs",
+      "emotion": "happy",
+      "emphasis": [
+        "ríe"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "A dead end of blocks, a hidden wall, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "¿Te salvas corriendo? Sígueme para la parte 4 y cierra el bucle, la historia sigue.",
+      "background": "Same dark hallway, lights flickering",
+      "character_action": "none",
+      "emotion": "cool",
+      "emphasis": [
+        "bucle"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "Same dark hallway, lights flickering, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "¿Te salvas corriendo?",
+  "series": {
+    "name": "Murder Mystery 2",
+    "part": 3
+  },
+  "opening": "escena",
+  "format": "historia",
+  "format_version": 1
+}
