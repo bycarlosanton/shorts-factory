@@ -1,0 +1,122 @@
+{
+  "title": "Tier List: Mapas para perder la amistad en 1v1 Minigame Duel",
+  "description": "Descubre qué mapas son las peores trampas para tus amigos. Ríete y evita el vacío. #Roblox #MinigameDuel #Gaming\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Roblox",
+    "Minigame Duel",
+    "mapas trucados"
+  ],
+  "hook_text": "MAPA TRAMPA",
+  "opinion": "El mapa flotante es un invento del mal para destruir amistades de años.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A cute blue block with big eyes and a gamer cap",
+    "visual_prompt": "A cute blue block with big eyes and a gamer cap, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "Este mapa es pura trampa, te lanza al vacío.",
+      "background": "A bright Roblox arena with floating platforms, no characters",
+      "character_action": "none",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A bright blocky toy-like arena with floating platforms, no characters, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Mapa Flotante, S tier: te empuja al abismo con un simple empujón barato.",
+      "background": "Floating platforms above a void, no characters",
+      "character_action": "Bloky dashes toward edge",
+      "emotion": "scared",
+      "emphasis": [],
+      "overlay": {
+        "type": "tier",
+        "value": "S"
+      },
+      "motion": "push_in",
+      "background_prompt": "Floating platforms above a void, no characters, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Botón de empuje, A tier: la excusa perfecta para romper la amistad en segundos.",
+      "background": "Close-up of a red push button on a block floor",
+      "character_action": "Bloky presses the button",
+      "emotion": "cool",
+      "emphasis": [],
+      "overlay": {
+        "type": "tier",
+        "value": "A"
+      },
+      "motion": "drift",
+      "background_prompt": "Close-up of a red push button on a block floor, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "El tramposo, B tier: siempre te empuja cuando menos lo esperas, ¡pura mala vibra!",
+      "background": "A generic arena with empty space, no characters",
+      "character_action": "none",
+      "emotion": "angry",
+      "emphasis": [],
+      "overlay": {
+        "type": "tier",
+        "value": "B"
+      },
+      "motion": "pan_left",
+      "background_prompt": "A generic arena with empty space, no characters, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "En mi opinión, el mapa flotante es un invento del mal para destruir amistades de años.",
+      "background": "A view of the floating map from a distance",
+      "character_action": "none",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "A view of the floating map from a distance, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Así que la próxima vez que caigas, recuerda: este mapa es pura trampa.",
+      "background": "Same floating arena, camera zooms out",
+      "character_action": "none",
+      "emotion": "happy",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "Same floating arena, camera zooms out, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    },
+    {
+      "narration": "Mapa del Laberinto, C tier: te pierdes y caes en el vacío, pero al menos no es culpa del botón. Este mapa es pura trampa.",
+      "background": "A maze of block corridors with hidden drops",
+      "character_action": "Bloky runs confused",
+      "emotion": "scared",
+      "emphasis": [],
+      "overlay": {
+        "type": "tier",
+        "value": "C"
+      },
+      "motion": "shake",
+      "background_prompt": "A maze of block corridors with hidden drops, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 6
+    }
+  ],
+  "loop_line": "Este mapa es pura trampa",
+  "series": null,
+  "opening": "escena",
+  "format": "tier",
+  "format_version": 1
+}

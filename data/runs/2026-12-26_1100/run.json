@@ -1,0 +1,217 @@
+{
+  "run_id": "2026-12-26_1100",
+  "started": "2026-12-26T10:20:30+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 1.18
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 67.28
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 119.18
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 9.63
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 21.26
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 80.46
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 2.42
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "47 elementos",
+        "at": "2026-12-26T10:20:30+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-26T10:20:30+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2026-12-26T10:20:31+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-26T10:20:31+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-26T10:21:38+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "mapas roblox Roblox: 574482 recientes, mediana 729190",
+        "at": "2026-12-26T10:21:38+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-26T10:21:42+00:00"
+      },
+      {
+        "provider": "gemini",
+        "ok": false,
+        "detail": "gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+        "at": "2026-12-26T10:23:29+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-26T10:23:32+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-26T10:23:36+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-26T10:23:37+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-26T10:23:47+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-26T10:23:50+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-26T10:23:56+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-26T10:23:58+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-26T10:24:01+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-26T10:24:04+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-26T10:24:07+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-26T10:23:53+00:00"
+      }
+    ]
+  },
+  "warnings": [
+    "revisor: 3 corrección(es)"
+  ],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [
+    "escena 3: 'Botón de empuje, A tier: la excusa perfecta para romper amistad en segundos.' → 'Botón de empuje, A tier: la excusa perfecta para romper la amistad en segundos.'",
+    "escena 7: 'Mapa del Laberinto, C tier: te pierdes y caes en el vacío, pero al menos no es culpa del botón. Este mapa es pura trampa' → 'Mapa del Laberinto, C tier: te pierdes y caes en el vacío, pero al menos no es culpa del botón. Este mapa es pura trampa.'",
+    "description: 'Descubre qué mapas son la peor trampa para tus amigos. Ríete y evita el vacío. #Roblox #MinigameDuel #Gaming\\n\\nVideo hecho con ayuda de herramientas de IA.' → 'Descubre qué mapas son las peores trampas para tus amigos. Ríete y evita el vacío. #Roblox #MinigameDuel #Gaming\\n\\nVideo hecho con ayuda de herramientas de IA.'"
+  ],
+  "title": "Tier List: Mapas para perder la amistad en 1v1 Minigame Duel",
+  "duration": 40.735,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    }
+  ],
+  "finished": "2026-12-26T10:25:31+00:00",
+  "video_url": "https://youtube.com/shorts/1RDmKb54VpY",
+  "outbox_url": null,
+  "final_status": "programado"
+}

@@ -1304,5 +1304,31 @@
     "privacy": "public",
     "uploaded_at": "2026-12-25T17:54:49+00:00",
     "publish_at": "2026-12-25T19:00:00-06:00"
+  },
+  {
+    "run_id": "2026-12-26_1100",
+    "title": "Tier List: Mapas para perder la amistad en 1v1 Minigame Duel",
+    "topic": "escenarios de combate rápido",
+    "format": "tier",
+    "format_version": 1,
+    "status": "programado",
+    "created_at": "2026-12-26T10:23:37+00:00",
+    "series": null,
+    "game": "[150+ GAMES] 1v1 Minigame Duel [1-4 Players]",
+    "hook_style": "giro",
+    "opening": "escena",
+    "decision": {
+      "format": "mejor resultado reciente (puntaje 0.35 en 8 videos)",
+      "game": "mejor resultado reciente (puntaje 0.39 en 1 videos)",
+      "hook_style": "mejor resultado reciente (puntaje 0.42 en 1 videos)",
+      "opening": "mejor resultado reciente (puntaje 0.50 en 3 videos)"
+    },
+    "duration": 40.735,
+    "voice": "edge",
+    "video_id": "1RDmKb54VpY",
+    "video_url": "https://youtube.com/shorts/1RDmKb54VpY",
+    "privacy": "private",
+    "uploaded_at": "2026-12-26T10:25:31+00:00",
+    "publish_at": "2026-12-26T11:00:00-06:00"
   }
 ]

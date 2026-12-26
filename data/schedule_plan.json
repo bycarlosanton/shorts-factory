@@ -70,5 +70,13 @@
     },
     "mediodia": "11:00",
     "tarde": "18:00"
+  },
+  "2026-12-28": {
+    "why": {
+      "mediodia": "hora inicial del día (todavía sin datos)",
+      "tarde": "prometedora en otros días: toca probarla aquí"
+    },
+    "mediodia": "12:00",
+    "tarde": "19:00"
   }
 }
