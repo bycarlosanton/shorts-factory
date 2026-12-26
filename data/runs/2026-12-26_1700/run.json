@@ -1,0 +1,145 @@
+{
+  "run_id": "2026-12-26_1700",
+  "started": "2026-12-26T16:30:57+00:00",
+  "status": "error",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 1.74
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 22.71
+    },
+    {
+      "step": "guion",
+      "status": "error",
+      "error": "RuntimeError: no se obtuvo un guion válido: ['la narración total debe tener 85-150 palabras (tiene 18)', 'la opinión no aparece en la narración']",
+      "seconds": 104.17
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "47 elementos",
+        "at": "2026-12-26T16:30:58+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-26T16:30:58+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2026-12-26T16:30:59+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-26T16:30:59+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-26T16:31:19+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Murder Mystery 2 Roblox: 470518 recientes, mediana 2512538",
+        "at": "2026-12-26T16:31:20+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Murder Mystery 2 Roblox: 470518 recientes, mediana 2512538",
+        "at": "2026-12-26T16:31:20+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Murder Mystery 2 Roblox: 470518 recientes, mediana 2512538",
+        "at": "2026-12-26T16:31:21+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Murder Mystery 2 Roblox: 470518 recientes, mediana 2512538",
+        "at": "2026-12-26T16:31:22+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-26T16:31:25+00:00"
+      },
+      {
+        "provider": "gemini",
+        "ok": false,
+        "detail": "gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+        "at": "2026-12-26T16:32:51+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-26T16:32:55+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": false,
+        "detail": "ProviderError: groq 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n",
+        "at": "2026-12-26T16:32:55+00:00"
+      },
+      {
+        "provider": "github",
+        "ok": false,
+        "detail": "BadOutput: github HTTP 200 sin JSON: 'OK\\r\\n'",
+        "at": "2026-12-26T16:32:56+00:00"
+      },
+      {
+        "provider": "mistral",
+        "ok": false,
+        "detail": "auth: falta la variable MISTRAL_API_KEY",
+        "at": "2026-12-26T16:32:56+00:00"
+      },
+      {
+        "provider": "openrouter",
+        "ok": false,
+        "detail": "auth: falta la variable OPENROUTER_API_KEY",
+        "at": "2026-12-26T16:32:56+00:00"
+      },
+      {
+        "provider": "cloudflare",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-26T16:33:06+00:00"
+      }
+    ]
+  },
+  "warnings": [],
+  "errors": [
+    {
+      "step": "guion",
+      "error": "RuntimeError: no se obtuvo un guion válido: ['la narración total debe tener 85-150 palabras (tiene 18)', 'la opinión no aparece en la narración']",
+      "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/shorts-factory/shorts-factory/src/factory/log.py\", line 57, in step\n    yield entry\n  File \"/home/runner/work/shorts-factory/shorts-factory/src/factory/pipeline.py\", line 290, in run\n    script = scriptmod.write(cfg, idea, runlog, quota)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/shorts-factory/shorts-factory/src/factory/script.py\", line 261, in write\n    raise RuntimeError(f\"no se obtuvo un guion válido: {last_errors}\")\nRuntimeError: no se obtuvo un guion válido: ['la narración total debe tener 85-150 palabras (tiene 18)', 'la opinión no aparece en la narración']\n"
+    }
+  ],
+  "trends_count": 40,
+  "finished": "2026-12-26T16:33:06+00:00"
+}
