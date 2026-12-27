@@ -1,0 +1,113 @@
+{
+  "title": "Top 3 errores de novato al correr con el cuchillo en Murder Mystery 2 | Parte 5",
+  "description": "Descubre los errores más comunes que cometen los noobs al intentar atrapar al asesino con el cuchillo. Evita ser la primera víctima. #MurderMystery2 #Roblox #NoobTips\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Murder Mystery 2",
+    "Roblox",
+    "trucos noob",
+    "cuchillo",
+    "Murder Mystery 2 Parte 5"
+  ],
+  "hook_text": "DETALLE SECRETO",
+  "opinion": "El que corre desesperado siempre termina disparado al primer segundo.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A small blue blocky mascot with a mischievous grin, wearing a detective hat.",
+    "visual_prompt": "A small blue blocky mascot with a mischievous grin, wearing a detective hat., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "Casi nadie ve este detalle, el cuchillo se vuelve trampa.",
+      "background": "A dimly lit hallway with tiled floors and distant shadows, no characters.",
+      "character_action": "none",
+      "emotion": "shocked",
+      "emphasis": [
+        "cuchillo",
+        "trampa"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A dimly lit hallway with tiled floors and distant shadows, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Error #1: corres sin mirar esquinas, te topas con la puerta y pierdes vida.",
+      "background": "A narrow corridor with a metal door at the end, empty.",
+      "character_action": "none",
+      "emotion": "scared",
+      "emphasis": [
+        "esquinas",
+        "puerta"
+      ],
+      "overlay": {
+        "type": "number",
+        "value": "#1"
+      },
+      "motion": "drift",
+      "background_prompt": "A narrow corridor with a metal door at the end, empty., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Error #2: intentas atrapar al asesino con el cuchillo y te atas al suelo, quedas vulnerable.",
+      "background": "A dark hallway with a flickering light, floor tiles cracked.",
+      "character_action": "none",
+      "emotion": "thinking",
+      "emphasis": [
+        "cuchillo",
+        "vulnerable"
+      ],
+      "overlay": {
+        "type": "number",
+        "value": "#2"
+      },
+      "motion": "push_in",
+      "background_prompt": "A dark hallway with a flickering light, floor tiles cracked., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Error #3: la desesperación te lleva a correr sin pausa, y en menos de un segundo te disparan. El que corre desesperado siempre termina disparado al primer segundo.",
+      "background": "A long hallway with a distant red light, echoing footsteps.",
+      "character_action": "none",
+      "emotion": "angry",
+      "emphasis": [
+        "desesperación"
+      ],
+      "overlay": {
+        "type": "number",
+        "value": "#3"
+      },
+      "motion": "shake",
+      "background_prompt": "A long hallway with a distant red light, echoing footsteps., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Así que, cuida tus pasos, y si quieres más trucos, sigue al canal para la parte 6. Casi nadie ve este detalle, el cuchillo se vuelve trampa.",
+      "background": "An empty hallway fading into darkness, no characters.",
+      "character_action": "none",
+      "emotion": "cool",
+      "emphasis": [
+        "cuida",
+        "trucos"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "An empty hallway fading into darkness, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    }
+  ],
+  "loop_line": "Casi nadie ve este detalle, el cuchillo se vuelve trampa.",
+  "series": {
+    "name": "Murder Mystery 2",
+    "part": 5
+  },
+  "opening": "escena",
+  "format": "top",
+  "format_version": 1
+}

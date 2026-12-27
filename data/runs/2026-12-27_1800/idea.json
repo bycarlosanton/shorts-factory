@@ -1,0 +1,43 @@
+{
+  "topic": "trucos para principiantes",
+  "game": "Murder Mystery 2",
+  "format": "top",
+  "title_idea": "Top 3 errores de novato al correr con el cuchillo en Murder Mystery 2",
+  "angle": "Cómo la desesperación por atrapar a alguien te hace tropezar en los pasillos.",
+  "opinion": "El que corre desesperado siempre termina disparado al primer segundo.",
+  "hook": "Casi nadie ve este detalle.",
+  "keywords": [
+    "Murder Mystery 2",
+    "estrategia noobs",
+    "Roblox"
+  ],
+  "_novelty": 0.468,
+  "_trend": 1.0,
+  "_market": {
+    "query": "Murder Mystery 2 Roblox",
+    "recent_shorts": 626004,
+    "median_views": 2095083,
+    "top_titles": [
+      "THE SIMON SAYS ROLE IN MURDER MYSTERY 2",
+      "#relatable #meme #funny #mm2core #sad",
+      "A FUNÇÃO DA IA NO MM2! 🤖",
+      "Vinguei o Thigo no Murder Mystery",
+      "I BECAME THE BULLET IN MURDER MYSTERY 2"
+    ],
+    "opportunity": 1.091
+  },
+  "_score": 0.611,
+  "_alternatives": [],
+  "series": {
+    "name": "Murder Mystery 2",
+    "part": 5
+  },
+  "hook_style": "secreto",
+  "opening": "escena",
+  "decision": {
+    "format": "mejor resultado reciente (puntaje 0.36 en 8 videos)",
+    "game": "mejor resultado reciente (puntaje 0.44 en 2 videos)",
+    "hook_style": "mejor resultado reciente (puntaje 0.32 en 3 videos)",
+    "opening": "mejor resultado reciente (puntaje 0.44 en 4 videos)"
+  }
+}
