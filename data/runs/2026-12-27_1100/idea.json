@@ -1,0 +1,46 @@
+{
+  "topic": "Elección con el cuchillo o la pistola",
+  "game": "Murder Mystery 2",
+  "format": "que_harias",
+  "title_idea": "¿Delatar al inocente o quedarte callado en Murder Mystery 2?",
+  "angle": "Te encuentras en la biblioteca con un letrero parpadeante que avisa que el asesino votó por ti por error.",
+  "opinion": "Jugar de detective cuando tienes memoria de pez es firmar tu sentencia de muerte.",
+  "hook": "El asesino te mira fijamente.",
+  "keywords": [
+    "Murder Mystery 2",
+    "Roblox momentos"
+  ],
+  "_novelty": 0.456,
+  "_trend": 1.0,
+  "_market": {
+    "query": "Murder Mystery 2 Roblox",
+    "recent_shorts": 334843,
+    "median_views": 2411192,
+    "top_titles": [
+      "THE SIMON SAYS ROLE IN MURDER MYSTERY 2",
+      "#relatable #meme #funny #mm2core #sad",
+      "A FUNÇÃO DA IA NO MM2! 🤖",
+      "GIFTS ARE TOO OP😭✌️ #roblox #mm2 #viral #murdermystery2 #update #christmas #gifts #innocent",
+      "Vinguei o Thigo no Murder Mystery"
+    ],
+    "opportunity": 1.155
+  },
+  "_score": 0.955,
+  "_alternatives": [
+    "¿Esconderte bajo la mesa o correr por la ventana en Krampus?",
+    "¿tocar la puerta equivocada o dormir afuera en THATS NOT AUNTIE?",
+    "¿Robar el arma del rival o confiar en tu puntería en 1v1 Minigame Duel?"
+  ],
+  "series": {
+    "name": "Murder Mystery 2",
+    "part": 4
+  },
+  "hook_style": "peligro",
+  "opening": "reaccion",
+  "decision": {
+    "format": "mejor resultado reciente (puntaje 0.44 en 6 videos)",
+    "game": "juego libre según tendencias (exploración)",
+    "hook_style": "mejor resultado reciente (puntaje 0.42 en 3 videos)",
+    "opening": "todavía sin datos: toca probarlo"
+  }
+}

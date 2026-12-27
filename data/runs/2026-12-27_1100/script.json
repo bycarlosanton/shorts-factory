@@ -1,0 +1,123 @@
+{
+  "title": "¿Delatar al inocente o quedarte callado en Murder Mystery 2? | Parte 4",
+  "description": "Te enfrentas al asesino en la biblioteca con una decisión imposible. ¿Disparar o atacar con el cuchillo? #MurderMystery2 #Roblox #Gaming\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Murder Mystery 2",
+    "Roblox momentos",
+    "gaming"
+  ],
+  "hook_text": "ASESINO TE VOTÓ",
+  "opinion": "Es injusto porque ambas opciones te ponen en la mira del asesino.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A cute blocky dog with wide eyes, trembling, wearing a detective hat.",
+    "visual_prompt": "A cute blocky dog with wide eyes, trembling, wearing a detective hat., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "Bloky se queda helado, la pantalla dice: “¡Asesino te votó por error!”",
+      "background": "A dim library with floating books, a flickering neon sign, and a mysterious glowing aura, no characters visible.",
+      "character_action": "close-up of the face with a shocked scared expression, leaning toward the camera",
+      "emotion": "shocked",
+      "emphasis": [
+        "helado"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A dim library with floating books, a flickering neon sign, and a mysterious glowing aura, no characters visible., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "El reloj marca 00:03, la puerta se cierra sola y el cuchillo brilla en la estantería.",
+      "background": "A clock on a stone wall shows 00:03, a heavy wooden door shuts, a shiny knife rests on a shelf, ambient lighting.",
+      "character_action": "none",
+      "emotion": "scared",
+      "emphasis": [
+        "cuchillo"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_left",
+      "background_prompt": "A clock on a stone wall shows 00:03, a heavy wooden door shuts, a shiny knife rests on a shelf, ambient lighting., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "A tu izquierda, la pistola cargada sobre la mesa; a la derecha, la sombra del asesino acercándose.",
+      "background": "A metallic pistol lies on a dusty table, dark silhouette looming from the far corner, low light.",
+      "character_action": "none",
+      "emotion": "thinking",
+      "emphasis": [
+        "pistola"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "A metallic pistol lies on a dusty table, dark silhouette looming from the far corner, low light., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Decidir entre disparar y arriesgarte a fallar, o atacar con el cuchillo y perder tiempo es una trampa mortal, es injusto, ambas te ponen en la mira del asesino.",
+      "background": "An open hallway with a bright spotlight on a knife and a gun, tension in the air, no characters.",
+      "character_action": "none",
+      "emotion": "angry",
+      "emphasis": [
+        "injusto"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "An open hallway with a bright spotlight on a knife and a gun, tension in the air, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "¿Apuntas la pistola y arriesgas el tiro, o agarras el cuchillo y te lanzas al combate?",
+      "background": "A close‑up of a gun and a knife on a wooden desk, dramatic shadows, empty surroundings.",
+      "character_action": "none",
+      "emotion": "thinking",
+      "emphasis": [
+        "pistola"
+      ],
+      "overlay": {
+        "type": "choice",
+        "value": "A: Disparar; B: Usar cuchill"
+      },
+      "motion": "pull_out",
+      "background_prompt": "A close‑up of a gun and a knife on a wooden desk, dramatic shadows, empty surroundings., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Comenta A o B y por qué, y sigue para la parte 5, donde todo vuelve a comenzar. Bloky te espera, ¿qué harías?",
+      "background": "A looping corridor with repeating doors and a faint echo, no text or characters, endless loop vibe.",
+      "character_action": "none",
+      "emotion": "cool",
+      "emphasis": [
+        "comenta"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "A looping corridor with repeating doors and a faint echo, no or characters, endless loop vibe., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "Bloky te espera, ¿qué harías?",
+  "series": {
+    "name": "Murder Mystery 2",
+    "part": 4
+  },
+  "opening": "reaccion",
+  "format": "que_harias",
+  "format_version": 2
+}
