@@ -422,3 +422,14 @@ def test_guion_sale_aunque_gemini_este_saturado(monkeypatch):
     out = S.write(cfg, {"format": "top", "title_idea": "x", "topic": "x"})
     assert out["scenes"]
     assert llm.LAST["used"].split("/")[0] != "gemini"
+
+
+def test_prompt_pide_escenas_largas_y_dice_cuanto_falto():
+    cfg = C.load()
+    idea = {"format": "historia", "title_idea": "x", "topic": "x"}
+    base = S._prompt(cfg, idea, None)
+    assert "al menos" in base and "palabras cada una" in base
+    errs = ["la narración total debe tener 85-150 palabras (tiene 67)"]
+    assert S._missing_words(cfg, errs) == 28
+    assert "Te faltaron unas 28 palabras" in S._prompt(cfg, idea, errs)
+    assert S._missing_words(cfg, ["la narración total debe tener 85-150 palabras (tiene 160)"]) == 0

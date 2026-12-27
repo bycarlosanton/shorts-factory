@@ -36,6 +36,19 @@ def word_count(text: str) -> int:
     return len(re.findall(r"\w+", text or ""))
 
 
+_SHORT_RE = re.compile(r"narración total debe tener \d+-\d+ palabras \(tiene (\d+)\)")
+
+
+def _missing_words(cfg: dict, errors: list[str]) -> int:
+    """Cuántas palabras le faltaron al intento anterior (0 si no fue por corto)."""
+    lo_w = int(C.get(cfg, "script.min_words", 85))
+    for e in errors:
+        m = _SHORT_RE.search(e)
+        if m and int(m.group(1)) < lo_w:
+            return lo_w + 10 - int(m.group(1))
+    return 0
+
+
 def _prompt(cfg: dict, idea: dict, errors: list[str] | None) -> str:
     fmt = idea["format"]
     spec = C.get(cfg, f"formats.{fmt}", {})
@@ -66,6 +79,12 @@ def _prompt(cfg: dict, idea: dict, errors: list[str] | None) -> str:
     fix = ""
     if errors:
         fix = "\nTU INTENTO ANTERIOR FALLÓ ESTAS VALIDACIONES, CORRÍGELAS:\n- " + "\n- ".join(errors)
+        faltan = _missing_words(cfg, errors)
+        if faltan:
+            fix += (f"\n- Te faltaron unas {faltan} palabras: agrega una frase completa a cada escena "
+                    f"desde la 2 (la escena 1 sigue corta). Cuenta las palabras antes de responder.")
+    lo_w = int(C.get(cfg, "script.min_words", 85))
+    per_scene = max(12, -(-(lo_w + 10 - hook_words) // max(1, lo - 1)))
     return f"""FORMATO: {fmt}
 ESTRUCTURA: {spec.get('instructions', '').strip()}
 IDEA: {json.dumps({k: v for k, v in idea.items() if not k.startswith('_') and k != 'decision'}, ensure_ascii=False)}
@@ -75,6 +94,8 @@ PERSONALIDAD: {C.get(cfg, 'channel.persona', '').strip()}
 Escribe el guion de un Short vertical de 35 a 55 segundos.
 - Entre {lo} y {hi} escenas. Total de {C.get(cfg, 'script.min_words')} a {C.get(cfg, 'script.max_words')} palabras
   de narración; máximo {C.get(cfg, 'script.max_words_per_scene')} palabras por escena.
+  Las escenas 2 en adelante llevan al menos {per_scene} palabras cada una (dos frases completas);
+  si te quedas corto el video no se publica.
 - GANCHO (lo más importante: la mayoría desliza en el primer segundo): la escena 1 tiene
   máximo {hook_words} palabras y su primera frase (máximo 7 palabras) entra directo al conflicto,
   la pregunta o el giro. Prohibido saludar, presentarte o decir "hoy te voy a", "en este video".
