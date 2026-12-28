@@ -1,104 +1,104 @@
 {
-  "updated_at": "2026-12-27T15:28:15+00:00",
+  "updated_at": "2026-12-28T20:12:00+00:00",
   "summary": {
     "format": [
       {
         "value": "que_harias",
         "n": 7,
-        "w": 4.808,
-        "mean": 0.4228
+        "w": 4.622,
+        "mean": 0.4547
       },
       {
         "value": "top",
         "n": 8,
-        "w": 4.707,
-        "mean": 0.3554
+        "w": 4.525,
+        "mean": 0.361
       },
       {
         "value": "pov",
         "n": 5,
-        "w": 3.403,
-        "mean": 0.3372
+        "w": 3.271,
+        "mean": 0.3345
       }
     ],
     "game": [
       {
-        "value": "Dandy's World",
-        "n": 7,
-        "w": 5.601,
-        "mean": 0.4504
-      },
-      {
         "value": "Murder Mystery 2",
         "n": 2,
-        "w": 1.183,
-        "mean": 0.4423
+        "w": 1.137,
+        "mean": 0.4422
       },
       {
-        "value": "[150+ GAMES] 1v1 Minigame Duel",
-        "n": 1,
-        "w": 0.853,
-        "mean": 0.394
+        "value": "Dandy's World",
+        "n": 8,
+        "w": 6.287,
+        "mean": 0.44
+      },
+      {
+        "value": "GOOF [HORROR]",
+        "n": 2,
+        "w": 1.663,
+        "mean": 0.4117
       }
     ],
     "hook_style": [
       {
         "value": "pregunta",
         "n": 2,
-        "w": 1.729,
-        "mean": 0.4277
+        "w": 1.662,
+        "mean": 0.4227
       },
       {
         "value": "peligro",
-        "n": 3,
-        "w": 2.477,
-        "mean": 0.4247
+        "n": 4,
+        "w": 3.284,
+        "mean": 0.4126
       },
       {
         "value": "secreto",
         "n": 3,
-        "w": 2.683,
-        "mean": 0.3192
+        "w": 2.579,
+        "mean": 0.3858
       }
     ],
     "opening": [
       {
-        "value": "escena",
-        "n": 4,
-        "w": 3.409,
-        "mean": 0.436
-      },
-      {
         "value": "reaccion",
         "n": 1,
-        "w": 0.909,
-        "mean": 0.3432
+        "w": 0.874,
+        "mean": 0.5118
+      },
+      {
+        "value": "escena",
+        "n": 5,
+        "w": 4.201,
+        "mean": 0.4021
       },
       {
         "value": "accion",
-        "n": 4,
-        "w": 3.447,
-        "mean": 0.3272
+        "n": 5,
+        "w": 4.217,
+        "mean": 0.3445
       }
     ],
     "slot": [
       {
         "value": "17:00",
         "n": 1,
-        "w": 0.803,
+        "w": 0.772,
         "mean": 0.5829
       },
       {
         "value": "18:00",
         "n": 3,
-        "w": 2.591,
-        "mean": 0.4137
+        "w": 2.49,
+        "mean": 0.4729
       },
       {
-        "value": "12:00",
-        "n": 3,
-        "w": 2.62,
-        "mean": 0.3552
+        "value": "19:00",
+        "n": 1,
+        "w": 0.903,
+        "mean": 0.3813
       }
     ]
   }

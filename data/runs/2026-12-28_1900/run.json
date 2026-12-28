@@ -1,0 +1,195 @@
+{
+  "run_id": "2026-12-28_1900",
+  "started": "2026-12-28T20:12:01+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 1.66
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 55.48
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 71.9
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 14.49
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 14.57
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 85.31
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 3.09
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "45 elementos",
+        "at": "2026-12-28T20:12:02+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-28T20:12:02+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2026-12-28T20:12:03+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-28T20:12:03+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-28T20:12:13+00:00"
+      },
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-28T20:12:58+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Murder Mystery 2 Roblox: 716356 recientes, mediana 2397334",
+        "at": "2026-12-28T20:12:58+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-28T20:13:03+00:00"
+      },
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-28T20:13:25+00:00"
+      },
+      {
+        "provider": "gemini",
+        "ok": false,
+        "detail": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35.0)",
+        "at": "2026-12-28T20:14:05+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-28T20:14:09+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-28T20:14:10+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-28T20:14:25+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-28T20:14:28+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-28T20:14:30+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-28T20:14:33+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-28T20:14:36+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-28T20:14:39+00:00"
+      }
+    ]
+  },
+  "warnings": [],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [],
+  "title": "¿Te escondes bien o das pena ajena? | Murder Mystery 2 | Parte 6",
+  "duration": 46.333008,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    }
+  ],
+  "finished": "2026-12-28T20:16:08+00:00",
+  "video_url": "https://youtube.com/shorts/40nY4ETXauo",
+  "outbox_url": null,
+  "final_status": "programado"
+}

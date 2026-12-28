@@ -1,0 +1,112 @@
+{
+  "title": "¿Te escondes bien o das pena ajena? | Murder Mystery 2 | Parte 6",
+  "description": "Los peores escondites en Murder Mystery 2 te harán reír. Descubre cuál es el más épico y mi opinión honesta. #MurderMystery2 #RobloxES #GamingHumor\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Murder Mystery 2",
+    "Roblox español",
+    "escondites en roblox",
+    "humor gamer"
+  ],
+  "hook_text": "¿TE ESCONDES O TE DELATAS?",
+  "opinion": "Si te vas a esconder detrás de una maceta chiquita sabiendo que traes la espalda enorme, mejor corre y acepta tu derrota con dignidad.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A cute blocky dog with a detective hat, bright blue eyes, standing beside a hidden spot",
+    "visual_prompt": "A cute blocky dog with a detective hat, bright blue eyes, standing beside a hidden spot, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¿Te escondes o te delatas?",
+      "background": "A dimly lit hallway with shadows, no characters, Roblox block style",
+      "character_action": "none",
+      "emotion": "shocked",
+      "emphasis": [
+        "delatas"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A dimly lit hallway with shadows, no characters, blocky toy-like block style, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "#1: Escondido detrás de una maceta chiquita, pero con la espalda gigante. Los demás jugadores pasan sin notar, pero la cámara los capta.",
+      "background": "A garden area with a small flower pot, Roblox blocks, empty scene",
+      "character_action": "none",
+      "emotion": "scared",
+      "emphasis": [
+        "maceta",
+        "espalda"
+      ],
+      "overlay": {
+        "type": "number",
+        "value": "#1"
+      },
+      "motion": "pan_right",
+      "background_prompt": "A garden area with a small flower pot, blocky toy-like blocks, empty scene, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "#2: Dentro del armario de ropa, pero la puerta se abre al pasar el asesino. El sonido del disparo lo revela, y todos se ríen.",
+      "background": "A closet interior with hanging clothes, blocky textures, no characters",
+      "character_action": "none",
+      "emotion": "scared",
+      "emphasis": [
+        "armario",
+        "asesino"
+      ],
+      "overlay": {
+        "type": "number",
+        "value": "#2"
+      },
+      "motion": "pan_left",
+      "background_prompt": "A closet interior with hanging clothes, blocky textures, no characters, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "#3: Oculto bajo la mesa de billar, pensando que nadie mira, y el asesino se sienta justo ahí. El asesino se vuelve a mover y te descubre al instante.",
+      "background": "A billiard room with a large table, empty surroundings, block style",
+      "character_action": "none",
+      "emotion": "shocked",
+      "emphasis": [
+        "mesa",
+        "asesino"
+      ],
+      "overlay": {
+        "type": "number",
+        "value": "#3"
+      },
+      "motion": "push_in",
+      "background_prompt": "A billiard room with a large table, empty surroundings, block style, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Mi opinión: si la maceta te delata, corre y acepta la derrota con dignidad. ¿Te animas a mejorar? Sigue al canal, no te pierdas la parte 7 y vuelve al inicio. ¿Te escondes o te delatas?",
+      "background": "A simple dark background with subtle lighting, no characters",
+      "character_action": "none",
+      "emotion": "cool",
+      "emphasis": [
+        "opinión",
+        "dignidad"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "A simple dark background with subtle lighting, no characters, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    }
+  ],
+  "loop_line": "¿Te escondes o te delatas?",
+  "series": {
+    "name": "Murder Mystery 2",
+    "part": 6
+  },
+  "opening": "escena",
+  "format": "top",
+  "format_version": 1
+}
