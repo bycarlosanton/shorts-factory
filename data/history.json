@@ -1435,7 +1435,7 @@
     "topic": "trucos para principiantes",
     "format": "top",
     "format_version": 1,
-    "status": "programado",
+    "status": "publicado",
     "created_at": "2026-12-27T15:30:24+00:00",
     "series": {
       "name": "Murder Mystery 2",
@@ -1454,7 +1454,7 @@
     "voice": "edge",
     "video_id": "bgZiFHCUAfU",
     "video_url": "https://youtube.com/shorts/bgZiFHCUAfU",
-    "privacy": "private",
+    "privacy": "public",
     "uploaded_at": "2026-12-27T15:31:59+00:00",
     "publish_at": "2026-12-27T18:00:00-06:00"
   }
