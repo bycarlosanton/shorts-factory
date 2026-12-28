@@ -1,0 +1,45 @@
+{
+  "topic": "Santa Doesn't Knock: La puerta trasera con candado de dulces",
+  "game": "Santa Doesn't Knock [HORROR]",
+  "format": "que_harias",
+  "title_idea": "¿Romper el bastón de caramelo o buscar la llave? | Santa Doesn't Knock",
+  "angle": "La única salida rápida está sellada con una barra de dulce gigante que hace un ruido horrible si la golpeas.",
+  "opinion": "Hacerse el fuerte y romper todo a golpes se ve chido, pero avisarle al jefe de la casa es de suicidas.",
+  "hook": "¿Romper o buscar?",
+  "keywords": [
+    "Santa Doesn't Knock",
+    "Roblox sustos",
+    "terror en Roblox"
+  ],
+  "_novelty": 0.521,
+  "_trend": 1.0,
+  "_market": {
+    "query": "Santa Doesn't Knock Roblox",
+    "recent_shorts": 155149,
+    "median_views": 74035,
+    "top_titles": [
+      "SANTA DOESN’T KNOCK… 💀",
+      "Nome: O Papai Noel não bate[Horror] #roblox #viralvideo #terror #robloxhorror",
+      "Never Trust Santa on Christmas Eve. Game name: Santa doesn't knock",
+      "Game name: Santa doesn't knock (Roblox) #roblox #funrobloxgames #robloxgames #nostalgia",
+      "Game name: Santa Doesn't Knock (Roblox) #roblox #robloxgames #robloxhorror #horror #horrorgames"
+    ],
+    "opportunity": 0.938
+  },
+  "_score": 0.434,
+  "_alternatives": [
+    "¿Abrir la caja trampa o llamar al viejo panzón? | Santa Doesn't Knock"
+  ],
+  "series": {
+    "name": "Santa Doesn't Knock [HORROR]",
+    "part": 2
+  },
+  "hook_style": "pregunta",
+  "opening": "reaccion",
+  "decision": {
+    "format": "mejor resultado reciente (puntaje 0.42 en 7 videos)",
+    "game": "mejor resultado reciente (puntaje 0.22 en 1 videos)",
+    "hook_style": "mejor resultado reciente (puntaje 0.43 en 2 videos)",
+    "opening": "mejor resultado reciente (puntaje 0.34 en 1 videos)"
+  }
+}

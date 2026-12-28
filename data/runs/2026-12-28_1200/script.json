@@ -1,0 +1,126 @@
+{
+  "title": "¿Romper el bastón de caramelo o buscar la llave? | Santa Doesn't Knock | Parte 2",
+  "description": "Bloky se enfrenta a la barra de caramelo gigante. ¿Qué harás tú? #SantaDoesntKnock #Roblox #Horror\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Santa Doesn't Knock",
+    "Roblox",
+    "Horror",
+    "Shorts",
+    "Gaming"
+  ],
+  "hook_text": "ROMPER O BUSCAR",
+  "opinion": "Romper suena fácil, pero el ruido es una trampa; buscar lleva tiempo, pero es discreto.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "Bloky the blocky mascot, wide eyes, orange cap, standing in front of a giant candy bar",
+    "visual_prompt": "Bloky the blocky mascot, wide eyes, orange cap, standing in front of a giant candy bar, full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¡Una barra de caramelo gigante bloquea la puerta trasera!",
+      "background": "Blocky hallway with a massive candy bar spanning the doorway, dim lighting.",
+      "character_action": "close-up of the face with a shocked scared expression, leaning toward the camera",
+      "emotion": "shocked",
+      "emphasis": [
+        "caramelo"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "Blocky hallway with a massive candy bar spanning the doorway, dim lighting., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Un letrero parpadea: 'Solo los valientes pueden pasar sin llave', y advierte que nadie ha sobrevivido sin decidir.",
+      "background": "Neon sign on the wall of the hallway, flickering with the warning text.",
+      "character_action": "none",
+      "emotion": "thinking",
+      "emphasis": [
+        "valientes"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "Neon sign on the wall of the hallway, flickering with the warning ., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Al tocarla, la barra cruje y suena como campanas rotas, mientras Santa se acerca; tu corazón late como un tambor.",
+      "background": "Close-up of the candy bar trembling, with faint Santa footsteps echoing.",
+      "character_action": "Bloky hesitates",
+      "emotion": "scared",
+      "emphasis": [
+        "cruje"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "Close-up of the candy bar trembling, with faint Santa footsteps echoing., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Romperla a golpes te libera rápido, pero el ruido atrae al jefe; buscar la llave lleva tiempo, pero es sigiloso, y está bajo una caja de regalos.",
+      "background": "Hallway showing a hidden key beneath a wrapped gift box near the candy bar.",
+      "character_action": "Bloky looks at a hidden key",
+      "emotion": "thinking",
+      "emphasis": [
+        "ruido"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "Hallway showing a hidden key beneath a wrapped gift box near the candy bar., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Entonces decides: ¿romper el bastón de caramelo o buscar la llave?",
+      "background": "Same hallway, highlighting both the candy bar and the gift box with the key.",
+      "character_action": "Bloky points left and right",
+      "emotion": "thinking",
+      "emphasis": [
+        "romper",
+        "buscar"
+      ],
+      "overlay": {
+        "type": "choice",
+        "value": "A: Romper el bastón | B: Bus"
+      },
+      "motion": "push_in",
+      "background_prompt": "Same hallway, highlighting both the candy bar and the gift box with the key., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Comenta A o B y por qué, y suscríbete para la parte 3. ¿Te atreves? ¡Una barra de caramelo gigante bloquea la puerta trasera!",
+      "background": "Simple blocky room with the door still sealed, looping back to the start.",
+      "character_action": "Bloky winks",
+      "emotion": "cool",
+      "emphasis": [
+        "Comenta"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "Simple blocky room with the door still sealed, looping back to the start., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "¡Una barra de caramelo gigante bloquea la puerta trasera!",
+  "series": {
+    "name": "Santa Doesn't Knock [HORROR]",
+    "part": 2
+  },
+  "opening": "reaccion",
+  "format": "que_harias",
+  "format_version": 2
+}

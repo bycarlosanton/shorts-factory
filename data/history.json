@@ -1457,5 +1457,34 @@
     "privacy": "public",
     "uploaded_at": "2026-12-27T15:31:59+00:00",
     "publish_at": "2026-12-27T18:00:00-06:00"
+  },
+  {
+    "run_id": "2026-12-28_1200",
+    "title": "¿Romper el bastón de caramelo o buscar la llave? | Santa Doesn't Knock | Parte 2",
+    "topic": "Santa Doesn't Knock: La puerta trasera con candado de dulces",
+    "format": "que_harias",
+    "format_version": 2,
+    "status": "programado",
+    "created_at": "2026-12-28T08:29:27+00:00",
+    "series": {
+      "name": "Santa Doesn't Knock [HORROR]",
+      "part": 2
+    },
+    "game": "Santa Doesn't Knock [HORROR]",
+    "hook_style": "pregunta",
+    "opening": "reaccion",
+    "decision": {
+      "format": "mejor resultado reciente (puntaje 0.42 en 7 videos)",
+      "game": "mejor resultado reciente (puntaje 0.22 en 1 videos)",
+      "hook_style": "mejor resultado reciente (puntaje 0.43 en 2 videos)",
+      "opening": "mejor resultado reciente (puntaje 0.34 en 1 videos)"
+    },
+    "duration": 42.496,
+    "voice": "edge",
+    "video_id": "H148ZEHG85I",
+    "video_url": "https://youtube.com/shorts/H148ZEHG85I",
+    "privacy": "private",
+    "uploaded_at": "2026-12-28T08:31:31+00:00",
+    "publish_at": "2026-12-28T12:00:00-06:00"
   }
 ]
