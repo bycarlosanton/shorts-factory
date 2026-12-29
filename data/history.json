@@ -1536,7 +1536,7 @@
     "topic": "Momentos donde te descubren escondido",
     "format": "top",
     "format_version": 1,
-    "status": "programado",
+    "status": "publicado",
     "created_at": "2026-12-28T20:14:10+00:00",
     "series": {
       "name": "Murder Mystery 2",
@@ -1555,7 +1555,7 @@
     "voice": "edge",
     "video_id": "40nY4ETXauo",
     "video_url": "https://youtube.com/shorts/40nY4ETXauo",
-    "privacy": "private",
+    "privacy": "public",
     "uploaded_at": "2026-12-28T20:16:08+00:00",
     "publish_at": "2026-12-28T19:00:00-06:00"
   }
