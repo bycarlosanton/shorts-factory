@@ -1,0 +1,117 @@
+{
+  "title": "Mito de la puerta navideña oculta | Parte 9",
+  "description": "Exploro el rumor de una puerta secreta en la zona navideña de Dandy's World. Descubre si es mito o verdad. #DandysWorld #MitosGaming #Parte9\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Dandy's World",
+    "puerta oculta",
+    "mito",
+    "navidad",
+    "Roblox",
+    "gaming",
+    "shorts"
+  ],
+  "hook_text": "PUERTA NAVIDEÑA?",
+  "opinion": "Yo revisé cada esquina y nunca encontré nada, es puro rumor.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A small blue block with a smiling face, wearing a winter hat.",
+    "visual_prompt": "A small blue block with a smiling face, wearing a winter hat., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¿Existe una puerta navideña oculta en Dandy's World?",
+      "background": "Snow-covered block landscape with a towering white wall, no characters visible.",
+      "character_action": "none",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "Snow-covered block landscape with a towering white wall, no characters visible., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Al golpear la pared de nieve, escuchas un crujido raro, como si algo se moviera detrás.",
+      "background": "Close-up of a snowy wall made of blocks, shimmering frost on the surface.",
+      "character_action": "Bloky punches the snow wall",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "Close-up of a snowy wall made of blocks, shimmering frost on the surface., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Dicen que al golpear justo en el centro del bloque, la nieve se abre y revela una puerta brillante.",
+      "background": "Wide view of the same snowy area, center block highlighted by faint light.",
+      "character_action": "Bloky aims at center",
+      "emotion": "cool",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "Wide view of the same snowy area, center block highlighted by faint light., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Yo revisé cada esquina de esa zona y nunca vi nada. Es puro rumor para que te desgastes buscando.",
+      "background": "Panoramic shot of the entire winter zone, showing many identical blocks.",
+      "character_action": "none",
+      "emotion": "sad",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_left",
+      "background_prompt": "Panoramic shot of the entire winter zone, showing many identical blocks., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Resultado: no hay puerta secreta, solo nieve y un mito. MITO.",
+      "background": "Close focus on the snow wall, no hidden doorway in sight.",
+      "character_action": "none",
+      "emotion": "thinking",
+      "emphasis": [
+        "MITO"
+      ],
+      "overlay": {
+        "type": "verdict",
+        "value": "MITO"
+      },
+      "motion": "push_in",
+      "background_prompt": "Close focus on the snow wall, no hidden doorway in sight., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "¿Te animas a buscarla de nuevo? Suscríbete y espera la parte 10; vuelve al inicio. ¿Existe una puerta navideña oculta en Dandy's World?",
+      "background": "Wide shot of the snowy landscape returning to the starting view.",
+      "character_action": "none",
+      "emotion": "cool",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "Wide shot of the snowy landscape returning to the starting view., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "¿Existe una puerta navideña oculta en Dandy's World?",
+  "series": {
+    "name": "Dandy's World",
+    "part": 9
+  },
+  "opening": "escena",
+  "format": "mito",
+  "format_version": 1
+}

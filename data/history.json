@@ -1558,5 +1558,27 @@
     "privacy": "public",
     "uploaded_at": "2026-12-28T20:16:08+00:00",
     "publish_at": "2026-12-28T19:00:00-06:00"
+  },
+  {
+    "run_id": "2026-12-29_1300",
+    "title": "Mito de la puerta navideña oculta | Parte 9",
+    "topic": "Mito de la puerta navideña oculta",
+    "format": "mito",
+    "format_version": 1,
+    "status": "guion",
+    "created_at": "2026-12-29T12:10:00+00:00",
+    "series": {
+      "name": "Dandy's World",
+      "part": 9
+    },
+    "game": "Dandy's World",
+    "hook_style": "pregunta",
+    "opening": "escena",
+    "decision": {
+      "format": "mejor resultado reciente (puntaje 0.31 en 3 videos)",
+      "game": "mejor resultado reciente (puntaje 0.44 en 8 videos)",
+      "hook_style": "mejor resultado reciente (puntaje 0.42 en 3 videos)",
+      "opening": "mejor resultado reciente (puntaje 0.41 en 6 videos)"
+    }
   }
 ]

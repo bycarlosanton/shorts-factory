@@ -1,0 +1,42 @@
+{
+  "topic": "Mito de la puerta navideña oculta",
+  "game": "Dandy's World",
+  "format": "mito",
+  "title_idea": "¿Mito o verdad? Puerta oculta en la zona navideña que lleva a un mapa secreto",
+  "angle": "Se dice que al golpear una pared cubierta de nieve aparece una puerta a un nivel extra.",
+  "opinion": "He revisado todas las esquinas y nunca encontré nada, es puro rumor para que la gente explore sin sentido.",
+  "hook": "¿Puerta secreta?",
+  "keywords": [
+    "puerta oculta Dandy's World",
+    "mapa secreto navidad Roblox"
+  ],
+  "_novelty": 0.61,
+  "_trend": 0.0,
+  "_market": {
+    "query": "puerta oculta Dandy's World Roblox",
+    "recent_shorts": 5,
+    "median_views": 8224,
+    "top_titles": [
+      "🌴Nobody Has Opened This Door in Dandy's World Summer  #dandysworld #roblox #dandysworldchristmas"
+    ],
+    "opportunity": 3.329
+  },
+  "_score": 0.825,
+  "_alternatives": [
+    "¿Mito o verdad? ¿Puedes hacer llover con un botón en Dandy's World?",
+    "¿Mito o verdad? Duplicar objetos usando el espejo del lobby",
+    "¿Mito o verdad? El cofre dorado que da monedas sin fin"
+  ],
+  "series": {
+    "name": "Dandy's World",
+    "part": 9
+  },
+  "hook_style": "pregunta",
+  "opening": "escena",
+  "decision": {
+    "format": "mejor resultado reciente (puntaje 0.31 en 3 videos)",
+    "game": "mejor resultado reciente (puntaje 0.44 en 8 videos)",
+    "hook_style": "mejor resultado reciente (puntaje 0.42 en 3 videos)",
+    "opening": "mejor resultado reciente (puntaje 0.41 en 6 videos)"
+  }
+}

@@ -94,5 +94,13 @@
     },
     "mediodia": "13:00",
     "tarde": "18:00"
+  },
+  "2026-12-31": {
+    "why": {
+      "mediodia": "prometedora en otros días: toca probarla aquí",
+      "tarde": "prometedora en otros días: toca probarla aquí"
+    },
+    "mediodia": "14:00",
+    "tarde": "20:00"
   }
 }
