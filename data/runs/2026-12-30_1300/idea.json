@@ -1,0 +1,42 @@
+{
+  "topic": "Dilema de regalar tu casa o perder los muebles",
+  "game": "Brookhaven 🎁RP",
+  "format": "que_harias",
+  "title_idea": "¿Dejar la puerta abierta a extraños o encerrarte sin luz? | Brookhaven RP",
+  "angle": "Se armó un relajo afuera de tu casa en el vecindario y hay un letrero luminoso en la calle que prohíbe trancar las puertas por diez minutos. Afuera hay gente tocando el timbre desesperada y adentro tienes todo el desorden a la vista.",
+  "opinion": "La neta la privacidad en este juego no existe; abrir la puerta es invitar al caos absoluto a que te arruine la sala.",
+  "hook": "¿Abres o te encierras?",
+  "keywords": [
+    "Brookhaven RP Roblox",
+    "casas Brookhaven"
+  ],
+  "_novelty": 0.569,
+  "_trend": 1.0,
+  "_market": {
+    "query": "Brookhaven RP Roblox Roblox",
+    "recent_shorts": 555482,
+    "median_views": 1159752,
+    "top_titles": [
+      "Bad People Get Rich Here 💸 #shorts #roblox #entertainment #viral #relatable #bts #funny #gaming",
+      "Animación Roblox 😁🔥 #robloxstory #robloxshorts #brookhaven  #brookhavenrp #robloxespañol",
+      "salah pilih orang😭 #roblox #brookhaven",
+      "malah dipaksa mabar😭 #roblox #brookhaven",
+      "Histórinha ROBLOX 💖🔥 #robloxstory #robloxshorts #brookhavenrp #berryavenueroleplay #roblox #shorts"
+    ],
+    "opportunity": 1.056
+  },
+  "_score": 0.806,
+  "_alternatives": [
+    "¿Entrar al campo prohibido o rodear toda la montaña? | Bee Swarm Simulator",
+    "¿Esconderte en el casillero ruidoso o correr al sótano? | GOOF",
+    "¿Abrir el regalo gigante o cambiarlo por carbón? | Adopt Me!"
+  ],
+  "hook_style": "pregunta",
+  "opening": "accion",
+  "decision": {
+    "format": "mejor resultado reciente (puntaje 0.47 en 8 videos)",
+    "game": "juego libre según tendencias (exploración)",
+    "hook_style": "mejor resultado reciente (puntaje 0.42 en 3 videos)",
+    "opening": "mejor resultado reciente (puntaje 0.34 en 5 videos)"
+  }
+}

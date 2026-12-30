@@ -1,0 +1,217 @@
+{
+  "run_id": "2026-12-30_1300",
+  "started": "2026-12-30T16:18:19+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 1.95
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 43.3
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 207.06
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 11.03
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 20.66
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 79.12
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 2.37
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "49 elementos",
+        "at": "2026-12-30T16:18:19+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-30T16:18:20+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2026-12-30T16:18:20+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-30T16:18:21+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-30T16:19:02+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Bee Swarm Simulator Roblox: 97920 recientes, mediana 162686",
+        "at": "2026-12-30T16:19:02+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "GOOF Roblox Roblox: 1000000 recientes, mediana 434855",
+        "at": "2026-12-30T16:19:03+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "1v1 Minigame Duel Roblox: 7402 recientes, mediana 593",
+        "at": "2026-12-30T16:19:03+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "Brookhaven RP Roblox Roblox: 555482 recientes, mediana 1159752",
+        "at": "2026-12-30T16:19:04+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-30T16:21:06+00:00"
+      },
+      {
+        "provider": "gemini",
+        "ok": false,
+        "detail": "gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+        "at": "2026-12-30T16:22:26+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-30T16:22:30+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-30T16:22:31+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-30T16:22:42+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-30T16:22:45+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-30T16:22:48+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-30T16:22:52+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-30T16:22:54+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-30T16:22:59+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-30T16:23:02+00:00"
+      }
+    ]
+  },
+  "warnings": [],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [],
+  "title": "¿Dejar la puerta abierta o encerrarte sin luz? | Brookhaven RP",
+  "duration": 37.933008,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    }
+  ],
+  "finished": "2026-12-30T16:24:24+00:00",
+  "video_url": "https://youtube.com/shorts/IBmsOzlAXgg",
+  "outbox_url": null,
+  "final_status": "programado"
+}

@@ -1,0 +1,118 @@
+{
+  "title": "¿Dejar la puerta abierta o encerrarte sin luz? | Brookhaven RP",
+  "description": "Una noche extraña en Brookhaven te obliga a elegir entre caos y oscuridad. ¿Qué harías? #BrookhavenRP #DecisiónDúo #Roblox\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Brookhaven RP",
+    "Roblox",
+    "Decisiones"
+  ],
+  "hook_text": "ABRE O ENCIERRA",
+  "opinion": "Abrir es invitar al caos, cerrar te deja a oscuras y sin ayuda.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "Small blue block dog with a red collar, running.",
+    "visual_prompt": "Small blue block dog with a red collar, running., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¿Abres la puerta o te quedas encerrado?",
+      "background": "Nighttime suburban block street, neon sign 'NO LOCK DOORS 10 MIN', houses with dim windows, no characters.",
+      "character_action": "Bloky darts toward the glowing sign",
+      "emotion": "scared",
+      "emphasis": [
+        "puerta"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "Nighttime suburban block street, neon sign 'NO LOCK DOORS 10 MIN', houses with dim windows, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Los vecinos tocan sin parar, la luz titila y el reloj avanza, mientras el aire huele a pólvora.",
+      "background": "Same street, neighbors' houses with doors slightly ajar, flickering streetlights, a faint smoke in the air.",
+      "character_action": "Bloky looks at the pounding doors",
+      "emotion": "thinking",
+      "emphasis": [
+        "vecinos"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "Same street, neighbors' houses with doors slightly ajar, flickering streetlights, a faint smoke in the air., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Dentro, tus muebles favoritos están a la vista, pero la puerta tiene que permanecer abierta, y cada cuadro parece una foto de tu vida.",
+      "background": "Inside a blocky living room, scattered furniture, a large window showing the street, messy but cozy.",
+      "character_action": "Bloky glances at the messy furniture",
+      "emotion": "cool",
+      "emphasis": [
+        "muebles"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "Inside a blocky living room, scattered furniture, a large window showing the street, messy but cozy., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Es injusto: abrir invita al caos, cerrar te deja sin luz y sin ayuda, y ni la policía parece escucharte.",
+      "background": "Close-up of the living room corner, spotlight on the open door, shadows creeping.",
+      "character_action": "Bloky clenches fists, eyes narrowed",
+      "emotion": "angry",
+      "emphasis": [
+        "injusto"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "Close-up of the living room corner, spotlight on the open door, shadows creeping., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "¿A) Dejar la puerta abierta y arriesgar el desorden, o B) encerrarte y perder la luz?",
+      "background": "Split view of the door interior and the street outside, showing both options.",
+      "character_action": "Bloky points to the door, hovering",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "choice",
+        "value": "A: Dejar abierta | B: Encerr"
+      },
+      "motion": "pull_out",
+      "background_prompt": "Split view of the door interior and the street outside, showing both options., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Comenta A o B y dime por qué, y vuelve a decidir. ¿Abres la puerta o te quedas encerrado?",
+      "background": "Wide shot of the house exterior at night, neon sign still glowing.",
+      "character_action": "Bloky stands still, waiting",
+      "emotion": "happy",
+      "emphasis": [
+        "Comenta"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_left",
+      "background_prompt": "Wide shot of the house exterior at night, neon sign still glowing., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "¿Abres la puerta o te quedas encerrado?",
+  "series": null,
+  "opening": "accion",
+  "format": "que_harias",
+  "format_version": 2
+}
