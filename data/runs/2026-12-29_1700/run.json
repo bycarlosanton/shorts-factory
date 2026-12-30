@@ -1,0 +1,199 @@
+{
+  "run_id": "2026-12-29_1700",
+  "started": "2026-12-30T00:50:42+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 1.03
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 22.56
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 29.12
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 11.96
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 19.73
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 82.99
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 1.75
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "45 elementos",
+        "at": "2026-12-30T00:50:43+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-30T00:50:43+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2026-12-30T00:50:43+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2026-12-30T00:50:43+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-30T00:51:05+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "roblox terror goofy Roblox: 130323 recientes, mediana 367256",
+        "at": "2026-12-30T00:51:06+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "goof horror gameplay espanol Roblox: 25621 recientes, mediana 1784",
+        "at": "2026-12-30T00:51:06+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-30T00:51:27+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-30T00:51:35+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-30T00:51:47+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-30T00:51:50+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-30T00:51:53+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-30T00:51:57+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-30T00:52:00+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-30T00:52:03+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-30T00:52:06+00:00"
+      }
+    ]
+  },
+  "warnings": [
+    "revisor: 3 corrección(es)"
+  ],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [
+    "escena 2: \"Dices: 'la guardo para emergencias'. Vas a tientas rozando los muros, jurando que tus instintos te van a sacar con vida del laberinto.\" → \"Dices: 'La guardo para emergencias'. Vas a tientas rozando los muros, jurando que tus instintos te van a sacar con vida del laberinto.\"",
+    "escena 5: 'Enciendes la lámpara aterrado y ¡tómala!, tienes la carota de la criatura pegada a tu frente sonriéndote.' → 'Enciendes la lámpara aterrado y, ¡tómala!, tienes la carota de la criatura pegada a tu frente sonriéndote.'",
+    "escena 6: 'Te estampaste solo. Síguenos para la parte cuatro antes de que te atrapen de nuevo, porque... ...porque...' → 'Te estampaste solo. Síguenos para la parte cuatro antes de que te atrapen de nuevo, porque... porque...'"
+  ],
+  "title": "POV: Quieres ahorrar linterna en GOOF | Parte 3",
+  "duration": 44.1,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    }
+  ],
+  "finished": "2026-12-30T00:53:32+00:00",
+  "video_url": "https://youtube.com/shorts/QVj1DUoJ-YY",
+  "outbox_url": null,
+  "final_status": "publicado"
+}

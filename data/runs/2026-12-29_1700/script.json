@@ -1,0 +1,112 @@
+{
+  "title": "POV: Quieres ahorrar linterna en GOOF | Parte 3",
+  "description": "Apagar la linterna para no gastar batería nunca sale bien en GOOF horror. Siempre terminas estampado de frente contra la criatura. #Roblox #GoofHorror #Terror\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "roblox terror goofy",
+    "goof horror momentos graciosos",
+    "roblox goofy horror",
+    "humor roblox"
+  ],
+  "hook_text": "CHOCAS A OSCURAS",
+  "opinion": "El que apaga la linterna para verse muy pro siempre es el primero en estamparse contra la pared y terminar de botana.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A small yellow cube-headed boy in an oversized blue hoodie and sneakers, expressive cartoon face.",
+    "visual_prompt": "A small yellow cube-headed boy in an oversized blue hoodie and sneakers, expressive cartoon face., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "Apuesto a que chocas a oscuras. Apagas la linterna creyéndote muy estratega.",
+      "background": "A dimly lit claustrophobic blocky corridor with dark peeling wallpaper and flickering emergency lights.",
+      "character_action": "Bloky running fast down the hallway, suddenly clicking a small flashlight off.",
+      "emotion": "cool",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "A dimly lit claustrophobic blocky corridor with dark peeling wallpaper and flickering emergency lights., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Dices: 'La guardo para emergencias'. Vas a tientas rozando los muros, jurando que tus instintos te van a sacar con vida del laberinto.",
+      "background": "Pitch black blocky concrete corridor with faint blue moonlight from a tiny ceiling vent.",
+      "character_action": "Bloky tiptoeing in pitch darkness with hands outstretched forward, looking nervous.",
+      "emotion": "scared",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "Pitch black blocky concrete corridor with faint blue moonlight from a tiny ceiling vent., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Para mí, el que ahorra luz para verse muy pro siempre termina de botana en el piso. Es ley absoluta.",
+      "background": "A spooky wooden hallway with strange tilted doors and ominous shadow silhouettes.",
+      "character_action": "Bloky crossing arms and rolling his eyes smugly in the dark.",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "verdict",
+        "value": "VERDAD"
+      },
+      "motion": "pan_left",
+      "background_prompt": "A spooky wooden hallway with strange tilted doors and ominous shadow silhouettes., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "De pronto das un paso en falso y chocas contra algo blando. No suena a pared, respira caliente y huele a calcetín húmedo.",
+      "background": "Deep darkness inside a narrow corridor with two faint creepy glowing white eyes hovering near the ceiling.",
+      "character_action": "Bloky bumping face-first into a large fuzzy dark shape in the dark, freezing in panic.",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "Deep darkness inside a narrow corridor with two faint creepy glowing white eyes hovering near the ceiling., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Enciendes la lámpara aterrado y, ¡tómala!, tienes la carota de la criatura pegada a tu frente sonriéndote.",
+      "background": "A sudden harsh flashlight beam illuminating an enormous goofy blocky monster face with giant teeth.",
+      "character_action": "Bloky shining the flashlight upward directly into the terrifying monster face, screaming.",
+      "emotion": "scared",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "A sudden harsh flashlight beam illuminating an enormous goofy blocky monster face with giant teeth., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Te estampaste solo. Síguenos para la parte cuatro antes de que te atrapen de nuevo, porque... porque...",
+      "background": "A chaotic dark hallway with distant red warning lamps spinning frantically.",
+      "character_action": "Bloky sprinting backwards toward the camera while desperately waving his arms.",
+      "emotion": "sad",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A chaotic dark hallway with distant red warning lamps spinning frantically., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "...porque...",
+  "series": {
+    "name": "GOOF [HORROR]",
+    "part": 3
+  },
+  "opening": "accion",
+  "format": "pov",
+  "format_version": 1
+}
