@@ -110,5 +110,13 @@
     },
     "mediodia": "11:00",
     "tarde": "18:00"
+  },
+  "2027-01-02": {
+    "why": {
+      "mediodia": "hora inicial (las elegidas quedaban muy juntas)",
+      "tarde": "hora inicial (las elegidas quedaban muy juntas)"
+    },
+    "mediodia": "11:00",
+    "tarde": "17:00"
   }
 }

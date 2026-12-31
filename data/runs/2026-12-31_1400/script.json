@@ -1,0 +1,141 @@
+{
+  "title": "¿Agarrar el arma o huir? | Murder Mystery 2 | Parte 7",
+  "description": "Te encuentras con el revólver del detective muerto y el asesino al acecho. Decide y comenta tu elección. #MurderMystery2 #Roblox #Gaming\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Murder Mystery 2",
+    "Roblox",
+    "inocente",
+    "pistola",
+    "gaming",
+    "shorts"
+  ],
+  "hook_text": "NADIE QUIERE ESTA PISTOLA",
+  "opinion": "Cargar el arma solo te hace el blanco perfecto para quedar en ridículo.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "Bloky, a small blocky dog with big ears, looking surprised.",
+    "visual_prompt": "Bloky, a small blocky dog with big ears, looking surprised., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "Nadie quiere esta pistola, y ahora está en tus manos.",
+      "background": "A dimly lit hallway with a broken neon sign flickering.",
+      "character_action": "close-up of the face with a shocked scared expression, leaning toward the camera",
+      "emotion": "shocked",
+      "emphasis": [
+        "pistola"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A dimly lit hallway with a broken neon sign flickering., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "El detective yace muerto, su revólver reluce y el asesino susurra a tu nuca.",
+      "background": "A crime scene room with scattered papers and a bloodstain on the floor.",
+      "character_action": "Bloky tilts head, listening.",
+      "emotion": "scared",
+      "emphasis": [
+        "revólver"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_left",
+      "background_prompt": "A crime scene room with scattered papers and a bloodstain on the floor., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Un letrero brillante destella: 'NO TOQUES LA ARMA O PERDERÁS', pero el asesino está tan cerca que no puedes moverte.",
+      "background": "A corridor with a neon warning sign flickering above the weapon.",
+      "character_action": "Bloky glances at sign, sweat drops.",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "A corridor with a neon warning sign flickering above the weapon., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Puedes agarrar el revólver y arriesgarte a ser el objetivo, o esconderte en la esquina y esperar que el asesino te olvide.",
+      "background": "A dark corner with a dusty box and faint footsteps echoing.",
+      "character_action": "Bloky holds breath, hand hovering.",
+      "emotion": "thinking",
+      "emphasis": [
+        "agarrar"
+      ],
+      "overlay": {
+        "type": "choice",
+        "value": "A: Agarrar el arma | B: Esco"
+      },
+      "motion": "pull_out",
+      "background_prompt": "A dark corner with a dusty box and faint footsteps echoing., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Lo peor es que tomar la arma te vuelve blanco fácil, pero huir te deja sin defensa, una jugada sin ganar ni perder.",
+      "background": "Close-up of the weapon glinting under a flickering light.",
+      "character_action": "Bloky shakes head, grimace.",
+      "emotion": "sad",
+      "emphasis": [
+        "blanco",
+        "defensa"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "Close-up of the weapon glinting under a flickering light., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "¿Qué harías, A o B? Cuéntalo y suscríbete para la parte 8. Cargar la arma solo te convierte en blanco perfecto y quedarás en ridículo.",
+      "background": "A simple UI overlay with comment icons and a subscribe button.",
+      "character_action": "Bloky points to comment box.",
+      "emotion": "cool",
+      "emphasis": [
+        "suscríbete"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "A simple UI overlay with comment icons and a subscribe button., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    },
+    {
+      "narration": "Recuerda, la pistola sigue esperando; ¿la tomarás?",
+      "background": "The hallway repeats, same neon sign and weapon on floor.",
+      "character_action": "Bloky looks back, smirking.",
+      "emotion": "thinking",
+      "emphasis": [
+        "esperando"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "The hallway repeats, same neon sign and weapon on floor., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 6
+    }
+  ],
+  "loop_line": "Recuerda, la pistola sigue esperando; ¿la tomarás?",
+  "series": {
+    "name": "Murder Mystery 2",
+    "part": 7
+  },
+  "opening": "reaccion",
+  "format": "que_harias",
+  "format_version": 2
+}

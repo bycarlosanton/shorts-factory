@@ -1720,5 +1720,34 @@
     "privacy": "public",
     "uploaded_at": "2026-12-30T22:19:37+00:00",
     "publish_at": "2026-12-30T18:00:00-06:00"
+  },
+  {
+    "run_id": "2026-12-31_1400",
+    "title": "¿Agarrar el arma o huir? | Murder Mystery 2 | Parte 7",
+    "topic": "decisiones del inocente en Murder Mystery 2",
+    "format": "que_harias",
+    "format_version": 2,
+    "status": "programado",
+    "created_at": "2026-12-31T11:19:25+00:00",
+    "series": {
+      "name": "Murder Mystery 2",
+      "part": 7
+    },
+    "game": "Murder Mystery 2",
+    "hook_style": "giro",
+    "opening": "reaccion",
+    "decision": {
+      "format": "mejor resultado reciente (puntaje 0.44 en 9 videos)",
+      "game": "mejor resultado reciente (puntaje 0.42 en 6 videos)",
+      "hook_style": "mejor resultado reciente (puntaje 0.30 en 2 videos)",
+      "opening": "mejor resultado reciente (puntaje 0.44 en 3 videos)"
+    },
+    "duration": 45.246,
+    "voice": "edge",
+    "video_id": "SQP18IancN4",
+    "video_url": "https://youtube.com/shorts/SQP18IancN4",
+    "privacy": "private",
+    "uploaded_at": "2026-12-31T11:21:00+00:00",
+    "publish_at": "2026-12-31T14:00:00-06:00"
   }
 ]
