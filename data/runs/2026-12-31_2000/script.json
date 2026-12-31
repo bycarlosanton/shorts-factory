@@ -1,0 +1,113 @@
+{
+  "title": "El truco prohibido del pasillo central | 1v1 Minigame Duel | Parte 3",
+  "description": "Bloky intenta el viejo truco del pasillo y paga caro. No caigas en la trampa, aprende de su error. #Roblox #MinigameDuel #GamingTips\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "1v1 minigame duel",
+    "trucos roblox",
+    "minijuegos"
+  ],
+  "hook_text": "TRUCO SECRETO REVELADO",
+  "opinion": "Querer pasar de listo en los minijuegos solo te hace ver un payaso.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A small blocky dog with big eyes, orange fur, standing in surprise.",
+    "visual_prompt": "A small blocky dog with big eyes, orange fur, standing in surprise., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "Nadie hace esto bien: truco del pasillo, ¿te atreves?",
+      "background": "A bright block corridor with a central narrow passage, lit by neon tiles.",
+      "character_action": "close-up of the face with a shocked scared expression, leaning toward the camera",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A bright block corridor with a central narrow passage, lit by neon tiles., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Bloky avanza, mira el pasillo y recuerda la vieja maña de su hermano.",
+      "background": "The same block corridor, perspective from behind the runner, neon lights flickering.",
+      "character_action": "walks forward",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "The same block corridor, perspective from behind the runner, neon lights flickering., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Al llegar, suelta la bomba de salto y cruza rápido, pero la sombra lo sigue.",
+      "background": "Narrow corridor with shadows stretching along the walls, neon glow casting stark contrasts.",
+      "character_action": "jumps",
+      "emotion": "scared",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "Narrow corridor with shadows stretching along the walls, neon glow casting stark contrasts., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "De repente, la trampa del pasillo se activa, empujando a Bloky de vuelta al inicio.",
+      "background": "Central passage reveals hidden spikes that rise suddenly, neon lights flashing red.",
+      "character_action": "gets pushed",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "Central passage reveals hidden spikes that rise suddenly, neon lights flashing red., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Yo digo que intentar trucos viejos solo te hace quedar como un payaso, mejor juega limpio.",
+      "background": "Neutral block arena with simple gray floor, no distinct features.",
+      "character_action": "none",
+      "emotion": "angry",
+      "emphasis": [
+        "payaso"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "Neutral block arena with simple gray floor, no distinct features., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Así que la próxima vez, piensa antes de usar el truco del pasillo, o terminarás igual. Sígueme para la parte 4 y cierra el círculo. ¿Te atreves?",
+      "background": "The corridor fades into darkness, neon signs dimming as the camera pulls out.",
+      "character_action": "none",
+      "emotion": "cool",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "The corridor fades into darkness, neon signs dimming as the camera pulls out., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "¿Te atreves?",
+  "series": {
+    "name": "[150+ GAMES] 1v1 Minigame Duel [1-4 Players]",
+    "part": 3
+  },
+  "opening": "reaccion",
+  "format": "historia",
+  "format_version": 1
+}
