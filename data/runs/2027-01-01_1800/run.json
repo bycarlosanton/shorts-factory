@@ -1,0 +1,204 @@
+{
+  "run_id": "2027-01-01_1800",
+  "started": "2027-01-01T17:37:22+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 1.12
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 55.25
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 154.28
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 12.9
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 20.02
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 53.66
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 2.19
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "48 elementos",
+        "at": "2027-01-01T17:37:23+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2027-01-01T17:37:23+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2027-01-01T17:37:23+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2027-01-01T17:37:24+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-01T17:37:38+00:00"
+      },
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-01T17:38:18+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "1v1 Minigame Duel Roblox: 8565 recientes, mediana 739",
+        "at": "2027-01-01T17:38:19+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "1v1 Minigame Duel Roblox: 8564 recientes, mediana 739",
+        "at": "2027-01-01T17:38:19+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-01T17:38:59+00:00"
+      },
+      {
+        "provider": "gemini",
+        "ok": false,
+        "detail": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35.0)",
+        "at": "2027-01-01T17:40:48+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-01T17:40:51+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-01T17:40:53+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-01T17:41:06+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-01T17:41:10+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-01T17:41:13+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-01T17:41:16+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-01T17:41:19+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-01T17:41:22+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-01T17:41:26+00:00"
+      }
+    ]
+  },
+  "warnings": [],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [],
+  "title": "¿Quedarte en la baldosa gris o arriesgarte al cuadro rojo? | 1v1 Minigame Duel",
+  "duration": 36.81,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    }
+  ],
+  "finished": "2027-01-01T17:42:22+00:00",
+  "video_url": "https://youtube.com/shorts/GgzZszKJp-o",
+  "outbox_url": null,
+  "final_status": "programado"
+}

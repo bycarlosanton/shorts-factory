@@ -1,0 +1,109 @@
+{
+  "title": "¿Quedarte en la baldosa gris o arriesgarte al cuadro rojo? | 1v1 Minigame Duel",
+  "description": "Dos opciones mortales en el duelo de plataformas. ¿Cuál elegirías? #Roblox #MinigameDuel #Gaming\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "1v1 Minigame Duel",
+    "Roblox",
+    "gaming",
+    "retos rápidos"
+  ],
+  "hook_text": "PISO HUNDE",
+  "opinion": "Quedarte quieto parece seguro, pero el tiempo corre y el suelo desaparece, mientras correr te lleva al riesgo de caer.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "A small blue block with a smiling face, floating above the arena.",
+    "visual_prompt": "A small blue block with a smiling face, floating above the arena., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "El piso se hunde, las baldosas grises tiemblan bajo tus pies.",
+      "background": "A wide arena of grey tiles trembling under a dark sky, no characters visible.",
+      "character_action": "none",
+      "emotion": "scared",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A wide arena of grey tiles trembling under a dark sky, no characters visible., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Un letrero parpadea: 'Solo puedes pisar colores que no hayan sido pisados antes'.",
+      "background": "A floating sign above the tile grid, glowing with the rule, no characters present.",
+      "character_action": "none",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "A floating sign above the tile grid, glowing with the rule, no characters present., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Las baldosas rojas aparecen en los bordes, pero se desmoronan al instante.",
+      "background": "Red tiles emerging at the arena edges, cracking and falling, empty space beyond.",
+      "character_action": "none",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_left",
+      "background_prompt": "Red tiles emerging at the arena edges, cracking and falling, empty space beyond., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Quedarte quieto parece seguro, pero el tiempo corre y el suelo desaparece, mientras correr te lleva al riesgo de caer.",
+      "background": "Grey tiles slowly vanishing, red tiles crumbling, the arena becoming unstable, no avatars.",
+      "character_action": "none",
+      "emotion": "angry",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "Grey tiles slowly vanishing, red tiles crumbling, the arena becoming unstable, no avatars., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "¿Te quedas en la baldosa gris, esperando que el rojo se estabilice, o te lanzas al cuadro rojo que ya cruje?",
+      "background": "A split view of a stable grey tile and a trembling red tile, no characters.",
+      "character_action": "none",
+      "emotion": "cool",
+      "emphasis": [],
+      "overlay": {
+        "type": "choice",
+        "value": "A: Quedarte gris; B: Correr "
+      },
+      "motion": "push_in",
+      "background_prompt": "A split view of a stable grey tile and a trembling red tile, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Comenta A o B y dime por qué, y vuelve a empezar cuando el piso vuelva a temblar. El piso se hunde",
+      "background": "The arena resets, grey and red tiles realigning, empty background.",
+      "character_action": "none",
+      "emotion": "happy",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "The arena resets, grey and red tiles realigning, empty background., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "El piso se hunde",
+  "series": null,
+  "opening": "escena",
+  "format": "que_harias",
+  "format_version": 2
+}
