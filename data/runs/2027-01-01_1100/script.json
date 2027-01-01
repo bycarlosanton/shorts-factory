@@ -1,0 +1,112 @@
+{
+  "title": "POV: El compañero que se esconde bajo el mueble de cartón – Santa Doesn't Knock",
+  "description": "Te muestro por qué esconderse en un mueble de cartón es la peor idea del juego. No lo vuelvas a intentar. #humorgamer #robloxmexico #SantaDoesntKnock\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "humor gamer",
+    "roblox mexico",
+    "Santa Doesn't Knock",
+    "POV",
+    "gaming"
+  ],
+  "hook_text": "SEÑAL DE MUERTE",
+  "opinion": "Esconderse en lo obvio es regalar la partida, pura lástima.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "Bloky, a small blue blocky creature with big eyes, looking shocked.",
+    "visual_prompt": "Bloky, a small blue blocky creature with big eyes, looking shocked., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "¿Sabías que el mueble de cartón te da la señal de muerte?",
+      "background": "A bright blocky room with a cardboard box on the floor, no characters.",
+      "character_action": "close-up of the face with a shocked scared expression, leaning toward the camera",
+      "emotion": "shocked",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "A bright blocky room with a cardboard box on the floor, no characters., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Te metes bajo la mesa, creyendo que el cartón te protege del peligro, antes de que el sonido de la alerta retumbe.",
+      "background": "The same blocky room, a wooden table beside the cardboard box.",
+      "character_action": "Bloky crawls under the table.",
+      "emotion": "thinking",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "The same blocky room, a wooden table beside the cardboard box., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "De pronto, la sombra del oponente pasa por encima, y el cartón se vuelve una trampa; el suelo cruje bajo tu peso, anunciando el final.",
+      "background": "A dark silhouette looming over the cardboard box, floor creaking.",
+      "character_action": "none",
+      "emotion": "scared",
+      "emphasis": [
+        "trampa"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "shake",
+      "background_prompt": "A dark silhouette looming over the cardboard box, floor creaking., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Yo digo: esconderse en lo obvio es regalar la partida, pura lástima, y solo quedas mirando la tabla vacía.",
+      "background": "Empty blocky arena, no obstacles.",
+      "character_action": "none",
+      "emotion": "angry",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_left",
+      "background_prompt": "Empty blocky arena, no obstacles., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "Los demás jugadores se ríen, mientras tú intentas salir del cartón sin suerte, y el chat se llena de emojis de risa.",
+      "background": "Players' avatars in the distance, laughing.",
+      "character_action": "Bloky tries to climb out.",
+      "emotion": "sad",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "Players' avatars in the distance, laughing., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Y ahí estás, atrapado, recordando la señal de muerte que nunca viste, pero la próxima partida lo volverá a pasar si no aprendes. ¿Sabías que el mueble de cartón te da la señal de muerte?",
+      "background": "Same room, cardboard box now collapsed.",
+      "character_action": "Bloky looks defeated.",
+      "emotion": "scared",
+      "emphasis": [],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_right",
+      "background_prompt": "Same room, cardboard box now collapsed., empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "¿Sabías que el mueble de cartón te da la señal de muerte?",
+  "series": null,
+  "opening": "reaccion",
+  "format": "pov",
+  "format_version": 1
+}

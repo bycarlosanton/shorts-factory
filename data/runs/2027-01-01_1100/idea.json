@@ -1,0 +1,38 @@
+{
+  "topic": "tipos de jugadores",
+  "game": "Santa Doesn't Knock",
+  "format": "pov",
+  "title_idea": "POV: El compañero que se esconde debajo de la mesa equivocada | Parte 5",
+  "angle": "El típico jugador que cree que un mueble de cartón lo va a salvar del peligro.",
+  "opinion": "Escondeterse en los muebles más obvios es dar lástima y regalar la partida.",
+  "hook": "Esto arruina tu partida.",
+  "keywords": [
+    "humor gamer",
+    "roblox mexico"
+  ],
+  "_novelty": 0.493,
+  "_trend": 0.0,
+  "_market": {
+    "query": "humor gamer Roblox",
+    "recent_shorts": 1000000,
+    "median_views": 3693495,
+    "top_titles": [
+      "When new year #RobloxAnimation #shorts #short #memes #roblox",
+      "How to deal with grinch #RobloxAnimation #shorts #short #memes #roblox",
+      "He drank the WHOLE sea 🌊🥤 #roblox  #funny #memes #animation",
+      "Me Encerró Para Ligarse A Mi Papá 🔥",
+      "When time flies #RobloxAnimation #shorts #short #memes #roblox"
+    ],
+    "opportunity": 1.095
+  },
+  "_score": 0.222,
+  "_alternatives": [],
+  "hook_style": "secreto",
+  "opening": "reaccion",
+  "decision": {
+    "format": "mejor resultado reciente (puntaje 0.33 en 5 videos)",
+    "game": "mejor resultado reciente (puntaje 0.26 en 2 videos)",
+    "hook_style": "mejor resultado reciente (puntaje 0.40 en 4 videos)",
+    "opening": "exploración (se ha probado poco)"
+  }
+}

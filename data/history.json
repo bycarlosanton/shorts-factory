@@ -1756,7 +1756,7 @@
     "topic": "trampas mentales",
     "format": "historia",
     "format_version": 1,
-    "status": "programado",
+    "status": "publicado",
     "created_at": "2026-12-31T18:57:08+00:00",
     "series": {
       "name": "[150+ GAMES] 1v1 Minigame Duel [1-4 Players]",
@@ -1775,8 +1775,34 @@
     "voice": "edge",
     "video_id": "3Olejv-YHsQ",
     "video_url": "https://youtube.com/shorts/3Olejv-YHsQ",
-    "privacy": "private",
+    "privacy": "public",
     "uploaded_at": "2026-12-31T18:58:56+00:00",
     "publish_at": "2026-12-31T20:00:00-06:00"
+  },
+  {
+    "run_id": "2027-01-01_1100",
+    "title": "POV: El compañero que se esconde bajo el mueble de cartón – Santa Doesn't Knock",
+    "topic": "tipos de jugadores",
+    "format": "pov",
+    "format_version": 1,
+    "status": "programado",
+    "created_at": "2027-01-01T08:37:53+00:00",
+    "series": null,
+    "game": "Santa Doesn't Knock",
+    "hook_style": "secreto",
+    "opening": "reaccion",
+    "decision": {
+      "format": "mejor resultado reciente (puntaje 0.33 en 5 videos)",
+      "game": "mejor resultado reciente (puntaje 0.26 en 2 videos)",
+      "hook_style": "mejor resultado reciente (puntaje 0.40 en 4 videos)",
+      "opening": "exploración (se ha probado poco)"
+    },
+    "duration": 46.511,
+    "voice": "edge",
+    "video_id": "ZI9MfZ9xwcQ",
+    "video_url": "https://youtube.com/shorts/ZI9MfZ9xwcQ",
+    "privacy": "private",
+    "uploaded_at": "2027-01-01T08:39:27+00:00",
+    "publish_at": "2027-01-01T11:00:00-06:00"
   }
 ]
