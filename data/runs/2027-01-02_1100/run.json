@@ -1,0 +1,240 @@
+{
+  "run_id": "2027-01-02_1100",
+  "started": "2027-01-02T14:40:19+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 1.56
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 37.48
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 215.72
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 10.13
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 19.59
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 73.27
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 1.89
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "49 elementos",
+        "at": "2027-01-02T14:40:20+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2027-01-02T14:40:20+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2027-01-02T14:40:21+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2027-01-02T14:40:21+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T14:40:55+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "murder mystery 2 escondites Roblox: 13669 recientes, mediana 7809",
+        "at": "2027-01-02T14:40:56+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "murder mystery 2 momentos Roblox: 280069 recientes, mediana 977562",
+        "at": "2027-01-02T14:40:58+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "blox fruits escapar Roblox: 185385 recientes, mediana 32546",
+        "at": "2027-01-02T14:40:58+00:00"
+      },
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "1v1 minigame duel roblox Roblox: 749 recientes, mediana 582",
+        "at": "2027-01-02T14:40:58+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T14:41:27+00:00"
+      },
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T14:42:57+00:00"
+      },
+      {
+        "provider": "gemini",
+        "ok": false,
+        "detail": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35.0)",
+        "at": "2027-01-02T14:44:29+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T14:44:33+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T14:44:34+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T14:44:44+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T14:44:47+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T14:44:50+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T14:44:52+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T14:44:55+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T14:44:58+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T14:45:00+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T14:45:04+00:00"
+      }
+    ]
+  },
+  "warnings": [
+    "guion aceptado con ajustes: ['la narración se queda un poco corta (84 palabras; ideal 85+)']",
+    "revisor: 5 corrección(es)"
+  ],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [
+    "escena 2: 'S - Saltas al cráneo del asesino, te vuelves meme instantáneo y terminas viral.' → 'S - Saltas sobre la cabeza del asesino, te conviertes en meme al instante y te vuelves viral.'",
+    "escena 3: 'A - Te quedas quieto, lo confundes y sigue su ruta, y nadie te reconoce.' → 'A - Te quedas quieto, lo confundes y él sigue su ruta, y nadie te nota.'",
+    "escena 5: 'C - Te tiras al suelo, el asesino se ríe y te pisa.' → 'C - Te tiras al suelo, el asesino se ríe y te pisa sin querer.'",
+    "escena 6: 'Mi opinión: el salto al cráneo nunca funciona, solo te hace ver tonto.' → 'Mi opinión: el salto sobre la cabeza nunca funciona, solo te hace ver tonto.'",
+    "escena 7: '¿Quieres más locuras? Suscríbete, la parte 9 pronto, y recuerda, todos: este asesino te gana siempre.' → '¿Quieres más locuras? Suscríbete, la parte 9 llega pronto, y recuerda: este asesino te gana siempre.'"
+  ],
+  "title": "Tier list de reacciones al asesino en MM2 | Parte 8",
+  "duration": 38.654,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    }
+  ],
+  "finished": "2027-01-02T14:46:19+00:00",
+  "video_url": "https://youtube.com/shorts/_eS4WIFVAH0",
+  "outbox_url": null,
+  "final_status": "programado"
+}
