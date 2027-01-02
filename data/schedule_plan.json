@@ -126,5 +126,13 @@
     },
     "mediodia": "12:00",
     "tarde": "17:00"
+  },
+  "2027-01-04": {
+    "why": {
+      "mediodia": "mejor resultado a esta hora en lun (puntaje 0.30 en 1 videos)",
+      "tarde": "prometedora en otros días: toca probarla aquí"
+    },
+    "mediodia": "11:00",
+    "tarde": "17:00"
   }
 }

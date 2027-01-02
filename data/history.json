@@ -1846,7 +1846,7 @@
     "topic": "duelo de plataformas que desaparecen",
     "format": "que_harias",
     "format_version": 2,
-    "status": "programado",
+    "status": "publicado",
     "created_at": "2027-01-01T17:40:53+00:00",
     "series": null,
     "game": "[150+ GAMES] 1v1 Minigame Duel [1-4 Players]",
@@ -1862,7 +1862,7 @@
     "voice": "edge",
     "video_id": "GgzZszKJp-o",
     "video_url": "https://youtube.com/shorts/GgzZszKJp-o",
-    "privacy": "private",
+    "privacy": "public",
     "uploaded_at": "2027-01-01T17:42:22+00:00",
     "publish_at": "2027-01-01T18:00:00-06:00"
   }
