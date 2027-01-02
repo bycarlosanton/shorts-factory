@@ -1,0 +1,215 @@
+{
+  "run_id": "2027-01-02_1700",
+  "started": "2027-01-02T20:10:31+00:00",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "tendencias",
+      "status": "ok",
+      "seconds": 1.27
+    },
+    {
+      "step": "planeación",
+      "status": "ok",
+      "seconds": 87.94
+    },
+    {
+      "step": "guion",
+      "status": "ok",
+      "seconds": 166.09
+    },
+    {
+      "step": "voz",
+      "status": "ok",
+      "seconds": 25.01
+    },
+    {
+      "step": "visuales",
+      "status": "ok",
+      "seconds": 17.29
+    },
+    {
+      "step": "render",
+      "status": "ok",
+      "seconds": 62.09
+    },
+    {
+      "step": "publicación",
+      "status": "ok",
+      "seconds": 2.68
+    }
+  ],
+  "providers": {
+    "tendencias": [
+      {
+        "provider": "youtube_popular",
+        "ok": true,
+        "detail": "48 elementos",
+        "at": "2027-01-02T20:10:31+00:00"
+      },
+      {
+        "provider": "google_trends_rss",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2027-01-02T20:10:31+00:00"
+      },
+      {
+        "provider": "roblox_explore",
+        "ok": true,
+        "detail": "50 elementos",
+        "at": "2027-01-02T20:10:32+00:00"
+      },
+      {
+        "provider": "steam_top",
+        "ok": true,
+        "detail": "20 elementos",
+        "at": "2027-01-02T20:10:32+00:00"
+      }
+    ],
+    "llm:ideas": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T20:11:16+00:00"
+      },
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T20:11:59+00:00"
+      }
+    ],
+    "mercado": [
+      {
+        "provider": "youtube_search",
+        "ok": true,
+        "detail": "roblox español Roblox: 1000000 recientes, mediana 1711130",
+        "at": "2027-01-02T20:12:00+00:00"
+      }
+    ],
+    "llm:script": [
+      {
+        "provider": "gemini",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T20:12:43+00:00"
+      },
+      {
+        "provider": "gemini",
+        "ok": false,
+        "detail": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35.0)",
+        "at": "2027-01-02T20:14:33+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T20:14:37+00:00"
+      },
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T20:14:40+00:00"
+      }
+    ],
+    "llm:review": [
+      {
+        "provider": "groq",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T20:14:46+00:00"
+      }
+    ],
+    "voz": [
+      {
+        "provider": "edge",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T20:15:11+00:00"
+      }
+    ],
+    "imagen:scene": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T20:15:14+00:00"
+      }
+    ],
+    "imagen:background": [
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T20:15:18+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T20:15:20+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T20:15:23+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T20:15:25+00:00"
+      },
+      {
+        "provider": "cf_flux2",
+        "ok": true,
+        "detail": "",
+        "at": "2027-01-02T20:15:28+00:00"
+      }
+    ]
+  },
+  "warnings": [
+    "guion aceptado con ajustes: ['la opinión no aparece en la narración']",
+    "revisor: 3 corrección(es)"
+  ],
+  "errors": [],
+  "trends_count": 40,
+  "review_changes": [
+    "escena 2: 'Escuchas pasos rápidos al otro lado; el ducto te lleva al objetivo en segundos, pero el aroma parece una trampa de veneno.' → 'Escuchas pasos rápidos al otro lado, el ducto te lleva al objetivo en segundos, pero el olor parece una trampa de veneno.'",
+    "escena 3: 'Las escaleras están iluminadas, seguras, pero tardas; el asesino podría alcanzarte antes de que llegues al refugio.' → 'Las escaleras están iluminadas, seguras, pero tardas más, el asesino podría alcanzarte antes de que llegues al refugio.'",
+    "escena 4: 'Es injusto: el ducto promete velocidad pero huele a muerte, las escaleras garantizan vida pero pierdes tiempo vital.' → 'Es injusto: el ducto promete velocidad pero huele a muerte, las escaleras garantizan tu vida pero pierdes tiempo vital.'"
+  ],
+  "title": "¿Meterte al ducto o subir por las gradas? | Murder Mystery 2 | Parte 9",
+  "duration": 45.335,
+  "voice": "edge",
+  "music": "chiptune",
+  "visual_providers": [
+    {
+      "scene": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2"
+    },
+    {
+      "background": "cf_flux2",
+      "character": "mascota_guardada"
+    },
+    {
+      "background": "cf_flux2"
+    }
+  ],
+  "finished": "2027-01-02T20:16:33+00:00",
+  "video_url": "https://youtube.com/shorts/IZPbXFvL5Tw",
+  "outbox_url": null,
+  "final_status": "programado"
+}

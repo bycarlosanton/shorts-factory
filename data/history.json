@@ -1898,7 +1898,7 @@
     "topic": "Reacciones al toparte al asesino de frente en Murder Mystery 2",
     "format": "tier",
     "format_version": 1,
-    "status": "programado",
+    "status": "publicado",
     "created_at": "2027-01-02T14:44:34+00:00",
     "series": {
       "name": "Murder Mystery 2",
@@ -1917,8 +1917,37 @@
     "voice": "edge",
     "video_id": "_eS4WIFVAH0",
     "video_url": "https://youtube.com/shorts/_eS4WIFVAH0",
-    "privacy": "private",
+    "privacy": "public",
     "uploaded_at": "2027-01-02T14:46:19+00:00",
     "publish_at": "2027-01-02T11:00:00-06:00"
+  },
+  {
+    "run_id": "2027-01-02_1700",
+    "title": "¿Meterte al ducto o subir por las gradas? | Murder Mystery 2 | Parte 9",
+    "topic": "Dilema de usar la ventilación sospechosa o las escaleras en Murder Mystery 2",
+    "format": "que_harias",
+    "format_version": 2,
+    "status": "programado",
+    "created_at": "2027-01-02T20:14:46+00:00",
+    "series": {
+      "name": "Murder Mystery 2",
+      "part": 9
+    },
+    "game": "Murder Mystery 2",
+    "hook_style": "reto",
+    "opening": "reaccion",
+    "decision": {
+      "format": "mejor resultado reciente (puntaje 0.41 en 11 videos)",
+      "game": "mejor resultado reciente (puntaje 0.40 en 7 videos)",
+      "hook_style": "mejor resultado reciente (puntaje 0.33 en 1 videos)",
+      "opening": "mejor resultado reciente (puntaje 0.41 en 4 videos)"
+    },
+    "duration": 45.335,
+    "voice": "edge",
+    "video_id": "IZPbXFvL5Tw",
+    "video_url": "https://youtube.com/shorts/IZPbXFvL5Tw",
+    "privacy": "private",
+    "uploaded_at": "2027-01-02T20:16:33+00:00",
+    "publish_at": "2027-01-02T17:00:00-06:00"
   }
 ]

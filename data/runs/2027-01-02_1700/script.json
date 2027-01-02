@@ -1,0 +1,126 @@
+{
+  "title": "¿Meterte al ducto o subir por las gradas? | Murder Mystery 2 | Parte 9",
+  "description": "Te enfrentas al dilema más mortal de MM2. ¿Atajo o seguridad? #MM2 #RobloxEspañol #Gaming\n\nVideo hecho con ayuda de herramientas de IA.",
+  "tags": [
+    "Murder Mystery 2",
+    "MM2",
+    "Roblox Español",
+    "gaming",
+    "shorts"
+  ],
+  "hook_text": "RETO AL DUCTO",
+  "opinion": "Es injusto, cada opción tiene su trampa.",
+  "character": {
+    "name": "Bloky",
+    "use_mascot": true,
+    "visual": "Cartoon block dog with wide eyes, orange fur, standing in a dim hallway.",
+    "visual_prompt": "Cartoon block dog with wide eyes, orange fur, standing in a dim hallway., full body, standing, front view, centered, plain pure white background, no shadow on background, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names"
+  },
+  "scenes": [
+    {
+      "narration": "Apuesto a que no superas el ducto. Bloky ve el letrero mortal.",
+      "background": "dim hallway with a huge blinking warning sign",
+      "character_action": "close-up of the face with a shocked scared expression, leaning toward the camera",
+      "emotion": "shocked",
+      "emphasis": [
+        "ducto"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "push_in",
+      "background_prompt": "dim hallway with a huge blinking warning sign, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 0
+    },
+    {
+      "narration": "Escuchas pasos rápidos al otro lado, el ducto te lleva al objetivo en segundos, pero el olor parece una trampa de veneno.",
+      "background": "narrow corridor with echoing footsteps",
+      "character_action": "none",
+      "emotion": "scared",
+      "emphasis": [
+        "pasos"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "narrow corridor with echoing footsteps, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 1
+    },
+    {
+      "narration": "Las escaleras están iluminadas, seguras, pero tardas más, el asesino podría alcanzarte antes de que llegues al refugio.",
+      "background": "stairwell lit by flickering lights",
+      "character_action": "Bloky glances at stairs",
+      "emotion": "thinking",
+      "emphasis": [
+        "escaleras"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pan_left",
+      "background_prompt": "stairwell lit by flickering lights, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 2
+    },
+    {
+      "narration": "Es injusto: el ducto promete velocidad pero huele a muerte, las escaleras garantizan tu vida pero pierdes tiempo vital.",
+      "background": "view of both duct and stairs diverging",
+      "character_action": "none",
+      "emotion": "cool",
+      "emphasis": [
+        "injusto"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "pull_out",
+      "background_prompt": "view of both duct and stairs diverging, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 3
+    },
+    {
+      "narration": "¿Te lanzas al ducto o subes por las escaleras? Cada paso decide tu suerte. Es injusto, cada opción tiene su trampa.",
+      "background": "split-screen showing duct and stairs",
+      "character_action": "Bloky hesitates",
+      "emotion": "thinking",
+      "emphasis": [
+        "ducto",
+        "escaleras"
+      ],
+      "overlay": {
+        "type": "choice",
+        "value": "A: Ducto mortal | B: Escaler"
+      },
+      "motion": "push_in",
+      "background_prompt": "split-screen showing duct and stairs, empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 4
+    },
+    {
+      "narration": "Comenta A o B y por qué, suscríbete para la Parte 10 y vuelve al inicio. Apuesto a que no superas el ducto.",
+      "background": "simple dark background with channel logo",
+      "character_action": "none",
+      "emotion": "happy",
+      "emphasis": [
+        "Comenta"
+      ],
+      "overlay": {
+        "type": "none",
+        "value": ""
+      },
+      "motion": "drift",
+      "background_prompt": "simple dark background with channel , empty scene, no characters, no people, 3D render, blocky low-poly toy-like game world, bright saturated colors, soft global illumination, playful, cinematic composition, no text, no letters, no logos, no watermark, no brand names",
+      "index": 5
+    }
+  ],
+  "loop_line": "Apuesto a que no superas el ducto.",
+  "series": {
+    "name": "Murder Mystery 2",
+    "part": 9
+  },
+  "opening": "reaccion",
+  "format": "que_harias",
+  "format_version": 2
+}
